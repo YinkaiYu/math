@@ -32,7 +32,7 @@
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: "Georgia", "Palatino Linotype", serif;
+      font-family: "Georgia", "Palatino Linotype", "Noto Serif SC", "Songti SC", serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.65;
@@ -193,14 +193,18 @@
     }
     footer a { color: var(--accent); text-decoration: none; }
     footer a:hover { text-decoration: underline; }
+
+    [data-lang="zh"] .en { display: none; }
+    [data-lang="en"] .zh { display: none; }
   </style>
 </head>
-<body>
+<body data-lang="en">
   <nav class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="./">YinkaiYu / <span>math</span></a>
       <div class="controls">
         <a class="btn" href="https://github.com/YinkaiYu/math">GitHub</a>
+        <button class="btn" id="lang-toggle" type="button">中文</button>
         <button class="btn" id="theme-toggle" type="button">Dark</button>
       </div>
     </div>
@@ -208,28 +212,36 @@
 
   <main>
     <header class="hero">
-      <h1>Formally Verified Research Papers</h1>
-      <p class="subtitle">
+      <h1 class="en">Formally Verified Research Papers</h1>
+      <h1 class="zh">形式化验证数学论文集</h1>
+      <p class="subtitle en">
         Six standalone manuscripts in Diophantine approximation, combinatorics on words, analytic number theory, and ergodic optimization—each paired with a synchronized KaTeX web reader, Palatino PDF, verified bibliography, and Lean 4.36.0 formalization.
       </p>
+      <p class="subtitle zh">
+        收录丢番图逼近、词组合、解析数论与遍历最优化方向的 6 篇独立研究论文；每篇均配备同步网页阅读器、出版级 PDF、核验文献库与 Lean 4.36.0 形式化证明。
+      </p>
       <div class="meta-row">
-        <span class="pill">Author: Yin-Kai Yu (IOP, CAS)</span>
+        <span class="pill en">Author: Yin-Kai Yu (IOP, CAS)</span>
+        <span class="pill zh">作者：余胤恺（中国科学院物理研究所）</span>
         <span class="pill">Lean 4.36.0 · Standard Axioms Only</span>
-        <span class="pill">6 Papers · 301+ Kernel-Replayed Endpoints</span>
+        <span class="pill en">6 Papers · 301+ Kernel-Replayed Endpoints</span>
+        <span class="pill zh">6 篇论文 · 301+ 内核重放定理端点</span>
       </div>
     </header>
 
     <section class="grid">
       <article class="card">
         <div>
-          <div class="card-num">Paper 01 &middot; Diophantine Approximation</div>
-          <h2>The base-<em>b</em> irrationality exponent of &pi; is one</h2>
-          <p>How closely can fractions with denominator <em>b<sup>n</sup></em> approximate &pi;? We prove the optimal exponent is 1 in every base <em>b</em> &ge; 2—matching almost every real number—and deduce that the digits of &pi; must change faster than log <em>N</em> in every base.</p>
+          <div class="card-num">Paper 01 &middot; <span class="en">Diophantine Approximation</span><span class="zh">丢番图逼近</span></div>
+          <h2 class="en">The base-<em>b</em> irrationality exponent of &pi; is one</h2>
+          <h2 class="zh">&pi; 的 <em>b</em> 进制无理指数等于 1</h2>
+          <p class="en">How closely can fractions with denominator <em>b<sup>n</sup></em> approximate &pi;? We prove the optimal exponent is 1 in every base <em>b</em> &ge; 2—matching almost every real number—and deduce that the digits of &pi; must change faster than log <em>N</em> in every base.</p>
+          <p class="zh">分母为 <em>b<sup>n</sup></em> 的分数最多能把 &pi; 逼近到多近？本文证明在任意进制 <em>b</em> &ge; 2 下最优指数均为 1（与几乎所有实数相同），并推出 &pi; 在各进制中的数字变化次数均快于 log <em>N</em>。</p>
         </div>
         <div>
-          <div class="card-meta">Lean 4.36.0 &middot; Verified Axiom Audit</div>
+          <div class="card-meta">Lean 4.36.0 &middot; <span class="en">Verified Axiom Audit</span><span class="zh">公理审计通过</span></div>
           <div class="actions">
-            <a class="btn btn-primary" href="papers/01-pi-base-b-irrationality-exponent/">Read Online</a>
+            <a class="btn btn-primary" href="papers/01-pi-base-b-irrationality-exponent/"><span class="en">Read Online</span><span class="zh">在线阅读</span></a>
             <a class="btn" href="papers/01-pi-base-b-irrationality-exponent/main.pdf">PDF</a>
             <a class="btn" href="https://github.com/YinkaiYu/math/tree/main/papers/01-pi-base-b-irrationality-exponent/lean/Main.lean">Lean</a>
           </div>
@@ -238,14 +250,16 @@
 
       <article class="card">
         <div>
-          <div class="card-num">Paper 02 &middot; Diophantine Approximation</div>
-          <h2>Ridout's theorem for &pi;</h2>
-          <p>Extending Roth's theorem to prime factors of both numerator and denominator, we prove the full two-sided Ridout inequality for &pi;, force at least three distinct values among any fifteen consecutive digit blocks, and show why rational approximation alone can never prove normality.</p>
+          <div class="card-num">Paper 02 &middot; <span class="en">Diophantine Approximation</span><span class="zh">丢番图逼近</span></div>
+          <h2 class="en">Ridout's theorem for &pi;</h2>
+          <h2 class="zh">&pi; 的双侧 Ridout 定理</h2>
+          <p class="en">Extending Roth's theorem to prime factors of both numerator and denominator, we prove the full two-sided Ridout inequality for &pi;, force at least three distinct values among any fifteen consecutive digit blocks, and show why rational approximation alone can never prove normality.</p>
+          <p class="zh">将 Roth 定理推广至分子与分母的任意有限素因子集合，证明 &pi; 的完整双侧 Ridout 不等式，迫使连续 15 个等长数字块至少取 3 种不同值，并揭示仅靠有理逼近为何无法证明正规性。</p>
         </div>
         <div>
-          <div class="card-meta">Lean 4.36.0 &middot; 64 Modules &middot; 37 Audited Endpoints</div>
+          <div class="card-meta">Lean 4.36.0 &middot; <span class="en">64 Modules &middot; 37 Audited Endpoints</span><span class="zh">64 个模块 &middot; 37 条核验端点</span></div>
           <div class="actions">
-            <a class="btn btn-primary" href="papers/02-pi-ridout-theorem/">Read Online</a>
+            <a class="btn btn-primary" href="papers/02-pi-ridout-theorem/"><span class="en">Read Online</span><span class="zh">在线阅读</span></a>
             <a class="btn" href="papers/02-pi-ridout-theorem/main.pdf">PDF</a>
             <a class="btn" href="https://github.com/YinkaiYu/math/tree/main/papers/02-pi-ridout-theorem/lean/Main.lean">Lean</a>
           </div>
@@ -254,14 +268,16 @@
 
       <article class="card">
         <div>
-          <div class="card-num">Paper 03 &middot; Combinatorics on Words</div>
-          <h2>Separated words have complexity at least 3<em>k</em></h2>
-          <p>If long repeated patterns in an infinite sequence can never sit too close together, how many distinct length-<em>k</em> words must appear? Across every finite alphabet, the sharp threshold is 3<em>k</em>—and it is already achieved on {0, 1}.</p>
+          <div class="card-num">Paper 03 &middot; <span class="en">Combinatorics on Words</span><span class="zh">词组合学</span></div>
+          <h2 class="en">Separated words have complexity at least 3<em>k</em></h2>
+          <h2 class="zh">分离字的复杂度至少为 3<em>k</em></h2>
+          <p class="en">If long repeated patterns in an infinite sequence can never sit too close together, how many distinct length-<em>k</em> words must appear? Across every finite alphabet, the sharp threshold is 3<em>k</em>—and it is already achieved on {0, 1}.</p>
+          <p class="zh">若一条无穷序列中较长的重复片段永远不能靠得太近，那么长度为 <em>k</em> 的不同子词至少要出现多少个？在任意有限字母表上，精确阈值都是 3<em>k</em>，且在二元字母表 {0, 1} 上即已达紧。</p>
         </div>
         <div>
-          <div class="card-meta">Lean 4.36.0 &middot; 10 Modules &middot; 49 Audited Endpoints</div>
+          <div class="card-meta">Lean 4.36.0 &middot; <span class="en">10 Modules &middot; 49 Audited Endpoints</span><span class="zh">10 个模块 &middot; 49 条核验端点</span></div>
           <div class="actions">
-            <a class="btn btn-primary" href="papers/03-complexity-repetition-dichotomy/">Read Online</a>
+            <a class="btn btn-primary" href="papers/03-complexity-repetition-dichotomy/"><span class="en">Read Online</span><span class="zh">在线阅读</span></a>
             <a class="btn" href="papers/03-complexity-repetition-dichotomy/main.pdf">PDF</a>
             <a class="btn" href="https://github.com/YinkaiYu/math/tree/main/papers/03-complexity-repetition-dichotomy/lean/Main.lean">Lean</a>
           </div>
@@ -270,14 +286,16 @@
 
       <article class="card">
         <div>
-          <div class="card-num">Paper 04 &middot; Analytic Number Theory</div>
-          <h2>Polynomial Weyl sums up to degree <em>o</em>(&radic;log <em>B</em>)</h2>
-          <p>Classical uniform exponential-sum bounds break down once the polynomial degree reaches (log <em>B</em>)<sup>1/3</sup>. Using simultaneous Taylor shifts, we push cancellation all the way to <em>o</em>(&radic;log <em>B</em>) and derive sharp square-root discrepancy and Gaussian fluctuations across varying integer bases.</p>
+          <div class="card-num">Paper 04 &middot; <span class="en">Analytic Number Theory</span><span class="zh">解析数论</span></div>
+          <h2 class="en">Polynomial Weyl sums up to degree <em>o</em>(&radic;log <em>B</em>)</h2>
+          <h2 class="zh">次数达 <em>o</em>(&radic;log <em>B</em>) 的多项式 Weyl 和</h2>
+          <p class="en">Classical uniform exponential-sum bounds break down once the polynomial degree reaches (log <em>B</em>)<sup>1/3</sup>. Using simultaneous Taylor shifts, we push cancellation all the way to <em>o</em>(&radic;log <em>B</em>) and derive sharp square-root discrepancy and Gaussian fluctuations across varying integer bases.</p>
+          <p class="zh">经典一致指数和估计在多项式次数达到 (log <em>B</em>)<sup>1/3</sup> 时失效。本文利用高阶 Taylor 同步平移将抵消推进至 <em>o</em>(&radic;log <em>B</em>)，并导出变进制下的尖锐平方根偏差与高斯涨落。</p>
         </div>
         <div>
-          <div class="card-meta">Lean 4.36.0 &middot; 4 Modules &middot; 69 Audited Endpoints</div>
+          <div class="card-meta">Lean 4.36.0 &middot; <span class="en">4 Modules &middot; 69 Audited Endpoints</span><span class="zh">4 个模块 &middot; 69 条核验端点</span></div>
           <div class="actions">
-            <a class="btn btn-primary" href="papers/04-uniform-vinogradov-multibase/">Read Online</a>
+            <a class="btn btn-primary" href="papers/04-uniform-vinogradov-multibase/"><span class="en">Read Online</span><span class="zh">在线阅读</span></a>
             <a class="btn" href="papers/04-uniform-vinogradov-multibase/main.pdf">PDF</a>
             <a class="btn" href="https://github.com/YinkaiYu/math/tree/main/papers/04-uniform-vinogradov-multibase/lean/Main.lean">Lean</a>
           </div>
@@ -286,14 +304,16 @@
 
       <article class="card">
         <div>
-          <div class="card-num">Paper 05 &middot; BBP Dynamics &amp; Potential Games</div>
-          <h2>Can BBP equidistribution force normality?</h2>
-          <p>BBP and Euler–Beta series for &pi; obey an exact mod-<em>p</em> reciprocity law and equidistribute across prime bands—yet even full two-sided Ridout bounds still leave a full-dimension set of non-normal numbers that omit words in every base.</p>
+          <div class="card-num">Paper 05 &middot; <span class="en">BBP Dynamics &amp; Potential Games</span><span class="zh">BBP 动力系统与势博弈</span></div>
+          <h2 class="en">Can BBP equidistribution force normality?</h2>
+          <h2 class="zh">BBP 均匀分布能否迫出正规性？</h2>
+          <p class="en">BBP and Euler–Beta series for &pi; obey an exact mod-<em>p</em> reciprocity law and equidistribute across prime bands—yet even full two-sided Ridout bounds still leave a full-dimension set of non-normal numbers that omit words in every base.</p>
+          <p class="zh">&pi; 的 BBP 与 Euler–Beta 级数满足精确的模 <em>p</em> 互反律并在素数带上均匀分布；然而即便叠加完整的双侧 Ridout 界，仍存在豪斯多夫维数为 1 的非正规数集合，在每个进制中都缺失指定子词。</p>
         </div>
         <div>
-          <div class="card-meta">Lean 4.36.0 &middot; 7 Modules &middot; 74 Audited Endpoints</div>
+          <div class="card-meta">Lean 4.36.0 &middot; <span class="en">7 Modules &middot; 74 Audited Endpoints</span><span class="zh">7 个模块 &middot; 74 条核验端点</span></div>
           <div class="actions">
-            <a class="btn btn-primary" href="papers/05-bbp-interpolation-normality-barriers/">Read Online</a>
+            <a class="btn btn-primary" href="papers/05-bbp-interpolation-normality-barriers/"><span class="en">Read Online</span><span class="zh">在线阅读</span></a>
             <a class="btn" href="papers/05-bbp-interpolation-normality-barriers/main.pdf">PDF</a>
             <a class="btn" href="https://github.com/YinkaiYu/math/tree/main/papers/05-bbp-interpolation-normality-barriers/lean/Main.lean">Lean</a>
           </div>
@@ -302,14 +322,16 @@
 
       <article class="card">
         <div>
-          <div class="card-num">Paper 06 &middot; Ergodic Optimization &amp; Harmonic Analysis</div>
-          <h2>Ergodic optimization and radian Gauss sums on missing-digit Cantor sets</h2>
-          <p>What is the lowest trigonometric degree that can detect a single missing digit in base <em>b</em>? Exactly <em>b</em> &minus; 1. For radian Gauss sums on missing-digit Cantor sets, base 3 (omitting digit 1) turns out to be the unique case admitting a positive minimum, attained on a single period-4 orbit.</p>
+          <div class="card-num">Paper 06 &middot; <span class="en">Ergodic Optimization &amp; Harmonic Analysis</span><span class="zh">遍历最优化与调和分析</span></div>
+          <h2 class="en">Ergodic optimization and radian Gauss sums on missing-digit Cantor sets</h2>
+          <h2 class="zh">缺位康托集上的遍历最优化与弧度高斯和</h2>
+          <p class="en">What is the lowest trigonometric degree that can detect a single missing digit in base <em>b</em>? Exactly <em>b</em> &minus; 1. For radian Gauss sums on missing-digit Cantor sets, base 3 (omitting digit 1) turns out to be the unique case admitting a positive minimum, attained on a single period-4 orbit.</p>
+          <p class="zh">检测 <em>b</em> 进制展开缺失某一位数字最低需要多少次三角多项式？答案恰好是 <em>b</em> &minus; 1。对于缺位康托集上的弧度高斯和，三进制缺数字 1 是唯一允许正极小值的情形，且由一条四周期轨道唯一实现。</p>
         </div>
         <div>
-          <div class="card-meta">Lean 4.36.0 &middot; 5 Modules &middot; 72 Audited Endpoints</div>
+          <div class="card-meta">Lean 4.36.0 &middot; <span class="en">5 Modules &middot; 72 Audited Endpoints</span><span class="zh">5 个模块 &middot; 72 条核验端点</span></div>
           <div class="actions">
-            <a class="btn btn-primary" href="papers/06-ergodic-optimization-cantor-gauss/">Read Online</a>
+            <a class="btn btn-primary" href="papers/06-ergodic-optimization-cantor-gauss/"><span class="en">Read Online</span><span class="zh">在线阅读</span></a>
             <a class="btn" href="papers/06-ergodic-optimization-cantor-gauss/main.pdf">PDF</a>
             <a class="btn" href="https://github.com/YinkaiYu/math/tree/main/papers/06-ergodic-optimization-cantor-gauss/lean/Main.lean">Lean</a>
           </div>
@@ -321,7 +343,7 @@
   <footer>
     <span>&copy; 2026 Yin-Kai Yu &middot; Apache-2.0 License</span>
     <span>
-      <a href="https://github.com/YinkaiYu/math">Source &amp; Lean Proofs</a> &middot;
+      <a href="https://github.com/YinkaiYu/math"><span class="en">Source &amp; Lean Proofs</span><span class="zh">源码与 Lean 证明</span></a> &middot;
       <a href="mailto:yuyinkai@iphy.ac.cn">yuyinkai@iphy.ac.cn</a>
     </span>
   </footer>
@@ -329,18 +351,34 @@
   <script>
     (function () {
       const root = document.documentElement;
+      const body = document.body;
+      const langBtn = document.getElementById("lang-toggle");
       const themeBtn = document.getElementById("theme-toggle");
 
+      function setLang(lang) {
+        body.setAttribute("data-lang", lang);
+        root.setAttribute("lang", lang === "zh" ? "zh-CN" : "en");
+        langBtn.textContent = lang === "zh" ? "EN" : "中文";
+        document.title = lang === "zh"
+          ? "math — 余胤恺 | 形式化验证数学论文集"
+          : "math — Yin-Kai Yu | Formally Verified Mathematical Research";
+        try { localStorage.setItem("paper-lang", lang); } catch (_) {}
+      }
       function setTheme(theme) {
         root.setAttribute("data-theme", theme);
         themeBtn.textContent = theme === "dark" ? "Light" : "Dark";
-        try { localStorage.setItem("math_portal_theme", theme); } catch (_) {}
+        try { localStorage.setItem("paper-theme", theme); } catch (_) {}
       }
 
-      let savedTheme = null;
-      try { savedTheme = localStorage.getItem("math_portal_theme"); } catch (_) {}
+      let savedLang = null, savedTheme = null;
+      try {
+        savedLang = localStorage.getItem("paper-lang");
+        savedTheme = localStorage.getItem("paper-theme");
+      } catch (_) {}
+      if (savedLang === "zh" || savedLang === "en") setLang(savedLang);
       if (savedTheme === "dark" || savedTheme === "light") setTheme(savedTheme);
 
+      langBtn.addEventListener("click", () => setLang(body.getAttribute("data-lang") === "zh" ? "en" : "zh"));
       themeBtn.addEventListener("click", () => setTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark"));
     })();
   </script>

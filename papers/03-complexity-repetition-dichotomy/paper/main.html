@@ -353,9 +353,9 @@
         <button class="btn toc-toggle" id="tocToggle" type="button"><span class="lang-en">Contents</span><span class="lang-zh">目录</span></button>
         <a class="btn btn-primary" href="main.pdf"><span class="lang-en">Download PDF</span><span class="lang-zh">下载 PDF</span></a>
         <button class="btn" id="bibBtn" type="button"><span class="lang-en">Copy BibTeX</span><span class="lang-zh">复制 BibTeX</span></button>
-        <a class="btn" href="https://github.com/YinkaiYu/pi-nomality/blob/main/paper/main.md" target="_blank" rel="noopener">Markdown</a>
-        <a class="btn" href="https://github.com/YinkaiYu/pi-nomality/blob/main/lean/Main.lean" target="_blank" rel="noopener">Lean 4</a>
-        <a class="btn" href="https://github.com/YinkaiYu/pi-nomality" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://github.com/YinkaiYu/math/blob/main/papers/03-complexity-repetition-dichotomy/paper/main.md" target="_blank" rel="noopener">Markdown</a>
+        <a class="btn" href="https://github.com/YinkaiYu/math/blob/main/papers/03-complexity-repetition-dichotomy/lean/Main.lean" target="_blank" rel="noopener">Lean 4</a>
+        <a class="btn" href="https://github.com/YinkaiYu/math/tree/main/papers/03-complexity-repetition-dichotomy" target="_blank" rel="noopener">GitHub</a>
         <button class="btn" id="langBtn" type="button" aria-label="Switch language">中文</button>
         <button class="btn" id="themeBtn" type="button" aria-label="Toggle color theme"><span class="lang-en">Theme</span><span class="lang-zh">主题</span></button>
       </div>
@@ -545,7 +545,7 @@
   <figcaption><strong>Figure 1. </strong>Left: the complexity threshold three separates eventually periodic and linear low-complexity regimes from all aperiodic separated words, with equality achieved on <span class="math-inline">$\{0,1\}$</span>. Right: contracting paths through internal vertices of indegree and outdegree one reduces any surplus <span class="math-inline">$2$</span> strongly connected Rauzy component to at most <span class="math-inline">$4$</span> vertices and <span class="math-inline">$6$</span> arcs, forcing a close repetition witness along any stay of length at least <span class="math-inline">$35(p+2)$</span>.</figcaption>
 </figure>
 <h3 id="sec-1-2" class="subsec-heading"><span class="sec-num">1.2.</span> AI Disclosure</h3>
-<p>The author discloses that artificial intelligence systems assisted in developing the companion formalization and preparing this manuscript. Specifically, Google Gemini (Neon) and OpenAI&#x27;s GPT-6.2 Astra assisted in deriving the combinatorial arguments, constructing the Padé and block-annihilation certificates, drafting the Lean 4.36.0 proofs, and preparing and cross-checking the LaTeX exposition and bibliography. Yin-Kai Yu formulated the research problem, directed the automated verification workflow, reviewed the statements, and takes full responsibility for the content.</p>
+<p>The author discloses that artificial intelligence systems assisted in developing the companion formalization and preparing this manuscript. Specifically, Google Gemini (Neon) and OpenAI&#x27;s GPT-6.2 Astra assisted in deriving the combinatorial arguments, constructing the Padé and block-annihilation certificates, drafting the Lean 4.36.0 proofs, and preparing and cross-checking the LaTeX exposition and bibliography. Yin-Kai Yu formulated the research problem, directed the automated verification workflow, reviewed the manuscript with partial understanding of the technical details, and takes authorial responsibility for the work.</p>
 <h2 id="sec-2" class="sec-heading"><span class="sec-num">2.</span> Separation and the Rauzy Graph Surplus-Two Mechanism</h2>
 <h3 id="sec-2-1" class="subsec-heading"><span class="sec-num">2.1.</span> Separation, signed separation, and smooth-part bounds</h3>
 <p>For an infinite word <span class="math-inline">$w = (w_n)_{n \ge 0}$</span> over a finite alphabet <span class="math-inline">$\Sigma$</span>, write <span class="math-inline">$w[i, i+L)$</span> for the factor <span class="math-inline">$w_i w_{i+1} \cdots w_{i+L-1}$</span> of length <span class="math-inline">$L$</span>, and let <span class="math-inline">$p_w(k)$</span> count the distinct factors of length <span class="math-inline">$k$</span> in <span class="math-inline">$w$</span>. An infinite word <span class="math-inline">$w$</span> is <em>aperiodic</em> if for every shift <span class="math-inline">$s \ge 1$</span> and threshold <span class="math-inline">$M \ge 0$</span> there exists <span class="math-inline">$n \ge M$</span> with <span class="math-inline">$w_n \ne w_{n+s}$</span>.</p>
@@ -974,7 +974,7 @@ r\bigl(N 2^{m+1} + 2q + 1\bigr) &= (-1)^{N 2^m + q} r\bigl(N 2^m + q\bigr) \\
   <figcaption><strong>图 1：</strong>左：复杂度阈值 <span class="math-inline">$3$</span> 将最终周期及线性低复杂度域与全部非周期分离字隔开，且在 <span class="math-inline">$\{0,1\}$</span> 上取得等号。右：将通过入度与出度均为 <span class="math-inline">$1$</span> 之内部顶点的路径收缩后，任意分支盈余 <span class="math-inline">$2$</span> 的强连通 Rauzy 分量至多缩并为 <span class="math-inline">$4$</span> 个顶点与 <span class="math-inline">$6$</span> 条有向弧，并在任意长度至少为 <span class="math-inline">$35(p+2)$</span> 的驻留片段上迫出紧邻重复见证。</figcaption>
 </figure>
 <h3 id="sec-1-2-zh" class="subsec-heading"><span class="sec-num">1.2.</span> 人工智能使用说明</h3>
-<p>作者披露，人工智能系统参与协助开发了配套形式化证明与本手稿撰写。具体而言，Google Gemini (Neon) 与 OpenAI 的 GPT-6.2 Astra 协助推导了组合论证、构造了 Padé 与块消去证书、编写了 Lean 4.36.0 形式化证明并交叉核查了 LaTeX 行文与文献条目。Yin-Kai Yu 提出了研究问题、主导了自动验证流程、审定了全部结论，并对本文内容承担完全责任。</p>
+<p>作者披露，人工智能系统参与协助开发了配套形式化证明与本手稿撰写。具体而言，Google Gemini (Neon) 与 OpenAI 的 GPT-6.2 Astra 协助推导了组合论证、构造了 Padé 与块消去证书、编写了 Lean 4.36.0 形式化证明并交叉核查了 LaTeX 行文与文献条目。Yin-Kai Yu 提出了研究问题，统筹了自动化验证流程，在部分理解技术细节的基础上审阅了全稿并承担作者责任。</p>
 <h2 id="sec-2-zh" class="sec-heading"><span class="sec-num">2.</span> 分离性与 Rauzy 图盈余二机制</h2>
 <h3 id="sec-2-1-zh" class="subsec-heading"><span class="sec-num">2.1.</span> 分离性、符号分离性与光滑部分下界</h3>
 <p>对有限字母表 <span class="math-inline">$\Sigma$</span> 上的无穷字 <span class="math-inline">$w=(w_n)_{n\ge 0}$</span>，记 <span class="math-inline">$w[i,i+L)$</span> 为长度为 <span class="math-inline">$L$</span> 的子词 <span class="math-inline">$w_i w_{i+1}\cdots w_{i+L-1}$</span>，并记 <span class="math-inline">$p_w(k)$</span> 为 <span class="math-inline">$w$</span> 中长度 <span class="math-inline">$k$</span> 的不同子词个数。若对任意步长 <span class="math-inline">$s\ge 1$</span> 与阈值 <span class="math-inline">$M\ge 0$</span> 皆存在 <span class="math-inline">$n\ge M$</span> 使 <span class="math-inline">$w_n\ne w_{n+s}$</span>，则称 <span class="math-inline">$w$</span> 为<em>非周期的</em>。</p>
@@ -1325,7 +1325,7 @@ r\bigl(N 2^{m+1} + 2q + 1\bigr) &= (-1)^{N 2^m + q} r\bigl(N 2^m + q\bigr) \\
   year         = {2026},
   month        = {December},
   note         = {Preprint and Lean 4 formalization},
-  url          = {https://github.com/YinkaiYu/pi-nomality}
+  url          = {https://github.com/YinkaiYu/math/tree/main/papers/03-complexity-repetition-dichotomy}
 }</pre>
     <div style="display:flex;justify-content:flex-end;gap:0.5rem;">
       <button class="btn btn-primary" id="copyBib" type="button">Copy to Clipboard</button>

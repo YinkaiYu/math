@@ -27,8 +27,8 @@ MD_PATH = PAPER_DIR / "main.md"
 HTML_PATH = PAPER_DIR / "main.html"
 REFDOC_PATH = ROOT / "docs" / "references.md"
 
-REPO_URL = "https://github.com/YinkaiYu/pi-nomality"
-PAGES_URL = "https://www.yykspace.com/pi-nomality/complexity-threshold/"
+REPO_URL = "https://github.com/YinkaiYu/math"
+PAGES_URL = "https://www.yykspace.com/math/papers/03-complexity-repetition-dichotomy/"
 
 TEX_MACROS = [
     (re.compile(r"\\Z(?![A-Za-z])"), r"\\mathbb{Z}"),
@@ -1158,7 +1158,7 @@ def build_bibtex_entry() -> str:
   year         = {2026},
   month        = {December},
   note         = {Preprint and Lean 4 formalization},
-  url          = {https://github.com/YinkaiYu/pi-nomality}
+  url          = {https://github.com/YinkaiYu/math/tree/main/papers/03-complexity-repetition-dichotomy}
 }"""
 
 
@@ -1648,9 +1648,9 @@ def build_outputs() -> tuple[str, str, str]:
         <button class="btn toc-toggle" id="tocToggle" type="button"><span class="lang-en">Contents</span><span class="lang-zh">目录</span></button>
         <a class="btn btn-primary" href="main.pdf"><span class="lang-en">Download PDF</span><span class="lang-zh">下载 PDF</span></a>
         <button class="btn" id="bibBtn" type="button"><span class="lang-en">Copy BibTeX</span><span class="lang-zh">复制 BibTeX</span></button>
-        <a class="btn" href="{REPO_URL}/blob/main/paper/main.md" target="_blank" rel="noopener">Markdown</a>
-        <a class="btn" href="{REPO_URL}/blob/main/lean/Main.lean" target="_blank" rel="noopener">Lean 4</a>
-        <a class="btn" href="{REPO_URL}" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="{REPO_URL}/blob/main/papers/03-complexity-repetition-dichotomy/paper/main.md" target="_blank" rel="noopener">Markdown</a>
+        <a class="btn" href="{REPO_URL}/blob/main/papers/03-complexity-repetition-dichotomy/lean/Main.lean" target="_blank" rel="noopener">Lean 4</a>
+        <a class="btn" href="{REPO_URL}/tree/main/papers/03-complexity-repetition-dichotomy" target="_blank" rel="noopener">GitHub</a>
         <button class="btn" id="langBtn" type="button" aria-label="Switch language">中文</button>
         <button class="btn" id="themeBtn" type="button" aria-label="Toggle color theme"><span class="lang-en">Theme</span><span class="lang-zh">主题</span></button>
       </div>

@@ -5,7 +5,7 @@
 <p><strong>Yin-Kai Yu</strong> &middot; Institute of Physics, Chinese Academy of Sciences</p>
 
 <p>
-  <a href="paper/main.html"><img src="https://img.shields.io/badge/Bilingual%20Reader-EN%20%2F%20%E4%B8%AD%E6%96%87-1b365d?style=flat-square" alt="Bilingual Reader"></a>
+  <a href="paper/main.html"><img src="https://img.shields.io/badge/Web%20Reader-HTML-1b365d?style=flat-square" alt="Web Reader"></a>
   <a href="paper/main.pdf"><img src="https://img.shields.io/badge/Manuscript-PDF%20(32%20pp.)-7a1f3d?style=flat-square" alt="PDF Manuscript"></a>
   <a href="lean/Main.lean"><img src="https://img.shields.io/badge/Lean-v4.36.0-3b5998?style=flat-square" alt="Lean 4.36.0"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-555555?style=flat-square" alt="License: Apache-2.0"></a>
@@ -57,7 +57,7 @@ All 69 audited declarations in [lean/Main.lean](lean/Main.lean) depend exclusive
 │   ├── main.tex                             # 32-page Palatino LaTeX manuscript
 │   ├── main.pdf                             # Compiled PDF edition
 │   ├── main.md                              # Synchronized GitHub Markdown edition
-│   ├── main.html                            # Interactive bilingual (EN / 中文) KaTeX reader
+│   ├── main.html                            # Interactive KaTeX web reader
 │   ├── refs.bib                             # Crossref/archive-verified BibTeX database (48 entries)
 │   └── figures/
 │       ├── vmvt-degree-regimes.svg          # Synchronized vector Figure 1

@@ -353,9 +353,9 @@
         <button class="btn toc-toggle" id="tocToggle" type="button"><span class="lang-en">Contents</span><span class="lang-zh">目录</span></button>
         <a class="btn btn-primary" href="main.pdf"><span class="lang-en">Download PDF</span><span class="lang-zh">下载 PDF</span></a>
         <button class="btn" id="bibBtn" type="button"><span class="lang-en">Copy BibTeX</span><span class="lang-zh">复制 BibTeX</span></button>
-        <a class="btn" href="https://github.com/YinkaiYu/pi-nomality/blob/main/papers/03-bbp-interpolation-normality-barriers/paper/main.md" target="_blank" rel="noopener">Markdown</a>
-        <a class="btn" href="https://github.com/YinkaiYu/pi-nomality/blob/main/papers/03-bbp-interpolation-normality-barriers/lean/Main.lean" target="_blank" rel="noopener">Lean 4</a>
-        <a class="btn" href="https://github.com/YinkaiYu/pi-nomality" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://github.com/YinkaiYu/math/blob/main/papers/05-bbp-interpolation-normality-barriers/paper/main.md" target="_blank" rel="noopener">Markdown</a>
+        <a class="btn" href="https://github.com/YinkaiYu/math/blob/main/papers/05-bbp-interpolation-normality-barriers/lean/Main.lean" target="_blank" rel="noopener">Lean 4</a>
+        <a class="btn" href="https://github.com/YinkaiYu/math/tree/main/papers/05-bbp-interpolation-normality-barriers" target="_blank" rel="noopener">GitHub</a>
         <button class="btn" id="langBtn" type="button" aria-label="Switch language">中文</button>
         <button class="btn" id="themeBtn" type="button" aria-label="Toggle color theme"><span class="lang-en">Theme</span><span class="lang-zh">主题</span></button>
       </div>
@@ -655,7 +655,7 @@
   <figcaption><strong>Figure 1. </strong>Left: exact discrete residues <span class="math-inline">$5 S_K \bmod 5 \in \mathbb{F}_5$</span> across the block <span class="math-inline">$K \in [5, 10)$</span> (<span class="math-inline">$p = 5$</span>, <span class="math-inline">$\ell = 1$</span>, <span class="math-inline">$m = 2$</span>) from Theorem <a class="xref" data-target="theorem-1-1" href="#theorem-1-1">1.1</a>, staying flat at <span class="math-inline">$(2, 2)$</span> (<span class="math-inline">$S_0 \equiv 2$</span>) on <span class="math-inline">$d \in \{0, 1\}$</span>, stepping through <span class="math-inline">$(3, 2, 1)$</span> on the active transition <span class="math-inline">$d \in \{2, 3, 4\}$</span>, and closing onto <span class="math-inline">$S_1 \equiv 1$</span> at <span class="math-inline">$K = 10$</span>. Right: pairwise-disjoint flat-plateau prime bands <span class="math-inline">$\mathcal{P}_{N,\ell}^{(R)}$</span> above <span class="math-inline">$2 K_b(n)+1$</span> and automatic disjointness of the base <span class="math-inline">$2$</span> and base <span class="math-inline">$3$</span> first-plateau bands.</figcaption>
 </figure>
 <h3 id="sec-1-2" class="subsec-heading"><span class="sec-num">1.2.</span> AI Disclosure</h3>
-<p>The author discloses that artificial intelligence systems assisted in developing the companion formalization and preparing this manuscript. Specifically, Google Gemini (Neon) and OpenAI&#x27;s GPT-6.2 Astra assisted in deriving the reciprocity and potential-game arguments, checking the analytic countermodels and bibliographic metadata, drafting the Lean 4.36.0 proofs, and preparing the LaTeX exposition. Yin-Kai Yu formulated the research problem, directed the automated verification workflow, reviewed every theorem and proof, and takes full responsibility for the content.</p>
+<p>The author discloses that artificial intelligence systems assisted in developing the companion formalization and preparing this manuscript. Specifically, Google Gemini (Neon) and OpenAI&#x27;s GPT-6.2 Astra assisted in deriving the reciprocity and potential-game arguments, checking the analytic countermodels and bibliographic metadata, drafting the Lean 4.36.0 proofs, and preparing the LaTeX exposition. Yin-Kai Yu formulated the research problem, directed the automated verification workflow, reviewed the manuscript with partial understanding of the technical details, and takes authorial responsibility for the work.</p>
 <h2 id="sec-2" class="sec-heading"><span class="sec-num">2.</span> Complete Multi-Scale Euler–Beta CRT Reciprocity</h2>
 <p>We establish the analytic convergence, denominator support, and complete modulo <span class="math-inline">$p$</span> reciprocity law for the Euler–Beta series <a class="xref" data-target="eq-1-1" href="#eq-1-1">(1.1)</a>.</p>
 <h3 id="sec-2-1" class="subsec-heading"><span class="sec-num">2.1.</span> Beta integral, double-factorial identity, and geometric tail</h3>
@@ -1610,7 +1610,7 @@ t_{j+1} &= t_j - 2^j c_{j+1}^2, & \pi_k(\kappa') &:= \frac{(a_k + b_k)^2}{4 t_k}
   <figcaption><strong>图 1：</strong>左图：由定理 <a class="xref" data-target="theorem-1-1-zh" href="#theorem-1-1-zh">1.1</a> 给出的区块 <span class="math-inline">$K \in [5, 10)$</span>（<span class="math-inline">$p = 5$</span>、<span class="math-inline">$\ell = 1$</span>、<span class="math-inline">$m = 2$</span>）上的精确离散余数 <span class="math-inline">$5 S_K \bmod 5 \in \mathbb{F}_5$</span>，在 <span class="math-inline">$d \in \{0, 1\}$</span> 上平坦保持于 <span class="math-inline">$(2, 2)$</span>（<span class="math-inline">$S_0 \equiv 2$</span>），随后在活跃过渡区 <span class="math-inline">$d \in \{2, 3, 4\}$</span> 依次步进 <span class="math-inline">$(3, 2, 1)$</span>，并在 <span class="math-inline">$K = 10$</span> 处闭合至 <span class="math-inline">$S_1 \equiv 1$</span>。右图：位于 <span class="math-inline">$2 K_b(n)+1$</span> 上方的两两不交平坦平台素数频带 <span class="math-inline">$\mathcal{P}_{N,\ell}^{(R)}$</span>，以及进制 <span class="math-inline">$2$</span> 与进制 <span class="math-inline">$3$</span> 第一平台频带的自动不交性。</figcaption>
 </figure>
 <h3 id="sec-1-2-zh" class="subsec-heading"><span class="sec-num">1.2.</span> 人工智能辅助说明</h3>
-<p>作者声明人工智能系统辅助了伴随形式化开发与本文撰写。具体而言，Google Gemini（Neon）与 OpenAI 的 GPT-6.2 Astra 协助推导了互反律与势博弈论证、核验了解析反例模型与文献元数据、起草了 Lean 4.36.0 证明并整理了 LaTeX 文本。Yin-Kai Yu 提出了研究问题，主导了自动化验证流程，审阅了全部定理与证明，并对全文内容负全部责任。</p>
+<p>作者声明人工智能系统辅助了伴随形式化开发与本文撰写。具体而言，Google Gemini（Neon）与 OpenAI 的 GPT-6.2 Astra 协助推导了互反律与势博弈论证、核验了解析反例模型与文献元数据、起草了 Lean 4.36.0 证明并整理了 LaTeX 文本。Yin-Kai Yu 提出了研究问题，统筹了自动化验证流程，在部分理解技术细节的基础上审阅了全稿并承担作者责任。</p>
 <h2 id="sec-2-zh" class="sec-heading"><span class="sec-num">2.</span> 完备多尺度 Euler–Beta CRT 互反律</h2>
 <p>本节建立 Euler–Beta 级数 <a class="xref" data-target="eq-1-1-zh" href="#eq-1-1-zh">(1.1)</a> 的解析收敛性、分母素数支撑集与完备模 <span class="math-inline">$p$</span> 互反律。</p>
 <h3 id="sec-2-1-zh" class="subsec-heading"><span class="sec-num">2.1.</span> Beta 积分、双阶乘恒等式与几何余项</h3>
@@ -2410,7 +2410,7 @@ t_{j+1} &= t_j - 2^j c_{j+1}^2, & \pi_k(\kappa') &:= \frac{(a_k + b_k)^2}{4 t_k}
   year         = {2026},
   month        = {December},
   note         = {Preprint and Lean 4 formalization},
-  url          = {https://github.com/YinkaiYu/pi-nomality}
+  url          = {https://github.com/YinkaiYu/math/tree/main/papers/05-bbp-interpolation-normality-barriers}
 }</pre>
     <div style="display:flex;justify-content:flex-end;gap:0.5rem;">
       <button class="btn btn-primary" id="copyBib" type="button">Copy to Clipboard</button>

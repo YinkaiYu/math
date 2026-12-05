@@ -166,8 +166,8 @@ ZH_MAP = {
     r"""AI Disclosure""":
     r"""人工智能辅助说明""",
 
-    r"""The author discloses that artificial intelligence systems assisted in developing the companion formalization and preparing this manuscript. Specifically, Google Gemini (Neon) and OpenAI's GPT-6.2 Astra assisted in deriving the reciprocity and potential-game arguments, checking the analytic countermodels and bibliographic metadata, drafting the Lean~4.36.0 proofs, and preparing the LaTeX exposition. Yin-Kai Yu formulated the research problem, directed the automated verification workflow, reviewed every theorem and proof, and takes full responsibility for the content.""":
-    r"""作者声明人工智能系统辅助了伴随形式化开发与本文撰写。具体而言，Google Gemini（Neon）与 OpenAI 的 GPT-6.2 Astra 协助推导了互反律与势博弈论证、核验了解析反例模型与文献元数据、起草了 Lean~4.36.0 证明并整理了 LaTeX 文本。Yin-Kai Yu 提出了研究问题，主导了自动化验证流程，审阅了全部定理与证明，并对全文内容负全部责任。""",
+    r"""The author discloses that artificial intelligence systems assisted in developing the companion formalization and preparing this manuscript. Specifically, Google Gemini (Neon) and OpenAI's GPT-6.2 Astra assisted in deriving the reciprocity and potential-game arguments, checking the analytic countermodels and bibliographic metadata, drafting the Lean~4.36.0 proofs, and preparing the LaTeX exposition. Yin-Kai Yu formulated the research problem, directed the automated verification workflow, reviewed the manuscript with partial understanding of the technical details, and takes authorial responsibility for the work.""":
+    r"""作者声明人工智能系统辅助了伴随形式化开发与本文撰写。具体而言，Google Gemini（Neon）与 OpenAI 的 GPT-6.2 Astra 协助推导了互反律与势博弈论证、核验了解析反例模型与文献元数据、起草了 Lean~4.36.0 证明并整理了 LaTeX 文本。Yin-Kai Yu 提出了研究问题，统筹了自动化验证流程，在部分理解技术细节的基础上审阅了全稿并承担作者责任。""",
 
     r"""Complete Multi-Scale Euler--Beta CRT Reciprocity""":
     r"""完备多尺度 Euler--Beta CRT 互反律""",

@@ -3,7 +3,7 @@
 **Yin-Kai Yu**  
 *Institute of Physics, Chinese Academy of Sciences* · [yuyinkai@iphy.ac.cn](mailto:yuyinkai@iphy.ac.cn) · December 2026
 
-[PDF Edition](main.pdf) · [Online HTML Reader](https://www.yykspace.com/pi-nomality/uniform-vinogradov-multibase/) · [LaTeX Source](main.tex) · [BibTeX](refs.bib) · [Lean 4 Formalization](../lean/Main.lean)
+[PDF Edition](main.pdf) · [Online HTML Reader](https://www.yykspace.com/math/papers/04-uniform-vinogradov-multibase/) · [LaTeX Source](main.tex) · [BibTeX](refs.bib) · [Lean 4 Formalization](../lean/Main.lean)
 
 ---
 
@@ -192,7 +192,7 @@ Classical metric discrepancy and limit theorems for $\{b^n x\}$—including Phil
 <a id="sec-1-3"></a>
 ### 1.3. AI Disclosure
 
-The author discloses that artificial intelligence systems assisted in developing the companion formalization and preparing this manuscript. Specifically, Google Gemini (Neon) and OpenAI's GPT-6.2 Astra assisted in structuring the uniform congruencing and multi-base discrepancy arguments, drafting the Lean 4.36.0 proofs, and preparing and cross-checking the LaTeX exposition and bibliography. Yin-Kai Yu formulated the research problem, directed the automated verification workflow, reviewed every statement and proof, and takes full responsibility for the content.
+The author discloses that artificial intelligence systems assisted in developing the companion formalization and preparing this manuscript. Specifically, Google Gemini (Neon) and OpenAI's GPT-6.2 Astra assisted in structuring the uniform congruencing and multi-base discrepancy arguments, drafting the Lean 4.36.0 proofs, and preparing and cross-checking the LaTeX exposition and bibliography. Yin-Kai Yu formulated the research problem, directed the automated verification workflow, reviewed the manuscript with partial understanding of the technical details, and takes authorial responsibility for the work.
 
 <a id="sec-2"></a>
 ## 2. Chebyshev Prime Supply and High-Taylor Separation

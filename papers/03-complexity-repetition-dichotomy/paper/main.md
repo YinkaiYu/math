@@ -3,7 +3,7 @@
 **Yin-Kai Yu**  
 *Institute of Physics, Chinese Academy of Sciences* · [yuyinkai@iphy.ac.cn](mailto:yuyinkai@iphy.ac.cn) · December 2026
 
-[PDF Edition](main.pdf) · [Online HTML Reader](https://www.yykspace.com/pi-nomality/complexity-threshold/) · [LaTeX Source](main.tex) · [BibTeX](refs.bib) · [Lean 4 Formalization](../lean/Main.lean)
+[PDF Edition](main.pdf) · [Online HTML Reader](https://www.yykspace.com/math/papers/03-complexity-repetition-dichotomy/) · [LaTeX Source](main.tex) · [BibTeX](refs.bib) · [Lean 4 Formalization](../lean/Main.lean)
 
 ---
 
@@ -112,7 +112,7 @@ On the Diophantine side, Ridout's theorem [[26](#ref-ridout1957), [27](#ref-rido
 <a id="sec-1-2"></a>
 ### 1.2. AI Disclosure
 
-The author discloses that artificial intelligence systems assisted in developing the companion formalization and preparing this manuscript. Specifically, Google Gemini (Neon) and OpenAI's GPT-6.2 Astra assisted in deriving the combinatorial arguments, constructing the Padé and block-annihilation certificates, drafting the Lean 4.36.0 proofs, and preparing and cross-checking the LaTeX exposition and bibliography. Yin-Kai Yu formulated the research problem, directed the automated verification workflow, reviewed the statements, and takes full responsibility for the content.
+The author discloses that artificial intelligence systems assisted in developing the companion formalization and preparing this manuscript. Specifically, Google Gemini (Neon) and OpenAI's GPT-6.2 Astra assisted in deriving the combinatorial arguments, constructing the Padé and block-annihilation certificates, drafting the Lean 4.36.0 proofs, and preparing and cross-checking the LaTeX exposition and bibliography. Yin-Kai Yu formulated the research problem, directed the automated verification workflow, reviewed the manuscript with partial understanding of the technical details, and takes authorial responsibility for the work.
 
 <a id="sec-2"></a>
 ## 2. Separation and the Rauzy Graph Surplus-Two Mechanism

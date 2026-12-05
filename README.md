@@ -7,7 +7,7 @@
 <p><strong>Yin-Kai Yu</strong> &middot; Institute of Physics, Chinese Academy of Sciences &middot; <a href="mailto:yuyinkai@iphy.ac.cn"><code>yuyinkai@iphy.ac.cn</code></a></p>
 
 <p>
-  <a href="https://www.yykspace.com/math/"><img src="https://img.shields.io/badge/Online%20Portal-EN%20%2F%20%E4%B8%AD%E6%96%87-1b365d?style=flat-square" alt="Online Bilingual Portal"></a>
+  <a href="https://www.yykspace.com/math/"><img src="https://img.shields.io/badge/Web%20Portal-HTML-1b365d?style=flat-square" alt="Web Portal"></a>
   <a href="https://github.com/YinkaiYu/math/actions/workflows/paper.yml"><img src="https://github.com/YinkaiYu/math/actions/workflows/paper.yml/badge.svg" alt="Papers CI"></a>
   <a href="https://github.com/YinkaiYu/math/actions/workflows/pages.yml"><img src="https://github.com/YinkaiYu/math/actions/workflows/pages.yml/badge.svg" alt="GitHub Pages"></a>
   <img src="https://img.shields.io/badge/Lean-v4.36.0-3b5998?style=flat-square" alt="Lean 4.36.0">
@@ -15,7 +15,7 @@
 </p>
 
 <p>
-  <a href="https://www.yykspace.com/math/">Interactive Bilingual Portal</a> &middot;
+  <a href="https://www.yykspace.com/math/">Web Portal</a> &middot;
   <a href="#papers">Papers</a> &middot;
   <a href="#formal-verification">Formal Verification</a> &middot;
   <a href="#local-verification">Local Verification</a>
@@ -25,7 +25,7 @@
 
 ---
 
-This repository collects six standalone research manuscripts together with their synchronized LaTeX, PDF, Markdown, and bilingual KaTeX web editions, vector figures, verified bibliographies, and Lean 4.36.0 formalizations.
+This repository collects six standalone research manuscripts together with their synchronized LaTeX, PDF, Markdown, and KaTeX web editions, vector figures, verified bibliographies, and Lean 4.36.0 formalizations.
 
 Every formalization uses only Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`, zero `native_decide`, and zero custom axioms. Where a paper builds on an external analytic theorem (such as separated-weight interpolation, Zeilberger–Zudilin's irrationality measure for $\pi$, or Bourgain–Chang's exponential-sum bound), that dependency is stated explicitly in the manuscript and separated from the formally verified components in each paper's `docs/verification.md`.
 
@@ -55,7 +55,7 @@ papers/<slug>/
 │   ├── refs.bib          # Verified BibTeX database (\bibliographystyle{plain})
 │   ├── main.pdf          # Compiled Palatino PDF manuscript
 │   ├── main.md           # Synchronized GitHub-native Markdown edition
-│   ├── main.html         # Standalone bilingual (EN / 中文) KaTeX reader
+│   ├── main.html         # Standalone KaTeX web reader
 │   └── figures/*.svg     # Synchronized vector diagrams
 ├── lean/                 # Pinned Lean 4.36.0 formalization (Main.lean + modules)
 ├── verification/         # Recorded cold-build manifests, axiom audits, and replay logs

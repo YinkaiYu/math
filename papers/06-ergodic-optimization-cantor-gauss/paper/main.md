@@ -3,7 +3,7 @@
 **Yin-Kai Yu**  
 *Institute of Physics, Chinese Academy of Sciences* · [yuyinkai@iphy.ac.cn](mailto:yuyinkai@iphy.ac.cn) · December 2026
 
-[PDF Edition](main.pdf) · [Online HTML Reader](https://www.yykspace.com/pi-nomality/ergodic-optimization-cantor-gauss/) · [LaTeX Source](main.tex) · [BibTeX](refs.bib) · [Lean 4 Formalization](../lean/Main.lean)
+[PDF Edition](main.pdf) · [Online HTML Reader](https://www.yykspace.com/math/papers/06-ergodic-optimization-cantor-gauss/) · [LaTeX Source](main.tex) · [BibTeX](refs.bib) · [Lean 4 Formalization](../lean/Main.lean)
 
 ---
 
@@ -224,7 +224,7 @@ Finally, quadratic Weyl sums and theta renormalization trace back to Hardy and L
 <a id="sec-1-2"></a>
 ### 1.2. AI Disclosure
 
-The author discloses that artificial intelligence systems assisted in developing the companion formalization and preparing this manuscript. Specifically, Google Gemini (Neon) and OpenAI's GPT-6.2 Astra assisted in deriving the coboundary and Bernstein certificates, checking the prime-grid and archimedean obstruction arguments, drafting the Lean 4.36.0 proofs, and preparing and cross-checking the LaTeX exposition and bibliography. Yin-Kai Yu formulated the research problem, directed the automated verification workflow, reviewed the statements, and takes full responsibility for the content; the formal verification boundary across the $72$ Lean 4.36.0 endpoints is detailed in the Verification Alignment remark at the end of Section [6](#sec-6).
+The author discloses that artificial intelligence systems assisted in developing the companion formalization and preparing this manuscript. Specifically, Google Gemini (Neon) and OpenAI's GPT-6.2 Astra assisted in deriving the coboundary and Bernstein certificates, checking the prime-grid and archimedean obstruction arguments, drafting the Lean 4.36.0 proofs, and preparing and cross-checking the LaTeX exposition and bibliography. Yin-Kai Yu formulated the research problem, directed the automated verification workflow, reviewed the manuscript with partial understanding of the technical details, and takes authorial responsibility for the work; the formal verification boundary across the $72$ Lean 4.36.0 endpoints is detailed in the Verification Alignment remark at the end of Section [6](#sec-6).
 
 <a id="sec-2"></a>
 ## 2. Exact Strict and Weak Coboundary Bandwidths

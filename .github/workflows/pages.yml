@@ -1,4 +1,4 @@
-name: Deploy Bilingual Portal & Readers to GitHub Pages
+name: Deploy Web Portal & Papers to GitHub Pages
 
 on:
   push:

@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>BBP Prime Equidistribution and Barriers to Normality</h1>
+<h1>Can BBP equidistribution force normality?</h1>
 
 <p><strong>Yin-Kai Yu</strong> &middot; Institute of Physics, Chinese Academy of Sciences</p>
 

@@ -1,4 +1,4 @@
-# BBP Prime Equidistribution and Barriers to Normality
+# Can BBP equidistribution force normality?
 
 **Yin-Kai Yu**  
 *Institute of Physics, Chinese Academy of Sciences* · [yuyinkai@iphy.ac.cn](mailto:yuyinkai@iphy.ac.cn) · December 2026

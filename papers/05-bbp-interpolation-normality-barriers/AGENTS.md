@@ -1,6 +1,6 @@
 # Repository guidelines
 
-This workspace contains the manuscript, synchronized Markdown/HTML editions, and Lean 4.36.0 formalization for *BBP Prime Equidistribution and Barriers to Normality*.
+This workspace contains the manuscript, synchronized Markdown/HTML editions, and Lean 4.36.0 formalization for *Can BBP equidistribution force normality?*.
 
 ## Mathematical and editorial standards
 

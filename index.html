@@ -91,19 +91,12 @@
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 0.45rem;
+      gap: 0.35rem;
       font-weight: 600;
       font-size: 0.96rem;
       letter-spacing: -0.01em;
       color: var(--text);
       text-decoration: none;
-    }
-    .brand-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      display: inline-block;
     }
     .brand .slash { color: var(--subtle); font-weight: 400; }
     .brand .repo { color: var(--accent); }
@@ -204,23 +197,12 @@
     }
 
     .card-topic {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
       font-size: 0.74rem;
       font-weight: 600;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--accent-2);
       margin-bottom: 0.7rem;
-    }
-    .card-topic::before {
-      content: "";
-      width: 5px;
-      height: 5px;
-      border-radius: 50%;
-      background: var(--accent-2);
-      opacity: 0.75;
     }
 
     .card h2 {
@@ -315,6 +297,11 @@
       align-items: center;
       gap: 0.75rem;
     }
+    .footer-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.25rem;
+    }
     footer a {
       color: var(--muted);
       text-decoration: none;
@@ -360,7 +347,6 @@
   <nav class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="./">
-        <span class="brand-dot" aria-hidden="true"></span>
         <span>YinkaiYu</span>
         <span class="slash">/</span>
         <span class="repo">math</span>
@@ -380,8 +366,8 @@
     <header class="hero">
       <h1 class="en">Math</h1>
       <h1 class="zh">数学研究</h1>
-      <p class="author-sub en">Yin-Kai Yu &middot; Institute of Physics, Chinese Academy of Sciences</p>
-      <p class="author-sub zh">余荫铠 &middot; 中国科学院物理研究所</p>
+      <p class="author-sub en">Yin-Kai Yu, Institute of Physics, Chinese Academy of Sciences</p>
+      <p class="author-sub zh">余荫铠，中国科学院物理研究所</p>
     </header>
 
     <section class="grid" aria-label="Papers">
@@ -490,9 +476,12 @@
   </main>
 
   <footer>
-    <span>&copy; 2026 <span class="en">Yin-Kai Yu</span><span class="zh">余荫铠</span> &middot; Apache-2.0</span>
-    <span>
-      <a href="https://github.com/YinkaiYu/math"><span class="en">Repository</span><span class="zh">源码仓库</span></a> &middot;
+    <span class="footer-group">
+      <span>&copy; 2026 <span class="en">Yin-Kai Yu</span><span class="zh">余荫铠</span></span>
+      <span>Apache-2.0</span>
+    </span>
+    <span class="footer-group">
+      <a href="https://github.com/YinkaiYu/math"><span class="en">Repository</span><span class="zh">源码仓库</span></a>
       <a href="mailto:yuyinkai@iphy.ac.cn">yuyinkai@iphy.ac.cn</a>
     </span>
   </footer>

@@ -659,7 +659,7 @@ Therefore, for all sufficiently large $k$, $i(k+1)$ stays constant on every plat
 
 - If $k \ge 3A$ (so $k \ge 3$ and $k \le 4A - 2$), then both $[4A, 4A+k)$ and $[4A+1, 4A+1+k)$ lie strictly inside $(4A-1, 8A-1)$ and are all-zero, giving $r_2(k) \le 4A+1 < \frac{3}{2}(k+1)$.
 
-In fact $\limsup_{k\to\infty} r_2(k)/k = 3/2$ [[10](#ref-bugeaud-kim2017), p. 936]. For total complexity, taking $A = 2^m$ with $2A \le k < 4A$: there are at most $k+1$ factors with at most one $1$, at most $A$ factors starting below $A$, and any factor starting at $i \ge A$ containing two $1$s must cover $2A - 1$ and $4A - 1$, forcing $4A - k \le i < 2A$. Thus $p_2(k) \le k + 1 + A + \min(A, k - 2A) \le 1 + \frac{5}{3}k$.
+Bugeaud and Kim measure the length of the prefix containing both occurrences, which in our notation is $k+r_2(k)$. Their value $5/2$ for the limit superior of this length divided by $k$ gives $\limsup_{k\to\infty}r_2(k)/k=3/2$ [[10](#ref-bugeaud-kim2017), p. 936]. For total complexity, taking $A = 2^m$ with $2A \le k < 4A$: there are at most $k+1$ factors with at most one $1$, at most $A$ factors starting below $A$, and any factor starting at $i \ge A$ containing two $1$s must cover $2A - 1$ and $4A - 1$, forcing $4A - k \le i < 2A$. Thus $p_2(k) \le k + 1 + A + \min(A, k - 2A) \le 1 + \frac{5}{3}k$. Equality in the limiting ratio follows by taking $k=3A$ with $A$ a power of two tending to infinity. The factors starting at $0,\ldots,2A-1$ are all distinct: for starts below $A$ their last two ones have gap $A$, and for the other starts the gap is $2A$. Within each group the offset of the last one determines the start. Farther along the expansion one finds the all-zero factor and all $k$ factors with a single one. Thus $p_2(3A)\ge 2A+3A+1$.
 
 <a id="sec-5-4"></a>
 ### 5.4. Fifteen-block certificate and uniform substitutions
@@ -869,7 +869,7 @@ By the first Borel–Cantelli lemma, $\lambda$-almost every $x \in [0, 1]$ satis
 12. Alan Cobham. Uniform tag sequences. *Math. Systems Theory*, 6(1–2):164–192, 1972. [doi:10.1007/BF01706087](https://doi.org/10.1007/BF01706087)
 
 <a id="ref-das-fishman-simmons-urbanski2018"></a>
-13. Tushar Das, Lior Fishman, David Simmons, and Mariusz Urbański. Extremality and dynamically defined measures, part I: Diophantine properties of quasi-decaying measures. *Selecta Math. (N.S.)*, 24(3):2165–2206, 2018. [doi:10.1007/s00029-017-0335-5](https://doi.org/10.1007/s00029-017-0335-5)
+13. Tushar Das, Lior Fishman, David Simmons, and Mariusz Urbański. Extremality and dynamically defined measures, part I: Diophantine properties of quasi-decaying measures. *Selecta Math. (N.S.)*, 24(3):2165–2206, 2018. [doi:10.1007/s00029-017-0324-8](https://doi.org/10.1007/s00029-017-0324-8)
 
 <a id="ref-erdos-mahler1939"></a>
 14. P. Erdős and K. Mahler. Some arithmetical properties of the convergents of a continued fraction. *J. London Math. Soc.*, s1-14(1):12–18, 1939. [doi:10.1112/jlms/s1-14.1.12](https://doi.org/10.1112/jlms/s1-14.1.12)
@@ -902,7 +902,7 @@ By the first Borel–Cantelli lemma, $\lambda$-almost every $x \in [0, 1]$ satis
 23. OpenAI. The irrationality exponent of $\pi$ is $2$. Preprint, September 24, 2026, GitHub revision `3344da59991ed94f9ba711217b29c1d760badfa6`. [Link](https://github.com/openai/math/blob/main/preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/paper.pdf)
 
 <a id="ref-pollington-velani2005"></a>
-24. Andrew D. Pollington and Sanju L. Velani. Metric Diophantine approximation and ``absolutely friendly'' measures. *Selecta Math. (N.S.)*, 11(2):297–307, 2005. [doi:10.1007/s00029-005-0003-1](https://doi.org/10.1007/s00029-005-0003-1)
+24. Andrew D. Pollington and Sanju L. Velani. Metric Diophantine approximation and ``absolutely friendly'' measures. *Selecta Math. (N.S.)*, 11(2):297–307, 2005. [doi:10.1007/s00029-005-0007-8](https://doi.org/10.1007/s00029-005-0007-8)
 
 <a id="ref-ridout1957"></a>
 25. D. Ridout. Rational approximations to algebraic numbers. *Mathematika*, 4(2):125–131, 1957. [doi:10.1112/S0025579300001182](https://doi.org/10.1112/S0025579300001182)
@@ -917,7 +917,7 @@ By the first Borel–Cantelli lemma, $\lambda$-almost every $x \in [0, 1]$ satis
 28. K. F. Roth. Rational approximations to algebraic numbers. *Mathematika*, 2(1):1–20, 1955. Corrigendum, ibid. 2 (1955), 168. [doi:10.1112/S0025579300000644](https://doi.org/10.1112/S0025579300000644)
 
 <a id="ref-shallit1979"></a>
-29. Jeffrey O. Shallit. Simple continued fractions for some irrational numbers. *J. Number Theory*, 11(2):209–217, 1979. [doi:10.1016/0022-314X(79)90016-X](https://doi.org/10.1016/0022-314X(79)90016-X)
+29. Jeffrey O. Shallit. Simple continued fractions for some irrational numbers. *J. Number Theory*, 11(2):209–217, 1979. [doi:10.1016/0022-314X(79)90040-4](https://doi.org/10.1016/0022-314X(79)90040-4)
 
 <a id="ref-yu2026"></a>
 30. Yin-Kai Yu. The base-*b* irrationality exponent of $\pi$ is one. Preprint, version 1.2.1, December 2026. [doi:10.5281/zenodo.24798489](https://doi.org/10.5281/zenodo.24798489)

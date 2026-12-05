@@ -631,8 +631,8 @@ ZH_MAP = {
     r"""Consider the Gauss--Legendre / Salamin--Brent quadratic AGM recurrence~\cite{borwein-borwein1987,brent2020} starting from $(a_0, b_0, t_0) = (1, \kappa', 1/4)$ ($\kappa' \in (0, 1]$, $\kappa = \sqrt{1 - (\kappa')^2}$):""":
     r"""考虑从 $(a_0, b_0, t_0) = (1, \kappa', 1/4)$（$\kappa' \in (0, 1]$，$\kappa = \sqrt{1 - (\kappa')^2}$）出发的 Gauss--Legendre / Salamin--Brent 二次 AGM 递推~\cite{borwein-borwein1987,brent2020}：""",
 
-    r"""setting $\pi_k := \pi_k(2^{-1/2})$ for $\pi$, where $0 < \pi - \pi_k \sim 8\pi^2 \cdot 2^{k+1} e^{-\pi \cdot 2^{k+1}}$ as $k \to \infty$~\cite[Theorem~2.5]{borwein-borwein1987}.""":
-    r"""对应于 $\pi$ 取 $\pi_k := \pi_k(2^{-1/2})$，当 $k \to \infty$ 时满足 $0 < \pi - \pi_k \sim 8\pi^2 \cdot 2^{k+1} e^{-\pi \cdot 2^{k+1}}$~\cite[Theorem~2.5]{borwein-borwein1987}。""",
+    r"""setting $\pi_k := \pi_k(2^{-1/2})$ for $\pi$, where $0 < \pi - \pi_k \sim 8\pi^2 \cdot 2^{k+1} e^{-\pi \cdot 2^{k+1}}$ as $k \to \infty$~\cite[expansion following (20)]{brent2020}.""":
+    r"""对应于 $\pi$ 取 $\pi_k := \pi_k(2^{-1/2})$，当 $k \to \infty$ 时满足 $0 < \pi - \pi_k \sim 8\pi^2 \cdot 2^{k+1} e^{-\pi \cdot 2^{k+1}}$~\cite[式 (20) 后的展开]{brent2020}。""",
 
     r"""AGM $2$-adic tower degree and continuous Cantor barrier""":
     r"""AGM $2$-进塔次数与连续 Cantor 障碍""",

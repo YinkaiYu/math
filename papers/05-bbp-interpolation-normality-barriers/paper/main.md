@@ -715,7 +715,7 @@ t_{j+1} &= t_j - 2^j c_{j+1}^2, & \pi_k(\kappa') &:= \frac{(a_k + b_k)^2}{4 t_k}
 \end{aligned}
 $$
 
-setting $\pi_k := \pi_k(2^{-1/2})$ for $\pi$, where $0 < \pi - \pi_k \sim 8\pi^2 \cdot 2^{k+1} e^{-\pi \cdot 2^{k+1}}$ as $k \to \infty$ [[16](#ref-borwein-borwein1987), Theorem 2.5].
+setting $\pi_k := \pi_k(2^{-1/2})$ for $\pi$, where $0 < \pi - \pi_k \sim 8\pi^2 \cdot 2^{k+1} e^{-\pi \cdot 2^{k+1}}$ as $k \to \infty$ [[18](#ref-brent2020), expansion following (20)].
 
 <a id="proposition-5-3"></a>
 > **Proposition 5.3 (AGM $2$-adic tower degree and continuous Cantor barrier).** 1. For $\kappa' = 2^{-1/2}$, the tower $K_k := \mathbb{Q}(a_0, b_0, \dots, a_k, b_k)$ ($k \ge 0$) satisfies $[K_k : \mathbb{Q}] = 2^{k+1}$ unconditionally, while the absolute logarithmic Weil height obeys the upper bound $h(\pi_k) \le C \cdot 2^k$ for an absolute constant $C > 0$ (this establishes the field-tower degree and height upper bound rather than a lower bound on $[\mathbb{Q}(\pi_k) : \mathbb{Q}]$ or $h(\pi_k)$). Thus the ambient algebraic-complexity upper budget $[K_k : \mathbb{Q}]\cdot 2^k \asymp 4^k$ grows quadratically in $-\log|\pi - \pi_k| \sim \pi \cdot 2^{k+1}$.
@@ -1195,10 +1195,10 @@ For (2), let $P(X) = a_d \prod_{i=1}^d (X - \alpha_i) \in \mathbb{Z}[X]$ be prim
 40. Stanley Rabinowitz and Stan Wagon. A spigot algorithm for the digits of $\pi$. *Amer. Math. Monthly*, 102(3):195–203, 1995. [doi:10.1080/00029890.1995.11990560](https://doi.org/10.1080/00029890.1995.11990560)
 
 <a id="ref-ridout1957"></a>
-41. Dennis Ridout. Rational approximations to algebraic numbers. *Mathematika*, 4(2):125–131, 1957. [doi:10.1112/S0025579300001182](https://doi.org/10.1112/S0025579300001182)
+41. D. Ridout. Rational approximations to algebraic numbers. *Mathematika*, 4(2):125–131, 1957. [doi:10.1112/S0025579300001182](https://doi.org/10.1112/S0025579300001182)
 
 <a id="ref-ridout1958"></a>
-42. Dennis Ridout. The $p$-adic generalization of the Thue–Siegel–Roth theorem. *Mathematika*, 5(1):40–48, 1958. [doi:10.1112/S0025579300001339](https://doi.org/10.1112/S0025579300001339)
+42. D. Ridout. The $p$-adic generalization of the Thue–Siegel–Roth theorem. *Mathematika*, 5(1):40–48, 1958. [doi:10.1112/S0025579300001339](https://doi.org/10.1112/S0025579300001339)
 
 <a id="ref-roth1955"></a>
 43. Klaus Friedrich Roth. Rational approximations to algebraic numbers. *Mathematika*, 2(1):1–20, 1955. Corrigendum, ibid. 2 (1955), 168. [doi:10.1112/S0025579300000644](https://doi.org/10.1112/S0025579300000644)

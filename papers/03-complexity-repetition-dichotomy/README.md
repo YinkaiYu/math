@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>The Complexity Threshold Three for Separated Words</h1>
+<h1>Separated words have complexity at least 3<em>k</em></h1>
 
 <p><strong>Yin-Kai Yu</strong> &middot; Institute of Physics, Chinese Academy of Sciences</p>
 

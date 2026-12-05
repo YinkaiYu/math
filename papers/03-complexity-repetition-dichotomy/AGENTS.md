@@ -1,6 +1,6 @@
 # Repository guidelines
 
-This workspace contains the manuscript, synchronized Markdown/HTML editions, and Lean 4.36.0 formalization for *The Complexity Threshold Three for Separated Words*.
+This workspace contains the manuscript, synchronized Markdown/HTML editions, and Lean 4.36.0 formalization for *Separated words have complexity at least $3k$*.
 
 ## Mathematical and editorial standards
 

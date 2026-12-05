@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "The Complexity Threshold Three for Separated Words"
+title: "Separated words have complexity at least 3k"
 message: "If you cite this work, please use the metadata below."
 type: software
 version: 1.0.0

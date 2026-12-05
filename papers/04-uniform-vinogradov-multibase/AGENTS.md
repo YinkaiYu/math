@@ -1,6 +1,6 @@
 # Repository guidelines
 
-This workspace contains the manuscript, synchronized Markdown/HTML editions, vector figures, and Lean 4.36.0 formalization for *Uniform Polynomial Weyl Sums and Multi-Base Equidistribution*.
+This workspace contains the manuscript, synchronized Markdown/HTML editions, vector figures, and Lean 4.36.0 formalization for *Polynomial Weyl sums up to degree $o(\sqrt{\log B})$*.
 
 ## Mathematical and editorial standards
 

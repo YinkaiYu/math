@@ -1461,7 +1461,7 @@ def extract_abstract(tex: str) -> list[str]:
 def build_bibtex_entry() -> str:
     return """@article{yu2026uniform-weyl-multibase,
   author       = {Yu, Yin-Kai},
-  title        = {Uniform Polynomial Weyl Sums and Multi-Base Equidistribution},
+  title        = {Polynomial Weyl sums up to degree $o(\\sqrt{\\log B})$},
   institution  = {Institute of Physics, Chinese Academy of Sciences},
   email        = {yuyinkai@iphy.ac.cn},
   year         = {2026},
@@ -1535,7 +1535,7 @@ def build_outputs() -> tuple[str, str, str, str]:
     svg2_content = generate_two_resolution_svg()
 
     md_parts = [
-        "# Uniform Polynomial Weyl Sums and Multi-Base Equidistribution\n",
+        "# Polynomial Weyl sums up to degree $o(\\sqrt{\\log B})$\n",
         "**Yin-Kai Yu**  ",
         "*Institute of Physics, Chinese Academy of Sciences* · [yuyinkai@iphy.ac.cn](mailto:yuyinkai@iphy.ac.cn) · December 2026\n",
         f"[PDF Edition](main.pdf) · [Online HTML Reader]({PAGES_URL}) · [LaTeX Source](main.tex) · [BibTeX](refs.bib) · [Lean 4 Formalization](../lean/Main.lean)\n",
@@ -1608,7 +1608,7 @@ def build_outputs() -> tuple[str, str, str, str]:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Uniform Polynomial Weyl Sums and Multi-Base Equidistribution — Yin-Kai Yu</title>
+  <title>Polynomial Weyl sums up to degree o(sqrt(log B)) — Yin-Kai Yu</title>
   <meta name="author" content="Yin-Kai Yu">
   <meta name="description" content="Uniform-in-degree Vinogradov mean-value theorem and polynomial Weyl sum bound up to d = o(sqrt(log B)) for fixed finite-type irrationals, yielding multi-base discrepancy, complex Gaussian CLT, sharp O(N^-1/2) chaining, and two-resolution word laws.">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
@@ -1953,7 +1953,7 @@ def build_outputs() -> tuple[str, str, str, str]:
   <div class="progress-bar" id="progressBar"></div>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="#top"><span class="lang-en">Uniform Weyl Sums &amp; Multi-Base Equidistribution</span><span class="lang-zh">一致多项式 Weyl 和与多进制均匀分布</span></a>
+      <a class="brand" href="#top"><span class="lang-en">Weyl sums up to degree <em>o</em>(&radic;log <em>B</em>)</span><span class="lang-zh">次数达 <em>o</em>(&radic;log <em>B</em>) 的 Weyl 和</span></a>
       <div class="actions">
         <button class="btn toc-toggle" id="tocToggle" type="button"><span class="lang-en">Contents</span><span class="lang-zh">目录</span></button>
         <a class="btn btn-primary" href="main.pdf"><span class="lang-en">Download PDF</span><span class="lang-zh">下载 PDF</span></a>
@@ -1981,7 +1981,7 @@ def build_outputs() -> tuple[str, str, str, str]:
     <main class="paper-main">
       <div class="lang-en">
         <header class="paper-header">
-          <h1>Uniform Polynomial Weyl Sums and Multi-Base Equidistribution</h1>
+          <h1>Polynomial Weyl sums up to degree $o(\\sqrt{{\\log B}})$</h1>
           <div class="author-name">Yin-Kai Yu</div>
           <div class="author-affil">Institute of Physics, Chinese Academy of Sciences</div>
           <div class="author-meta"><a href="mailto:yuyinkai@iphy.ac.cn"><code>yuyinkai@iphy.ac.cn</code></a> &middot; December 2026</div>
@@ -2002,7 +2002,7 @@ def build_outputs() -> tuple[str, str, str, str]:
 
       <div class="lang-zh">
         <header class="paper-header">
-          <h1>一致多项式 Weyl 和与多进制均匀分布</h1>
+          <h1>次数达 $o(\\sqrt{{\\log B}})$ 的多项式 Weyl 和</h1>
           <div class="author-name">Yin-Kai Yu</div>
           <div class="author-affil">中国科学院物理研究所（Institute of Physics, Chinese Academy of Sciences）</div>
           <div class="author-meta"><a href="mailto:yuyinkai@iphy.ac.cn"><code>yuyinkai@iphy.ac.cn</code></a> &middot; 2026 年 12 月</div>
@@ -2085,8 +2085,8 @@ def build_outputs() -> tuple[str, str, str, str]:
         root.setAttribute("lang", lang === "zh" ? "zh-CN" : "en");
         langBtn.textContent = lang === "zh" ? "EN" : "中文";
         document.title = lang === "zh"
-          ? "一致多项式 Weyl 和与多进制均匀分布 — Yin-Kai Yu"
-          : "Uniform Polynomial Weyl Sums and Multi-Base Equidistribution — Yin-Kai Yu";
+          ? "次数达 o(√log B) 的多项式 Weyl 和 — Yin-Kai Yu"
+          : "Polynomial Weyl sums up to degree o(sqrt(log B)) — Yin-Kai Yu";
       }};
       const urlLang = new URLSearchParams(window.location.search).get("lang");
       const initLang = (urlLang === "zh" || urlLang === "en") ? urlLang : (localStorage.getItem("paper-lang") || "en");

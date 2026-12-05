@@ -1,4 +1,4 @@
-# The Complexity Threshold Three for Separated Words
+# Separated words have complexity at least $3k$
 
 **Yin-Kai Yu**  
 *Institute of Physics, Chinese Academy of Sciences* · [yuyinkai@iphy.ac.cn](mailto:yuyinkai@iphy.ac.cn) · December 2026

@@ -1,4 +1,4 @@
-# Uniform Polynomial Weyl Sums and Multi-Base Equidistribution
+# Polynomial Weyl sums up to degree $o(\sqrt{\log B})$
 
 **Yin-Kai Yu**  
 *Institute of Physics, Chinese Academy of Sciences* · [yuyinkai@iphy.ac.cn](mailto:yuyinkai@iphy.ac.cn) · December 2026

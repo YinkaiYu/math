@@ -1152,7 +1152,7 @@ def extract_abstract(tex: str) -> list[str]:
 def build_bibtex_entry() -> str:
     return """@article{yu2026complexity-threshold,
   author       = {Yu, Yin-Kai},
-  title        = {The Complexity Threshold Three for Separated Words},
+  title        = {Separated words have complexity at least $3k$},
   institution  = {Institute of Physics, Chinese Academy of Sciences},
   email        = {yuyinkai@iphy.ac.cn},
   year         = {2026},
@@ -1225,7 +1225,7 @@ def build_outputs() -> tuple[str, str, str]:
     svg1_content = generate_dual_expansions_svg()
 
     md_parts = [
-        "# The Complexity Threshold Three for Separated Words\n",
+        "# Separated words have complexity at least $3k$\n",
         "**Yin-Kai Yu**  ",
         "*Institute of Physics, Chinese Academy of Sciences* · [yuyinkai@iphy.ac.cn](mailto:yuyinkai@iphy.ac.cn) · December 2026\n",
         f"[PDF Edition](main.pdf) · [Online HTML Reader]({PAGES_URL}) · [LaTeX Source](main.tex) · [BibTeX](refs.bib) · [Lean 4 Formalization](../lean/Main.lean)\n",
@@ -1298,7 +1298,7 @@ def build_outputs() -> tuple[str, str, str]:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The Complexity Threshold Three for Separated Words — Yin-Kai Yu</title>
+  <title>Separated words have complexity at least 3k — Yin-Kai Yu</title>
   <meta name="author" content="Yin-Kai Yu">
   <meta name="description" content="Every aperiodic separated word over a finite alphabet obeys liminf p(k)/k >= 3, with binary sharpness, uniform morphic Hamming separation, Rudin-Shapiro rank obstruction, and quadratic complexity constructions.">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
@@ -1643,7 +1643,7 @@ def build_outputs() -> tuple[str, str, str]:
   <div class="progress-bar" id="progressBar"></div>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="#top"><span class="lang-en">Complexity Threshold Three</span><span class="lang-zh">分离词的复杂度阈值三</span></a>
+      <a class="brand" href="#top"><span class="lang-en">Separated words: complexity &ge; 3<em>k</em></span><span class="lang-zh">分离字的复杂度至少为 3<em>k</em></span></a>
       <div class="actions">
         <button class="btn toc-toggle" id="tocToggle" type="button"><span class="lang-en">Contents</span><span class="lang-zh">目录</span></button>
         <a class="btn btn-primary" href="main.pdf"><span class="lang-en">Download PDF</span><span class="lang-zh">下载 PDF</span></a>
@@ -1671,7 +1671,7 @@ def build_outputs() -> tuple[str, str, str]:
     <main class="paper-main">
       <div class="lang-en">
         <header class="paper-header">
-          <h1>The Complexity Threshold Three for Separated Words</h1>
+          <h1>Separated words have complexity at least $3k$</h1>
           <div class="author-name">Yin-Kai Yu</div>
           <div class="author-affil">Institute of Physics, Chinese Academy of Sciences</div>
           <div class="author-meta"><a href="mailto:yuyinkai@iphy.ac.cn"><code>yuyinkai@iphy.ac.cn</code></a> &middot; December 2026</div>
@@ -1692,7 +1692,7 @@ def build_outputs() -> tuple[str, str, str]:
 
       <div class="lang-zh">
         <header class="paper-header">
-          <h1>分离词的复杂度阈值三</h1>
+          <h1>分离字的复杂度至少为 $3k$</h1>
           <div class="author-name">Yin-Kai Yu</div>
           <div class="author-affil">中国科学院物理研究所（Institute of Physics, Chinese Academy of Sciences）</div>
           <div class="author-meta"><a href="mailto:yuyinkai@iphy.ac.cn"><code>yuyinkai@iphy.ac.cn</code></a> &middot; 2026 年 12 月</div>
@@ -1774,8 +1774,8 @@ def build_outputs() -> tuple[str, str, str]:
         root.setAttribute("lang", lang === "zh" ? "zh-CN" : "en");
         langBtn.textContent = lang === "zh" ? "EN" : "中文";
         document.title = lang === "zh"
-          ? "分离词的复杂度阈值三 — Yin-Kai Yu"
-          : "The Complexity Threshold Three for Separated Words — Yin-Kai Yu";
+          ? "分离字的复杂度至少为 3k — Yin-Kai Yu"
+          : "Separated words have complexity at least 3k — Yin-Kai Yu";
       }};
       const urlLang = new URLSearchParams(window.location.search).get("lang");
       const initLang = (urlLang === "zh" || urlLang === "en") ? urlLang : (localStorage.getItem("paper-lang") || "en");

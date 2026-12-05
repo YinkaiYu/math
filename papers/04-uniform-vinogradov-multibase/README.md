@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Uniform Polynomial Weyl Sums and Multi-Base Equidistribution</h1>
+<h1>Polynomial Weyl sums up to degree <em>o</em>(&radic;log <em>B</em>)</h1>
 
 <p><strong>Yin-Kai Yu</strong> &middot; Institute of Physics, Chinese Academy of Sciences</p>
 

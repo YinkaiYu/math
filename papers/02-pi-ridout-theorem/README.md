@@ -16,7 +16,7 @@
 
 <p>
   <a href="https://www.yykspace.com/pi-ridout-theorem/">Interactive Web Edition</a> &middot;
-  <a href="https://www.alphaxiv.org/abs/2612.ridout-theorem-for-pi">alphaXiv AI Track</a> &middot;
+  <a href="https://www.alphaxiv.org/abs/2612.ridout-theorem-for-pi">alphaXiv AI Track</a> &middot; <a href="https://hexagonmath.org/2612.00506v1">Hexagon 2612.00506v1</a> &middot;
   <a href="paper/main.pdf">Download PDF</a> &middot;
   <a href="paper/main.md">Markdown Edition</a> &middot;
   <a href="paper/main.tex">LaTeX Source</a> &middot;

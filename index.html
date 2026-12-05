@@ -153,47 +153,25 @@
 
     /* Hero */
     header.hero {
-      max-width: 740px;
-      margin-bottom: 3.4rem;
-    }
-    .eyebrow {
-      font-size: 0.74rem;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--accent-2);
-      margin-bottom: 0.9rem;
+      max-width: 720px;
+      margin-bottom: 3rem;
     }
     h1 {
       font-family: var(--font-serif);
-      margin: 0 0 1rem;
-      font-size: clamp(2.15rem, 4.2vw, 3.05rem);
-      line-height: 1.13;
+      margin: 0 0 0.65rem;
+      font-size: clamp(2.3rem, 4.4vw, 3.2rem);
+      line-height: 1.12;
       font-weight: 500;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.025em;
       color: var(--text);
     }
-    .subtitle {
-      font-size: 1.04rem;
-      line-height: 1.72;
+    .author-sub {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      line-height: 1.5;
       color: var(--muted);
-      margin: 0 0 1.65rem;
+      margin: 0;
     }
-    .author-line {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.55rem 0.9rem;
-      font-size: 0.87rem;
-      color: var(--subtle);
-      padding-top: 1.25rem;
-      border-top: 1px solid var(--divider);
-    }
-    .author-line strong {
-      color: var(--text);
-      font-weight: 500;
-    }
-    .sep { opacity: 0.45; }
 
     /* Balanced 2-column editorial grid */
     .grid {
@@ -400,25 +378,10 @@
 
   <main>
     <header class="hero">
-      <div class="eyebrow">
-        <span class="en">Formally Verified Research &middot; Lean 4</span>
-        <span class="zh">形式化验证数学研究 &middot; Lean 4</span>
-      </div>
-      <h1 class="en">Digits, Diophantine bounds, and ergodic dynamics.</h1>
-      <h1 class="zh">数字展开、丢番图逼近与遍历动力系统</h1>
-      <p class="subtitle en">
-        Six standalone research papers pairing self-contained classical proofs with machine-checked Lean 4 formalizations, synchronized web editions, and downloadable PDFs.
-      </p>
-      <p class="subtitle zh">
-        收录 6 篇独立研究论文，将完备的经典纸面证明与 Lean 4 机械化形式验证结合，提供同步在线阅读器与出版级 PDF。
-      </p>
-      <div class="author-line">
-        <span class="en"><strong>Yin-Kai Yu</strong> &middot; Institute of Physics, Chinese Academy of Sciences</span>
-        <span class="zh"><strong>余荫铠</strong> &middot; 中国科学院物理研究所</span>
-        <span class="sep">/</span>
-        <span class="en">Standard axioms only</span>
-        <span class="zh">仅依赖标准公理</span>
-      </div>
+      <h1 class="en">Math</h1>
+      <h1 class="zh">数学研究</h1>
+      <p class="author-sub en">Yin-Kai Yu &middot; Institute of Physics, Chinese Academy of Sciences</p>
+      <p class="author-sub zh">余荫铠 &middot; 中国科学院物理研究所</p>
     </header>
 
     <section class="grid" aria-label="Papers">

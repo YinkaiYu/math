@@ -1,0 +1,366 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "modules": 4,
+  "initial_cached": 0,
+  "local_modules": [
+    "ChebyshevPrimes",
+    "Main",
+    "MultiBaseDiscrepancy",
+    "UniformVMVT"
+  ],
+  "kernel_replay": true,
+  "source_sha256": {
+    "ChebyshevPrimes": "61eb0d63aaa48732e3c845ab10dd2049f9d010485d6031a526ce93f4ccd3ff2b",
+    "Main": "6c8110b132b15ac9ae33b57e3c7018391343fed78ce137b612d3955fa5817d7a",
+    "MultiBaseDiscrepancy": "1c9684aedf3de6dc999b5da47c47bb354ee7ca43ed416193042af76121c3be12",
+    "UniformVMVT": "d529f80e9c2f18ff99f75bfd86eb7cbe6159b00ad590b3a5713bc37c597bcfa1"
+  },
+  "axioms": {
+    "UniformVinogradov.primorial_le_four_pow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.chebyshev_quad_primes_pow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.chebyshev_primes_in_quad_interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.chebyshev_enough_primes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.chebyshev_primes_log_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.distInt_triangle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.FiniteIrrationalityType.distInt_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.FiniteIrrationalityType.of_zeilberger_zudilin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.dirichlet_approx": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.taylor_shift_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.badTaylorShifts_card_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.taylorCoeff_abs_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.highIndices_card_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.high_taylor_dirichlet_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.norm_one_sub_eC_ge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.geom_sum_eC_le_min": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.vinogradovJ_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.vinogradovJ_ge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.multi_coordinate_saving": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.high_taylor_simultaneous_saving": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.saving_exponent_zeilberger_zudilin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.weighted_sum_pow_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.norm_sum_pow_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.sum_eC_vec_div_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.shifted_powSum_card_le_box": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.shifted_powSum_card_le_interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.newton_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.mod_prime_pow_perm_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.congruence_lift_card_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.degenerate_tuples_card_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.nondeg_to_separated_pairs_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.vandermonde_prime_avoidance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.vinogradov_congruencing_prime_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.jNorm_congruencing_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.uniform_vmvt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.bilinear_double_sum_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.coord_weyl_sum_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.weyl_shift_average_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.weylSavingConst_zeilberger_zudilin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.uniform_poly_weyl_bound_explicit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.uniform_poly_weyl_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.uniform_poly_weyl_bound_zeilberger_zudilin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.erdos_turan_koksma": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.erdos_turan_koksma_hyp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.erdos_turan_1D": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.koksma_weyl_lower_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.UniformPolyWeylBound.bound_bases": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.weyl_second_moment_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.expected_discrepancy_erdos_turan": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.discrepancy_in_probability_sqrt_log": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.mixed_weyl_moment_shift_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.clt_moments_shift_tendsto_gaussian": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.clt_moments_tendsto_gaussian": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.joint_box_discrepancy_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.arcErrShift_fourth_moment_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.sharp_expected_discrepancy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.fejerKernel_ge_four_div_pi_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.pairwise_distinct_digits_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.pairwise_distinct_digits_superpoly": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.exact_word_law_tv_distance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.expected_k_dim_orbit_discrepancy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.simultaneous_coarse_bin_normality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.UniformPolyWeylBound.of_finiteIrrationalityType": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.UniformPolyWeylBound.of_zeilberger_zudilin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.discrepancy_in_probability_of_finite_type": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.clt_moments_of_finite_type": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.sharp_expected_discrepancy_of_finite_type": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.pairwise_distinct_digits_of_finite_type": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformVinogradov.simultaneous_coarse_bin_normality_of_finite_type": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

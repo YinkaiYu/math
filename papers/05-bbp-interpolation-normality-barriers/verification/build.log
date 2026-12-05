@@ -1,0 +1,12 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+mathlib=fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+7 modules, 0 cached
+1/7 EulerBetaReciprocity
+2/7 PotentialGame
+3/7 BBPFormula
+4/7 BBPZeroRelation
+5/7 AllBandAndDisk
+6/7 BarrierAllBase
+7/7 Main
+Replayed declarations from 7 local modules.
+Verified 74 axiom reports.

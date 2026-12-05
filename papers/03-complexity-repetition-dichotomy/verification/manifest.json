@@ -1,0 +1,277 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "modules": 10,
+  "initial_cached": 0,
+  "local_modules": [
+    "BinarySharpness",
+    "ComplexityThree",
+    "Episturmian",
+    "Main",
+    "NicholsonRampersad",
+    "RauzyCertData",
+    "RauzySurplusTwo",
+    "RudinShapiroRank",
+    "Separation",
+    "Substitutions243"
+  ],
+  "kernel_replay": true,
+  "source_sha256": {
+    "BinarySharpness": "c0e7d2ec1d1f9a7a1395a070116737f4295f8f137d5feac4ba05bc2c66e2777e",
+    "ComplexityThree": "6778ce1a9728e4872296d60f930509971e5da328e93a4788b2e172e0ceeb7ba2",
+    "Episturmian": "d5ccec3454108416eba3e71b53c529423dc9561749916e88213f25ca983a77e9",
+    "Main": "3c698facdca15ef1397a4a2ff22be1ccff1ec75e790f8576ca98ee434b6a5e7a",
+    "NicholsonRampersad": "9500d9ca24d9cedc965cd100e50e7ff0d00aacfe5c505b059569ac342656540d",
+    "RauzyCertData": "b813fbb65f8629cc72a954b805b4705db63a5322fccf67a7340fd8c2bb13f602",
+    "RauzySurplusTwo": "d4ca4d231edd04c687ebd2298bec6bac4a1ef32ff8e23f8f7a9e35dc0dd9f2ca",
+    "RudinShapiroRank": "59cfd09ddd589966deea5b8a51599367f14b4adcf80514549edec33cb0f4a11c",
+    "Separation": "f50fbdbc0c5ead64ca9a9a808619152f2434784da927dcf7ada08e616b9d670a",
+    "Substitutions243": "c1875bc3dc4c4ac162921c1aa5b1614763ef9717ff6815035d3fbaaf1332bb18"
+  },
+  "axioms": {
+    "ComplexityThreshold.firstRepeat_le_complexity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.separated_of_criticalExponentLeTwo": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.separated_of_smoothPartBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.match_binDiff_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.signedSeparated_of_smoothPartBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.separated_binDiff_of_signedSeparated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.aperiodic_binDiff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.reduced_multigraph_hasGapWitness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.complexity_three_window_match": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.local_exponent_of_low_complexity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.liminf_complexity_ge_three": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.aperiodic_digit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.liminf_complexity_ge_three_digit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.liminf_complexity_ge_three_binDiff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.uniform_rote_hamming": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.tm_no_cube": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.tm_no_overlap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.tm_criticalExponentLeTwo": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.tm_aperiodic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.sharpWord_aperiodic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.sharpWord_match_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.sharpWord_separated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.sharpWord_comp_match_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.sharpWord_signedSeparated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.complexity_tm_two_pow_add_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.sharpWord_complexity_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.epiFactor_squarefree_length_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.episturmian_window_overlap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.uniform_episturmian_hamming": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.uniform_episturmian_hamming_of_smoothPartBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.block_ridout_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.constant_digit_sum_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.pade_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.certF_no_block_match": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.complete_243_uniform_hamming": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.threeUniform_6557_exclusion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.threeUniform_all_bijective_exclusion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.leech_uniform_hamming": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.ptm_ge_uniform_hamming": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.ptm_2_3_uniform_hamming": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.baumSweet_hamming": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.chacon_hamming": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.tribonacci_hamming": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.rs_eq_neg_one_pow_count11": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.rs_half_block_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.rs_matrix_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.rs_block_matrix_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.complexity_hall_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ComplexityThreshold.nr_complexity_quadratic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

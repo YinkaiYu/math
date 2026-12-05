@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 422" width="100%" role="img" aria-labelledby="wedge-title wedge-desc">
+  <title id="wedge-title">Admissible parameter wedge A squared less than theta less than A less than 1</title>
+  <desc id="wedge-desc">Plot in the (theta, A) plane near (1,1) comparing the general-denominator threshold A = (1+theta)/2 against the common-base threshold lines A = (1+nu*theta)/(1+nu) for nu = 2.0, 1.5, and 1.2.</desc>
+  <rect x="0" y="0" width="600" height="422" rx="8" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B365D"/>
+    </marker>
+  </defs>
+
+  <!-- Shaded admissible wedge -->
+  <polygon points="90.0,223.8 98.4,218.8 106.8,213.9 115.2,209.0 123.6,204.2 132.0,199.3 140.4,194.5 148.8,189.7 157.2,184.9 165.6,180.2 174.0,175.4 182.4,170.7 190.8,166.0 199.2,161.3 207.6,156.7 216.0,152.0 224.4,147.4 232.8,142.8 241.2,138.3 249.6,133.7 258.0,129.2 266.4,124.6 274.8,120.1 283.2,115.7 291.6,111.2 300.0,106.7 308.4,102.3 316.8,97.9 325.2,93.5 333.6,89.1 342.0,84.8 350.4,80.4 358.8,76.1 367.2,71.8 375.6,67.5 384.0,63.2 392.4,58.9 400.8,54.7 409.2,50.4 417.6,46.2 426.0,42.0 90.0,378.0" fill="#DCE7F5" stroke="none"/>
+
+  <!-- Axes -->
+  <line x1="78" y1="378" x2="462" y2="378" stroke="#1B365D" stroke-width="1.6" marker-end="url(#arrow-navy)"/>
+  <line x1="90" y1="390" x2="90" y2="16" stroke="#1B365D" stroke-width="1.6" marker-end="url(#arrow-navy)"/>
+  <text x="472" y="382" font-size="15" font-style="italic" font-family="Georgia, serif" fill="#1B365D">θ</text>
+  <text x="90" y="12" text-anchor="middle" font-size="15" font-style="italic" font-family="Georgia, serif" fill="#1B365D">A</text>
+
+  <!-- Ticks -->
+  <line x1="126.0" y1="378" x2="126.0" y2="384" stroke="#1B365D" stroke-width="1.2"/><text x="126.0" y="399" text-anchor="middle" font-size="12" fill="#1B365D">0.75</text><line x1="186.0" y1="378" x2="186.0" y2="384" stroke="#1B365D" stroke-width="1.2"/><text x="186.0" y="399" text-anchor="middle" font-size="12" fill="#1B365D">0.80</text><line x1="246.0" y1="378" x2="246.0" y2="384" stroke="#1B365D" stroke-width="1.2"/><text x="246.0" y="399" text-anchor="middle" font-size="12" fill="#1B365D">0.85</text><line x1="306.0" y1="378" x2="306.0" y2="384" stroke="#1B365D" stroke-width="1.2"/><text x="306.0" y="399" text-anchor="middle" font-size="12" fill="#1B365D">0.90</text><line x1="366.0" y1="378" x2="366.0" y2="384" stroke="#1B365D" stroke-width="1.2"/><text x="366.0" y="399" text-anchor="middle" font-size="12" fill="#1B365D">0.95</text><line x1="426.0" y1="378" x2="426.0" y2="384" stroke="#1B365D" stroke-width="1.2"/><text x="426.0" y="399" text-anchor="middle" font-size="12" fill="#1B365D">1.00</text>
+  <line x1="84" y1="342.0" x2="90" y2="342.0" stroke="#1B365D" stroke-width="1.2"/><text x="78" y="346.0" text-anchor="end" font-size="12" fill="#1B365D">0.75</text><line x1="84" y1="282.0" x2="90" y2="282.0" stroke="#1B365D" stroke-width="1.2"/><text x="78" y="286.0" text-anchor="end" font-size="12" fill="#1B365D">0.80</text><line x1="84" y1="222.0" x2="90" y2="222.0" stroke="#1B365D" stroke-width="1.2"/><text x="78" y="226.0" text-anchor="end" font-size="12" fill="#1B365D">0.85</text><line x1="84" y1="162.0" x2="90" y2="162.0" stroke="#1B365D" stroke-width="1.2"/><text x="78" y="166.0" text-anchor="end" font-size="12" fill="#1B365D">0.90</text><line x1="84" y1="102.0" x2="90" y2="102.0" stroke="#1B365D" stroke-width="1.2"/><text x="78" y="106.0" text-anchor="end" font-size="12" fill="#1B365D">0.95</text><line x1="84" y1="42.0" x2="90" y2="42.0" stroke="#1B365D" stroke-width="1.2"/><text x="78" y="46.0" text-anchor="end" font-size="12" fill="#1B365D">1.00</text>
+
+  <!-- Lower boundary A = theta -->
+  <line x1="90.0" y1="378.0" x2="426.0" y2="42.0" stroke="#1B365D" stroke-width="2"/>
+  <text x="276" y="218" font-size="13" font-family="Georgia, serif" fill="#1B365D"><tspan font-style="italic">A</tspan> = <tspan font-style="italic">θ</tspan></text>
+
+  <!-- Upper boundary A = sqrt(theta) -->
+  <path d="M 90.0,223.8 L 98.4,218.8 L 106.8,213.9 L 115.2,209.0 L 123.6,204.2 L 132.0,199.3 L 140.4,194.5 L 148.8,189.7 L 157.2,184.9 L 165.6,180.2 L 174.0,175.4 L 182.4,170.7 L 190.8,166.0 L 199.2,161.3 L 207.6,156.7 L 216.0,152.0 L 224.4,147.4 L 232.8,142.8 L 241.2,138.3 L 249.6,133.7 L 258.0,129.2 L 266.4,124.6 L 274.8,120.1 L 283.2,115.7 L 291.6,111.2 L 300.0,106.7 L 308.4,102.3 L 316.8,97.9 L 325.2,93.5 L 333.6,89.1 L 342.0,84.8 L 350.4,80.4 L 358.8,76.1 L 367.2,71.8 L 375.6,67.5 L 384.0,63.2 L 392.4,58.9 L 400.8,54.7 L 409.2,50.4 L 417.6,46.2 L 426.0,42.0" fill="none" stroke="#1B365D" stroke-width="2"/>
+  <text x="168" y="152" text-anchor="middle" font-size="13" font-family="Georgia, serif" fill="#1B365D"><tspan font-style="italic">A</tspan> = √<tspan font-style="italic">θ</tspan></text>
+
+  <!-- Old barrier nu=2: A = (1+theta)/2 -->
+  <line x1="90.0" y1="210.0" x2="426.0" y2="42.0" stroke="#7A1F3D" stroke-width="2" stroke-dasharray="6,4"/>
+  <line x1="258.0" y1="126.0" x2="294" y2="54" stroke="#7A1F3D" stroke-width="0.9" opacity="0.75"/>
+  <text x="288" y="47" text-anchor="middle" font-size="13" font-family="Georgia, serif" fill="#7A1F3D"><tspan font-style="italic">ν</tspan> = 2 (old): <tspan font-style="italic">A</tspan> = (1 + <tspan font-style="italic">θ</tspan>)/2</text>
+
+  <!-- New threshold lines A = (1 + nu*theta)/(1 + nu) -->
+  <line x1="90.0" y1="266.0" x2="426.0" y2="42.0" stroke="#0F766E" stroke-width="1.8"/>
+  <line x1="186.0" y1="202.0" x2="438" y2="74" stroke="#0F766E" stroke-width="0.9" opacity="0.65"/>
+  <text x="444" y="78" font-size="13" font-family="Georgia, serif" fill="#0F766E"><tspan font-style="italic">ν</tspan> = 2.0</text>
+
+  <line x1="90.0" y1="243.6" x2="426.0" y2="42.0" stroke="#0F766E" stroke-width="1.8"/>
+  <line x1="210.0" y1="171.6" x2="438" y2="116" stroke="#0F766E" stroke-width="0.9" opacity="0.65"/>
+  <text x="444" y="120" font-size="13" font-family="Georgia, serif" fill="#0F766E"><tspan font-style="italic">ν</tspan> = 1.5</text>
+
+  <line x1="90.0" y1="225.3" x2="426.0" y2="42.0" stroke="#0F766E" stroke-width="1.8"/>
+  <line x1="234.0" y1="146.7" x2="438" y2="158" stroke="#0F766E" stroke-width="0.9" opacity="0.65"/>
+  <text x="444" y="162" font-size="13" font-family="Georgia, serif" fill="#0F766E"><tspan font-style="italic">ν</tspan> = 1.2</text>
+
+  <!-- Corner point (1,1) -->
+  <circle cx="426.0" cy="42.0" r="4.5" fill="#1B365D"/>
+  <text x="434" y="34" font-size="13" font-family="Georgia, serif" fill="#1B365D">(1, 1)</text>
+
+  <!-- Interior wedge callout -->
+  <line x1="198.0" y1="240.0" x2="294" y2="274" stroke="#1B365D" stroke-width="0.9" opacity="0.7"/>
+  <text x="300" y="278" font-size="13" font-family="Georgia, serif" fill="#1B365D">Admissible wedge <tspan font-style="italic">A</tspan>² &lt; <tspan font-style="italic">θ</tspan> &lt; <tspan font-style="italic">A</tspan></text>
+</svg>

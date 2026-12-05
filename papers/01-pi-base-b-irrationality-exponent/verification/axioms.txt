@@ -1,0 +1,33 @@
+'PiPower.pi_orbit_log_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPower.pi_exponent_eq_one_add_orbit_limsup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPower.extendedExponent_eq_one_add_orbit_limsup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPower.extendedExponent_eq_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPower.extendedExponent_eq_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPower.base_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPower.power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPower.prime_support_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPower.smooth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPower.large_prime_of_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPower.large_prime_of_good_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPower.greatest_prime_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPower.convergent_greatest_prime_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPower.fractionalDigit_eq_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPower.pi_no_constant_digit_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPower.pi_change_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPower.pi_other_digit_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPower.pi_binary_digit_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiNormality.PaperInterpolation.separated_weight_interpolation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PiNormality.PaperAnalysis.simplex_asymptotics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiNormality.PaperAnalysis.analytic_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiOrbit.Determinant.row_decomposition_dvd_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiNormality.ClearedMinor.selectedMinor_row_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiNormality.ClearedMinor.selectedMinor_normalized_lower_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PiNormality.PaperAnalysis.exists_rational_parameters_with_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PiNormality.PaperAnalysis.dimension_ratio_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPower.smooth_covering' depends on axioms: [propext, Classical.choice, Quot.sound]

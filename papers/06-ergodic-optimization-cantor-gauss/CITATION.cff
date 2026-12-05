@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Ergodic Optimization and Radian Gauss Sums on Missing-Digit Cantor Sets"
+message: "If you cite this work, please use the metadata below."
+type: software
+version: 1.0.0
+date-released: "2026-12-05"
+authors:
+  - family-names: Yu
+    given-names: Yin-Kai
+    email: yuyinkai@iphy.ac.cn
+    affiliation: "Institute of Physics, Chinese Academy of Sciences"
+license: Apache-2.0
+keywords:
+  - ergodic optimization
+  - missing-digit Cantor sets
+  - radian Gauss sums
+  - trigonometric coboundaries
+  - Chebyshev polynomials
+  - Lean 4

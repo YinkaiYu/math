@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "BBP Prime Equidistribution and Barriers to Normality"
+message: "If you cite this work, please use the metadata below."
+type: software
+version: 1.0.0
+date-released: "2026-12-05"
+authors:
+  - family-names: Yu
+    given-names: Yin-Kai
+    email: yuyinkai@iphy.ac.cn
+    affiliation: "Institute of Physics, Chinese Academy of Sciences"
+license: Apache-2.0
+keywords:
+  - BBP formula
+  - Euler-Beta series
+  - Chinese remainder theorem
+  - prime-component equidistribution
+  - potential games
+  - normality barriers
+  - Lean 4

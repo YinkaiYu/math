@@ -1,0 +1,6 @@
+# Uniform Polynomial Weyl Sums and Multi-Base Equidistribution (Paper 2)
+Research release by Yin-Kai Yu, December 2026.
+
+The manuscript (`paper/main.tex`), synchronized exports (`paper/main.md`, `paper/main.html`, `paper/figures/`), and companion Lean 4.36.0 formalization (`lean/`) establish a self-contained uniform-in-degree Vinogradov mean value theorem via elementary Chebyshev prime counting and multivariable power-sum congruencing, a simultaneous multi-Taylor-coefficient polynomial Weyl sum bound $O(\exp(-c_\tau \log B / d^2))$ for every real number of finite irrationality type (including $\pi$ via Zeilberger–Zudilin $\mu(\pi) \le 7.11$), varying-base discrepancy convergence $D_N(b) \to 0$ in probability for $N = o(\sqrt{\log B})$, sharp expected discrepancy $\mathbb{E}_b D_N(b) = O(N^{-1/2})$ and complex Gaussian central limit theorem under $N^2 \log(2N) = o(\log B)$, and exact two-resolution simultaneous word-frequency laws.
+
+All Lean proofs build against pinned Mathlib4 (`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`) using only Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`), without relying on external axioms or `sorry`.

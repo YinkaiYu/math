@@ -1,0 +1,73 @@
+import Separation
+import RauzyCertData
+import RauzySurplusTwo
+import ComplexityThree
+import BinarySharpness
+import Episturmian
+import Substitutions243
+import RudinShapiroRank
+import NicholsonRampersad
+
+/-!
+# Main Endpoint Registry: The Complexity Threshold Three for Separated Words
+
+This entry-point module imports all nine development modules and audits every exported
+definition and theorem against Lean's core axioms `{propext, Classical.choice, Quot.sound}`.
+-/
+
+#print axioms ComplexityThreshold.firstRepeat_le_complexity
+#print axioms ComplexityThreshold.separated_of_criticalExponentLeTwo
+#print axioms ComplexityThreshold.separated_of_smoothPartBound
+#print axioms ComplexityThreshold.match_binDiff_iff
+#print axioms ComplexityThreshold.signedSeparated_of_smoothPartBound
+#print axioms ComplexityThreshold.separated_binDiff_of_signedSeparated
+#print axioms ComplexityThreshold.aperiodic_binDiff
+
+#print axioms ComplexityThreshold.reduced_multigraph_hasGapWitness
+
+#print axioms ComplexityThreshold.complexity_three_window_match
+#print axioms ComplexityThreshold.local_exponent_of_low_complexity
+#print axioms ComplexityThreshold.liminf_complexity_ge_three
+#print axioms ComplexityThreshold.aperiodic_digit
+#print axioms ComplexityThreshold.liminf_complexity_ge_three_digit
+#print axioms ComplexityThreshold.liminf_complexity_ge_three_binDiff
+#print axioms ComplexityThreshold.uniform_rote_hamming
+
+#print axioms ComplexityThreshold.tm_no_cube
+#print axioms ComplexityThreshold.tm_no_overlap
+#print axioms ComplexityThreshold.tm_criticalExponentLeTwo
+#print axioms ComplexityThreshold.tm_aperiodic
+#print axioms ComplexityThreshold.sharpWord_aperiodic
+#print axioms ComplexityThreshold.sharpWord_match_bound
+#print axioms ComplexityThreshold.sharpWord_separated
+#print axioms ComplexityThreshold.sharpWord_comp_match_lt
+#print axioms ComplexityThreshold.sharpWord_signedSeparated
+#print axioms ComplexityThreshold.complexity_tm_two_pow_add_one
+#print axioms ComplexityThreshold.sharpWord_complexity_upper
+
+#print axioms ComplexityThreshold.epiFactor_squarefree_length_le
+#print axioms ComplexityThreshold.episturmian_window_overlap
+#print axioms ComplexityThreshold.uniform_episturmian_hamming
+#print axioms ComplexityThreshold.uniform_episturmian_hamming_of_smoothPartBound
+
+#print axioms ComplexityThreshold.block_ridout_bound
+#print axioms ComplexityThreshold.constant_digit_sum_bound
+#print axioms ComplexityThreshold.pade_bound
+#print axioms ComplexityThreshold.certF_no_block_match
+#print axioms ComplexityThreshold.complete_243_uniform_hamming
+#print axioms ComplexityThreshold.threeUniform_6557_exclusion
+#print axioms ComplexityThreshold.threeUniform_all_bijective_exclusion
+#print axioms ComplexityThreshold.leech_uniform_hamming
+#print axioms ComplexityThreshold.ptm_ge_uniform_hamming
+#print axioms ComplexityThreshold.ptm_2_3_uniform_hamming
+#print axioms ComplexityThreshold.baumSweet_hamming
+#print axioms ComplexityThreshold.chacon_hamming
+#print axioms ComplexityThreshold.tribonacci_hamming
+
+#print axioms ComplexityThreshold.rs_eq_neg_one_pow_count11
+#print axioms ComplexityThreshold.rs_half_block_product
+#print axioms ComplexityThreshold.rs_matrix_injective
+#print axioms ComplexityThreshold.rs_block_matrix_injective
+
+#print axioms ComplexityThreshold.complexity_hall_upper
+#print axioms ComplexityThreshold.nr_complexity_quadratic

@@ -1,0 +1,397 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "modules": 7,
+  "initial_cached": 0,
+  "local_modules": [
+    "AllBandAndDisk",
+    "BBPFormula",
+    "BBPZeroRelation",
+    "BarrierAllBase",
+    "EulerBetaReciprocity",
+    "Main",
+    "PotentialGame"
+  ],
+  "kernel_replay": true,
+  "source_sha256": {
+    "AllBandAndDisk": "2cf4e5457869d70d030c9d2da2383309d8ea75415b3bb082350a4c84ca6d6fbd",
+    "BBPFormula": "3b26d5e069796128c5f1d71a06298896afc4c999d69ad535918c38254511a22c",
+    "BBPZeroRelation": "aa030a8d4091abdcedc64fc7c3510f5627da06ec7456f4e7cb1fce6d086cf1e0",
+    "BarrierAllBase": "de6993fe2c54f69e72d3c456d9d4356b76d0ffc1b6bd5b927a2ec38ca5b77592",
+    "EulerBetaReciprocity": "5ea6416d528728d8dbce3994824f77e1c74d53c2105d5216426d1a4d7f6cbf6a",
+    "Main": "c3f53fde0cd34f157db3df7b73de9b889136d3fd30e86daab147493caa63b4ad",
+    "PotentialGame": "24fa467b14f2a5db41035f8af0f433bface38e8c067878508f163b1b10065a97"
+  },
+  "axioms": {
+    "BBPBarriers.eulerBetaTerm_eq_doubleFact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.eulerBetaTerm_den_odd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.eulerBetaTerm_den_prime_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.eulerBetaTerm_eq_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.pi_sub_eulerBetaSum_eq_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.eulerBeta_tail_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.hasSum_eulerBetaTerm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.eulerBetaTerm_pInt_flat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.p_mul_eulerBetaTerm_pole": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.p_mul_eulerBetaTerm_active": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.p_mul_eulerBetaBlock_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.eulerBeta_crt_reciprocity_flat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.eulerBeta_crt_reciprocity_active": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.eulerBeta_crt_first_plateau": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.crt_unit_lift_exists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.cross_base_band_disjoint_2_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.eulerBeta_plateau_bands_disjoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.bourgain_chang_block_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.gram_conditional_cancellation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.gram_partition_conditional_cancellation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.bbpTerm_eq_poly": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.bbpTerm_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.bbpTerm_den_odd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.bbpTerm_resultant_coprime": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.bbpTerm_div_pow_eq_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.pi_eq_bbp_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.bbp_partial_sum_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.hasSum_bbp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.bbpHead_den_odd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.bbpHead_add_bbpTail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.bbpTail_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.bbpOrbit_eq_fract_shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.chi8Mod8_eq_chi8": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.bbpEvenTerm_add_bbpOddTerm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.bbpHead_eq_even_add_odd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.bbpZeroStep_eq_poly": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.bbpZeroRel_den_odd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.bbpEvenTerm_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.tendsto_bbpEvenHead_div_pow_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.bbpZeroRel_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.bbpZeroRel_top_band_residue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.bbpZeroRel_crt_numerator_coprime": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.eulerBetaZeroDiff_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.eulerBetaZeroDiff_same_pPrimary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.eulerBetaZeroDiff_plateau_residue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.allBandZeroHead_spec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.allPrime_zeroHead_contradicts_irrational": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.diskCount_mod_eight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.potentialWinningOn_iInter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.potentialWinning_iInter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.potentialWinning_iInter_countable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.openBall_hits_cells_card_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.dyadic_pruning_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.dyadic_cantor_tree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.dyadic_tree_dimH_ge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.potentialWinningOn_dimH_Icc_ge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.potentialWinning_dimH_Icc_eq_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.potentialWinning_compl_countable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.potentialWinning_transcendental": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.potentialWinning_irrational": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.potentialWinning_badlyApprox": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.ridout_reduced_separation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.ridout_of_reduced_and_irrational": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.potentialWinning_ridoutReduced": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.potentialWinning_ridout": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.nonDenseWordSet_omits_word": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.potentialWinningOn_nonDenseWordSet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.potentialWinning_nonDenseBase": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.allBaseBarrier_potentialWinning": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.allBaseBarrier_dimH_eq_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.allBaseBarrier_mem_props": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.uniform_allBase_wordLength_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.allBaseUniformBarrier_dimH_ge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BBPBarriers.allBaseUniformBarrier_omits_all_words": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 348" width="100%" role="img" aria-labelledby="fig1-title fig1-desc">
+  <title id="fig1-title">Dual multilinear expansions and collapsed parameter wedge</title>
+  <desc id="fig1-desc">Left: dual multilinear expansions of the single cleared minor extracting prime powers from numerators and denominators simultaneously. Right: the sum s0 = nu + tau greater than 2 collapses all valuation profiles onto a line entering the admissible wedge A squared less than theta less than A less than 1.</desc>
+  <rect x="0" y="0" width="840" height="348" rx="8" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B365D"/>
+    </marker>
+    <marker id="arr-burg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A1F3D"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Dual expansions of single cleared minor -->
+  <rect x="52" y="28" width="292" height="58" rx="6" fill="#F2F6FA" stroke="#1B365D" stroke-width="1.8"/>
+  <text x="198" y="51" text-anchor="middle" font-size="13.5" font-weight="700" font-family="Georgia, serif" fill="#1B365D">Single cleared minor <tspan font-style="italic">M̃</tspan><tspan baseline-shift="sub" font-size="10">H</tspan></text>
+  <text x="198" y="72" text-anchor="middle" font-size="12" font-family="Georgia, serif" fill="#1C2430">2i<tspan font-style="italic">jp</tspan><tspan baseline-shift="sub" font-size="9">i</tspan> + <tspan font-style="italic">q</tspan><tspan baseline-shift="sub" font-size="9">i</tspan><tspan font-style="italic">G</tspan><tspan baseline-shift="sub" font-size="9">i</tspan>(<tspan font-style="italic">t</tspan>) + <tspan font-style="italic">u</tspan><tspan baseline-shift="sub" font-size="9">i</tspan> in ℤ[i]</text>
+
+  <rect x="18" y="138" width="164" height="76" rx="6" fill="#FFFFFF" stroke="#7A1F3D" stroke-width="1.8"/>
+  <text x="100" y="160" text-anchor="middle" font-size="13" font-weight="700" font-family="Georgia, serif" fill="#7A1F3D">Numerator branch</text>
+  <text x="100" y="180" text-anchor="middle" font-size="11.5" font-family="Georgia, serif" fill="#1C2430">vectors <tspan font-style="italic">u</tspan><tspan baseline-shift="super" font-size="9">num</tspan><tspan baseline-shift="sub" font-size="9">s′,a</tspan></text>
+  <text x="100" y="199" text-anchor="middle" font-size="11.5" font-family="Georgia, serif" fill="#1C2430">extract <tspan font-style="italic">ℓ</tspan> → <tspan font-style="italic">p</tspan><tspan baseline-shift="sub" font-size="9">i</tspan></text>
+
+  <rect x="214" y="138" width="164" height="76" rx="6" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.8"/>
+  <text x="296" y="160" text-anchor="middle" font-size="13" font-weight="700" font-family="Georgia, serif" fill="#0F766E">Denominator branch</text>
+  <text x="296" y="180" text-anchor="middle" font-size="11.5" font-family="Georgia, serif" fill="#1C2430">vectors <tspan font-style="italic">u</tspan><tspan baseline-shift="super" font-size="9">den</tspan><tspan baseline-shift="sub" font-size="9">j′,k,a</tspan></text>
+  <text x="296" y="199" text-anchor="middle" font-size="11.5" font-family="Georgia, serif" fill="#1C2430">extract <tspan font-style="italic">ℓ</tspan> → <tspan font-style="italic">q</tspan><tspan baseline-shift="sub" font-size="9">i</tspan></text>
+
+  <rect x="34" y="266" width="328" height="58" rx="6" fill="#DCE7F5" stroke="#1B365D" stroke-width="1.8"/>
+  <text x="198" y="289" text-anchor="middle" font-size="13.5" font-weight="700" font-family="Georgia, serif" fill="#1B365D">Combined saving in ℤ[i]</text>
+  <text x="198" y="310" text-anchor="middle" font-size="12" font-family="Georgia, serif" fill="#1C2430"><tspan font-style="italic">A</tspan>(1 − <tspan font-style="italic">η</tspan>)<tspan font-style="italic">τ</tspan><tspan baseline-shift="sub" font-size="9">−</tspan> + (1 − <tspan font-style="italic">τ</tspan><tspan baseline-shift="sub" font-size="9">+</tspan>)<tspan font-style="italic">w̄</tspan><tspan baseline-shift="sub" font-size="9">H</tspan> cancels <tspan font-style="italic">τ</tspan></text>
+
+  <line x1="126" y1="86" x2="100" y2="134" stroke="#7A1F3D" stroke-width="1.8" marker-end="url(#arr-burg)"/>
+  <line x1="270" y1="86" x2="296" y2="134" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+  <line x1="100" y1="214" x2="138" y2="262" stroke="#7A1F3D" stroke-width="1.8" marker-end="url(#arr-burg)"/>
+  <line x1="296" y1="214" x2="258" y2="262" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+
+  <!-- Divider -->
+  <line x1="406" y1="22" x2="406" y2="326" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Right panel: Parameter wedge -->
+  <polygon points="468.0,184.6 474.7,180.7 481.4,176.7 488.2,172.8 494.9,168.9 501.6,165.0 508.3,161.2 515.0,157.4 521.8,153.5 528.5,149.7 535.2,145.9 541.9,142.2 548.6,138.4 555.4,134.7 562.1,130.9 568.8,127.2 575.5,123.5 582.2,119.9 589.0,116.2 595.7,112.6 602.4,108.9 609.1,105.3 615.8,101.7 622.6,98.1 629.3,94.6 636.0,91.0 642.7,87.5 649.4,83.9 656.2,80.4 662.9,76.9 669.6,73.4 676.3,69.9 683.0,66.5 689.8,63.0 696.5,59.6 703.2,56.1 709.9,52.7 716.6,49.3 723.4,45.9 730.1,42.6 736.8,39.2 468.0,308.0" fill="#DCE7F5" stroke="none"/>
+  <line x1="458" y1="308" x2="770" y2="308" stroke="#1B365D" stroke-width="1.5" marker-end="url(#arr-navy)"/>
+  <line x1="468" y1="318" x2="468" y2="22" stroke="#1B365D" stroke-width="1.5" marker-end="url(#arr-navy)"/>
+  <text x="778" y="312" font-size="14" font-style="italic" font-family="Georgia, serif" fill="#1B365D">θ</text>
+  <text x="468" y="16" text-anchor="middle" font-size="14" font-style="italic" font-family="Georgia, serif" fill="#1B365D">A</text>
+
+  <line x1="496.8" y1="308" x2="496.8" y2="313" stroke="#1B365D" stroke-width="1.1"/><text x="496.8" y="326" text-anchor="middle" font-size="10.5" font-family="system-ui, sans-serif" fill="#1B365D">0.75</text><line x1="544.8" y1="308" x2="544.8" y2="313" stroke="#1B365D" stroke-width="1.1"/><text x="544.8" y="326" text-anchor="middle" font-size="10.5" font-family="system-ui, sans-serif" fill="#1B365D">0.80</text><line x1="592.8" y1="308" x2="592.8" y2="313" stroke="#1B365D" stroke-width="1.1"/><text x="592.8" y="326" text-anchor="middle" font-size="10.5" font-family="system-ui, sans-serif" fill="#1B365D">0.85</text><line x1="640.8" y1="308" x2="640.8" y2="313" stroke="#1B365D" stroke-width="1.1"/><text x="640.8" y="326" text-anchor="middle" font-size="10.5" font-family="system-ui, sans-serif" fill="#1B365D">0.90</text><line x1="688.8" y1="308" x2="688.8" y2="313" stroke="#1B365D" stroke-width="1.1"/><text x="688.8" y="326" text-anchor="middle" font-size="10.5" font-family="system-ui, sans-serif" fill="#1B365D">0.95</text><line x1="736.8" y1="308" x2="736.8" y2="313" stroke="#1B365D" stroke-width="1.1"/><text x="736.8" y="326" text-anchor="middle" font-size="10.5" font-family="system-ui, sans-serif" fill="#1B365D">1.00</text>
+  <line x1="463" y1="279.2" x2="468" y2="279.2" stroke="#1B365D" stroke-width="1.1"/><text x="459" y="282.7" text-anchor="end" font-size="10.5" font-family="system-ui, sans-serif" fill="#1B365D">0.75</text><line x1="463" y1="231.2" x2="468" y2="231.2" stroke="#1B365D" stroke-width="1.1"/><text x="459" y="234.7" text-anchor="end" font-size="10.5" font-family="system-ui, sans-serif" fill="#1B365D">0.80</text><line x1="463" y1="183.2" x2="468" y2="183.2" stroke="#1B365D" stroke-width="1.1"/><text x="459" y="186.7" text-anchor="end" font-size="10.5" font-family="system-ui, sans-serif" fill="#1B365D">0.85</text><line x1="463" y1="135.2" x2="468" y2="135.2" stroke="#1B365D" stroke-width="1.1"/><text x="459" y="138.7" text-anchor="end" font-size="10.5" font-family="system-ui, sans-serif" fill="#1B365D">0.90</text><line x1="463" y1="87.2" x2="468" y2="87.2" stroke="#1B365D" stroke-width="1.1"/><text x="459" y="90.7" text-anchor="end" font-size="10.5" font-family="system-ui, sans-serif" fill="#1B365D">0.95</text><line x1="463" y1="39.2" x2="468" y2="39.2" stroke="#1B365D" stroke-width="1.1"/><text x="459" y="42.7" text-anchor="end" font-size="10.5" font-family="system-ui, sans-serif" fill="#1B365D">1.00</text>
+
+  <line x1="468.0" y1="308.0" x2="736.8" y2="39.2" stroke="#1B365D" stroke-width="1.8"/>
+  <text x="615" y="182" font-size="12" font-family="Georgia, serif" fill="#1B365D"><tspan font-style="italic">A</tspan> = <tspan font-style="italic">θ</tspan></text>
+
+  <path d="M 468.0,184.6 L 474.7,180.7 L 481.4,176.7 L 488.2,172.8 L 494.9,168.9 L 501.6,165.0 L 508.3,161.2 L 515.0,157.4 L 521.8,153.5 L 528.5,149.7 L 535.2,145.9 L 541.9,142.2 L 548.6,138.4 L 555.4,134.7 L 562.1,130.9 L 568.8,127.2 L 575.5,123.5 L 582.2,119.9 L 589.0,116.2 L 595.7,112.6 L 602.4,108.9 L 609.1,105.3 L 615.8,101.7 L 622.6,98.1 L 629.3,94.6 L 636.0,91.0 L 642.7,87.5 L 649.4,83.9 L 656.2,80.4 L 662.9,76.9 L 669.6,73.4 L 676.3,69.9 L 683.0,66.5 L 689.8,63.0 L 696.5,59.6 L 703.2,56.1 L 709.9,52.7 L 716.6,49.3 L 723.4,45.9 L 730.1,42.6 L 736.8,39.2" fill="none" stroke="#1B365D" stroke-width="1.8"/>
+  <text x="530" y="130" text-anchor="middle" font-size="12" font-family="Georgia, serif" fill="#1B365D"><tspan font-style="italic">A</tspan> = √<tspan font-style="italic">θ</tspan></text>
+
+  <!-- Old barrier -->
+  <line x1="468.0" y1="173.6" x2="736.8" y2="39.2" stroke="#7A1F3D" stroke-width="1.8" stroke-dasharray="5,4"/>
+  <line x1="583.2" y1="116.0" x2="583.2" y2="70" stroke="#7A1F3D" stroke-width="0.9" opacity="0.75"/>
+  <text x="583" y="46" text-anchor="middle" font-size="12" font-family="Georgia, serif" fill="#7A1F3D"><tspan font-style="italic">μ</tspan>(<tspan font-style="italic">π</tspan>) = 2 barrier</text>
+  <text x="583" y="63" text-anchor="middle" font-size="11.5" font-family="Georgia, serif" fill="#7A1F3D"><tspan font-style="italic">A</tspan> = (1 + <tspan font-style="italic">θ</tspan>)/2</text>
+
+  <!-- Collapsed mixed lines -->
+  <line x1="468.0" y1="204.6" x2="736.8" y2="39.2" stroke="#0F766E" stroke-width="1.7"/>
+  <line x1="544.8" y1="157.4" x2="752" y2="74" stroke="#0F766E" stroke-width="0.9" opacity="0.7"/>
+  <text x="758" y="78" font-size="12" font-family="Georgia, serif" fill="#0F766E"><tspan font-style="italic">s</tspan><tspan baseline-shift="sub" font-size="9">0</tspan> = 2.6</text>
+
+  <line x1="468.0" y1="185.8" x2="736.8" y2="39.2" stroke="#0F766E" stroke-width="1.7"/>
+  <line x1="583.2" y1="123.0" x2="752" y2="128" stroke="#0F766E" stroke-width="0.9" opacity="0.7"/>
+  <text x="758" y="132" font-size="12" font-family="Georgia, serif" fill="#0F766E"><tspan font-style="italic">s</tspan><tspan baseline-shift="sub" font-size="9">0</tspan> = 2.2</text>
+
+  <circle cx="736.8" cy="39.2" r="4" fill="#1B365D"/>
+  <text x="744" y="34" font-size="12" font-family="Georgia, serif" fill="#1B365D">(1, 1)</text>
+
+  <line x1="554.4" y1="197.6" x2="646" y2="232" stroke="#1B365D" stroke-width="0.9" opacity="0.7"/>
+  <text x="652" y="236" font-size="12" font-family="Georgia, serif" fill="#1B365D">Wedge <tspan font-style="italic">A</tspan>² &lt; <tspan font-style="italic">θ</tspan> &lt; <tspan font-style="italic">A</tspan></text>
+</svg>

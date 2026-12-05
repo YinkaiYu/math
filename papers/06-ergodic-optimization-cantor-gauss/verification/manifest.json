@@ -1,0 +1,383 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "modules": 5,
+  "initial_cached": 0,
+  "local_modules": [
+    "AllBaseUniqueness",
+    "CoboundaryBandwidth",
+    "GaussianOptimum",
+    "Main",
+    "TwoSaddleAndNorms"
+  ],
+  "kernel_replay": true,
+  "source_sha256": {
+    "AllBaseUniqueness": "62c77873b8bb0d68889c1f02253f13568da618aed45144a4a3f9e4b1521938bd",
+    "CoboundaryBandwidth": "059d8e543d55dcfd8a6102ef21304d690598d99de810833a747ed3767d5a8462",
+    "GaussianOptimum": "1cfc5c5d2781c0e4696914fedf99de8e228440aae9aa8a41d7c43ea18a57465c",
+    "Main": "f76de5bd0f7890fe98854a5ce770e4fc161f6376fe4dfa8dc1fa05623445f2c4",
+    "TwoSaddleAndNorms": "7e04688b05b9dca904de0d7f2e165bd38bec02960beead516e8bd0b2d9c07ac5"
+  },
+  "axioms": {
+    "CantorGauss.coboundary_telescope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.coboundary_digit_count_dichotomy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.degree_reduction_coboundary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.strict_bandwidth_lower_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.strict_bandwidth_upper_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.bernoulli_cantor_fourier_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.edge_digit_weak_poly_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.edge_digit_weak_poly_vanish_grid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.intPoly_ge_of_bernstein": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.intPoly_abs_le_of_bernstein": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.intPoly_ge_eight_panels": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.gaussianQ_gaussianLambda": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.gaussianLambda_gaussianQ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.gaussianQ_mem_certified_of_lambda": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.lambda_mem_outer_of_gaussianQ_mem_certified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.gaussianQ_one_div_30_mem_certified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.twoSaddleCenteredRaw_eq_scale": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.twoSaddleNorm_period2_avg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.twoSaddleNorm_period4_avg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.twoSaddleNorm_upper_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.twoSaddle_coboundary_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.twoSaddleNorm_lower_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.twoSaddleCenteredRaw_lower_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.twoSaddleCenteredRaw_period2_avg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.twoSaddleCenteredRaw_period4_avg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.twoSaddleUncentered_lower_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.twoSaddleUncentered_period2_avg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.twoSaddleUncentered_period4_avg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.period4_cos_avg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.gaussObs_period4_avg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.gaussian_cantor_lower_bound_certified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.gaussian_cantor_lower_bound_lambda": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.gaussian_cantor_lower_bound_one_div_30": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.gaussian_period4_birkhoff_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.twoSaddle_orbit02_avg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.twoSaddle_orbit0022_avg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.twoSaddle_upper_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.twoSaddle_coboundary_ge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.twoSaddleRaw_coboundary_ge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.twoSaddleThetaPhi_coboundary_ge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.twoSaddle_birkhoff_ge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.threeSaddle_coboundary_ge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.threeSaddle_beats_one_sixth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.cantorFourierMod_one_gt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.cantorFourierMod_one_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.cantorFourierMod_sq_le_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.l1_cantor_ceiling_finite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.stackedTwoSaddle_coboundary_ge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.stackedTwoSaddle_l2_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.stackedTwoSaddle_snr": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.stackedTwoSaddle_snr_unbounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.stackedTwoSaddle_unsigned_l2_gate1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.squeezedKernel_saddle_values": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.squeezedKernel_l1_norm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.squeezedKernel_l1_ratio_unbounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.radianGauss_primeOrbitAvg_neg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.radianGauss_two_fifths_neg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.radianGauss_three_fifths_neg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.primorial_gt_cube": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.exists_odd_prime_lt_not_dvd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.odd_prime_avoids_middle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.two_primes_disjoint_digits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.even_base_ge_eight_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.allBase_radianGauss_threshold_neg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.prime_edge_bandwidth_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.base4U_ge_half": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.base4_weak_coboundary_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.base4_bandwidth2_lift_a1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.base4_bandwidth2_lift_a2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.norm_sum_missing_digit_roots": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.baseBPerAvg_exp_eventually_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CantorGauss.wiener_ceiling_all_bases": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

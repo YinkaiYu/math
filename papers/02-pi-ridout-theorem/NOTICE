@@ -1,0 +1,28 @@
+A two-sided Ridout theorem for π
+Research preprint by Yin-Kai Yu, December 4, 2026.
+
+Inherited upstream notice
+
+The base-b irrationality exponent of pi is one
+Research release by Yin-Kai Yu, December 2026.
+
+The OAI source subtree derives from OpenAI's openai/math formalization:
+https://github.com/openai/math
+Revision 3344da59991ed94f9ba711217b29c1d760badfa6, lean/OAI/
+Upstream Lean license: Apache License 2.0 (see LICENSE).
+Upstream notices in individual files are retained. Files in the OAI subtree
+that differ from the pinned original have an added modification notice.
+Changes connect fixed-base approximation data to the proof, generalize the
+interpolation geometry to arbitrary coordinatewise-distinct centers, and adapt
+proof terms to the pinned Lean/Mathlib version.
+Some of the Research modules also adapt the upstream constructions; the
+paper identifies the inherited interpolation and analytic inputs.
+
+Mathlib is a separate dependency, fetched at the revision in the README.
+
+Local follow-up research, 2026-12-04. The text above is reproduced from
+Yin-Kai Yu's baseline at e6b9f208e1f7d6c7d5499b630c069548b51b3bdd.
+The follow-up modules adapt its parameter selection, interpolation geometry,
+cleared-row identities, and analytic comparisons to independent local prime
+profiles for numerators and denominators. Mathlib is obtained separately.
+docs/provenance.md identifies the prior inputs, the new proofs and their limitations.

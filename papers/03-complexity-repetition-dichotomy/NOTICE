@@ -1,0 +1,6 @@
+# Minimal Complexity Thresholds for Separated Words (Paper 1)
+Research release by Yin-Kai Yu, December 2026.
+
+The manuscript (`paper/main.tex`), synchronized exports (`paper/main.md`, `paper/main.html`, `paper/figures/`), and companion Lean 4.36.0 formalization (`lean/`) establish the complexity threshold $\liminf p_w(k)/k \ge 3$ for separated infinite words, exact binary sharpness via $h(\mathrm{TM})$, uniform Hamming divergence from all binary Rote and episturmian words, the complete 243/243 three-letter 2-uniform exclusion under denominator-only Ridout bounds, and the all-degree aligned Rudin--Shapiro rank obstruction.
+
+All Lean proofs build against pinned Mathlib4 (`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`) using only Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`), without relying on external axioms or `sorry`.

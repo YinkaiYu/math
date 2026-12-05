@@ -1,0 +1,22 @@
+# Manuscript Overview
+
+The authoritative manuscript lives at [paper/main.tex](../paper/main.tex) and compiles cleanly via `pdflatex` + `bibtex` (`latexmk -pdf -bibtex`) into the 32-page PDF [paper/main.pdf](../paper/main.pdf) with zero warnings and zero overfull or underfull boxes.
+
+## Synchronized Editions
+
+| Format | Path | Source |
+| --- | --- | --- |
+| PDF Edition | [paper/main.pdf](../paper/main.pdf) | Compiled from `paper/main.tex` + `paper/refs.bib` |
+| Bilingual Web Edition | [paper/main.html](../paper/main.html) | Exported via [scripts/export_paper.py](../scripts/export_paper.py) + [scripts/paper_zh.py](../scripts/paper_zh.py) |
+| GitHub Markdown Edition | [paper/main.md](../paper/main.md) | Exported via [scripts/export_paper.py](../scripts/export_paper.py) |
+| Vector Figure 1 | [vmvt-degree-regimes.svg](../paper/figures/vmvt-degree-regimes.svg) | Synchronized SVG counterpart to TikZ Figure 1 |
+| Vector Figure 2 | [two-resolution-words.svg](../paper/figures/two-resolution-words.svg) | Synchronized SVG counterpart to TikZ Figure 2 |
+
+## Section Map
+
+1. **Section 1 (Introduction):** Motivates the varying-base equidistribution program for fixed finite-type irrationals $\alpha$, states Theorems 1.1–1.3 in highlighted boxes, compares uniform and fixed-degree polynomial Weyl regimes (Table 1 and Figure 1), reviews classical VMVT and metric discrepancy literature, and records the AI disclosure.
+2. **Section 2 (Chebyshev Prime Supply and High-Taylor Separation):** Proves the primorial upper bound $\operatorname{prim}(n) \le 4^n$, explicit Chebyshev prime supply $\pi(Y, 4Y] \ge d^3$ for $Y \ge \max(4096, d^6)$, Dirichlet approximation, integer Taylor shift identities and height bounds, and simultaneous high-Taylor Diophantine separation $q_j \ge M^{d/(2\lceil\tau\rceil)}$ yielding $\prod_{j \in \mathcal{H}(d, K_\tau)} q_j^{-1} \le M^{-d^2/(2TK_\tau)}$ (Proposition 2.4).
+3. **Section 3 (Uniform-in-Degree Vinogradov Mean-Value Theorem and Proof of Theorem 1.1):** Develops discrete power-mean, geometric-sum, finite-group orthogonality, and shifted-difference lemmas; Newton's identities over commutative rings and mod $p^m$ congruence lifting; degenerate/non-degenerate splitting, Vandermonde prime avoidance, and the single-prime congruencing step; the full all-degree uniform VMVT (Theorem 3.4); the bilinear double-sum, coordinate Weyl, and translation-averaging bounds completing Theorem 1.1 (including the explicit Zeilberger–Zudilin specialization $c = 2^{-30}$, height exponent $1/10000$); and a direct quantitative comparison with Ford's Theorem 3 and Kerr–Mérai–Shparlinski's Lemma 2.5.
+4. **Section 4 (Explicit Erdős–Turán–Koksma–Szüsz and Koksma Sharpness):** Constructs the quartic Fejér (Jackson) kernel $J_M = |F_M|^4 / c_M(0)$ with $O(M^{-3}\delta^{-3})$ tail decay, executes the one-dimensional iterated-integral product-kernel bootstrap to prove explicit $k$-dimensional Erdős–Turán–Koksma–Szüsz and 1D Erdős–Turán inequalities (Theorem 4.2), and proves Koksma's sharpness inequality $|W_1(x)| \le 2\pi D_N(x)$ (Lemma 4.3).
+5. **Section 5 (Multi-Base Discrepancy, Gaussian CLT, and Sharp Chaining):** Transfers Theorem 1.1 to integer bases $b \in \{2, \dots, B\}$, proves $L^1$ and in-probability discrepancy convergence for $N = o(\sqrt{\log B})$, establishes all mixed Weyl moments $\to \delta_{u,v} u!$ and the circularly symmetric complex Gaussian CLT in $N^2 \log(2N) = o(\log B)$, proves $r$-tuple joint box discrepancy and centered fourth-moment bounds (Lemma 5.3), executes dyadic chaining to obtain $\mathbb{E}_b[D_N(b;\alpha)] \le 100/\sqrt{N}$ with Koksma sharpness, and summarizes all growth windows in Table 2.
+6. **Section 6 (Two-Resolution Simultaneous Word-Frequency Laws):** Illustrates the sharp discrepancy scale and two-resolution dichotomy (Figure 2), proves the Fejér kernel lower bound $K_H(x) \ge 4/\pi^2$ for $\|x\| \le 1/(2H)$ and superpolynomial pairwise digit distinctness with exact fine word-law total-variation distance $1 - (N - k + 1)/b^k$, proves exact coarse-bin preimage box bounds and $k$-dimensional consecutive orbit discrepancy (Lemma 6.2) to establish simultaneous $a$-bin word normality up to the sufficient cutoff $K_t = \lfloor(\frac{1}{2}-\gamma)\log N/\log\log(N+3)\rfloor$ (Theorem 1.3), notes the direct Lemma 5.3 variance route reaching any fixed $L > 0$, and concludes with the Verification Alignment remark.

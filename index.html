@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>math — Yin-Kai Yu | Formally Verified Mathematical Research</title>
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --border: #e5e2dc;
+      --text: #1c1b18;
+      --muted: #5a574f;
+      --accent: #1b365d;
+      --accent-soft: #eef2f7;
+      --accent-2: #7a1f3d;
+      --tag-bg: #f3f1ec;
+      --shadow: 0 2px 10px rgba(28, 27, 24, 0.05);
+    }
+    [data-theme="dark"] {
+      --bg: #13151a;
+      --surface: #1b1e26;
+      --border: #2c313d;
+      --text: #eceae4;
+      --muted: #a6a39a;
+      --accent: #7da6e8;
+      --accent-soft: #222a3a;
+      --accent-2: #e07a9a;
+      --tag-bg: #242834;
+      --shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Georgia", "Palatino Linotype", "Noto Serif SC", "Songti SC", serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(8px);
+    }
+    .topbar-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0.75rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.01em;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .brand span { color: var(--accent); }
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .btn {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.84rem;
+      padding: 0.36rem 0.78rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover { border-color: var(--accent); background: var(--accent-soft); }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    [data-theme="dark"] .btn-primary { color: #0f131a; font-weight: 600; }
+    .btn-primary:hover { opacity: 0.92; background: var(--accent); }
+
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 2.75rem 1.5rem 4rem;
+    }
+    header.hero {
+      margin-bottom: 2.5rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0 0 0.65rem;
+      font-size: clamp(1.9rem, 3.2vw, 2.55rem);
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .subtitle {
+      font-size: 1.06rem;
+      color: var(--muted);
+      max-width: 780px;
+      margin: 0 0 1.2rem;
+    }
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    .pill {
+      background: var(--tag-bg);
+      border: 1px solid var(--border);
+      padding: 0.22rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 1.35rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.4rem 1.45rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .card-num {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+      margin-bottom: 0.35rem;
+    }
+    .card h2 {
+      margin: 0 0 0.55rem;
+      font-size: 1.2rem;
+      line-height: 1.35;
+    }
+    .card p {
+      margin: 0 0 0.75rem;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+    .card-meta {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 0.85rem;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    footer {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 1.5rem 1.5rem 3rem;
+      border-top: 1px solid var(--border);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    [data-lang="zh"] .en { display: none; }
+    [data-lang="en"] .zh { display: none; }
+  </style>
+</head>
+<body data-lang="en">
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./">YinkaiYu / <span>math</span></a>
+      <div class="controls">
+        <a class="btn" href="https://github.com/YinkaiYu/math">GitHub</a>
+        <button class="btn" id="lang-toggle" type="button">中文</button>
+        <button class="btn" id="theme-toggle" type="button">Dark</button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero">
+      <h1 class="en">Formally Verified Research Papers</h1>
+      <h1 class="zh">形式化验证数学论文集</h1>
+      <p class="subtitle en">
+        Six standalone manuscripts in Diophantine approximation, combinatorics on words, analytic number theory, and ergodic optimization—each paired with a synchronized bilingual web reader, Palatino PDF, verified bibliography, and Lean 4.36.0 formalization.
+      </p>
+      <p class="subtitle zh">
+        收录丢番图逼近、词组合、解析数论与遍历最优化方向的 6 篇独立研究论文；每篇均配备同步双语网页阅读器、出版级 PDF、交叉核验文献库与 Lean 4.36.0 形式化证明。
+      </p>
+      <div class="meta-row">
+        <span class="pill en">Author: Yin-Kai Yu (IOP, CAS)</span>
+        <span class="pill zh">作者：余胤恺（中国科学院物理研究所）</span>
+        <span class="pill">Lean 4.36.0 · Standard Axioms Only</span>
+        <span class="pill en">6 Papers · 301+ Kernel-Replayed Endpoints</span>
+        <span class="pill zh">6 篇论文 · 301+ 内核重放定理端点</span>
+      </div>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <div>
+          <div class="card-num">Paper 01 &middot; Diophantine Approximation</div>
+          <h2 class="en">The base-<em>b</em> irrationality exponent of &pi; is one</h2>
+          <h2 class="zh">&pi; 的 <em>b</em> 进制无理指数等于 1</h2>
+          <p class="en">Proves &mu;<sub><em>b</em></sub>(&pi;) = 1 for every integer base <em>b</em> &ge; 2, uniform <em>S</em>-smooth denominator lower bounds, unbounded prime factors of convergent denominators, and superlogarithmic base-<em>b</em> digit changes.</p>
+          <p class="zh">证明对一切整数进制 <em>b</em> &ge; 2 成立 &mu;<sub><em>b</em></sub>(&pi;) = 1，并推出一致 <em>S</em>-光滑分母下界、连分数渐近分母最大素因子无界以及各进制数字变换次数的超对数增长。</p>
+        </div>
+        <div>
+          <div class="card-meta">Lean 4.36.0 &middot; Verified Axiom Audit</div>
+          <div class="actions">
+            <a class="btn btn-primary" href="papers/01-pi-base-b-irrationality-exponent/"><span class="en">Read Online</span><span class="zh">在线双语阅读</span></a>
+            <a class="btn" href="papers/01-pi-base-b-irrationality-exponent/main.pdf">PDF</a>
+            <a class="btn" href="https://github.com/YinkaiYu/math/tree/main/papers/01-pi-base-b-irrationality-exponent/lean/Main.lean">Lean</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-num">Paper 02 &middot; Diophantine Approximation</div>
+          <h2 class="en">Ridout's theorem for &pi;</h2>
+          <h2 class="zh">&pi; 的双侧 Ridout 定理</h2>
+          <p class="en">Proves the full two-sided Ridout inequality for &pi; across arbitrary finite prime sets <em>P</em>, <em>D</em>, establishes limsup <em>p<sub>b</sub></em>(<em>k</em>)/<em>k</em> &ge; 2 and fifteen-block template obstructions, and builds a measure-theoretic barrier before normality.</p>
+          <p class="zh">对任意有限素数集 <em>P</em>, <em>D</em> 建立 &pi; 的完整双侧 Ridout 不等式，证明各进制子词复杂度下界与十五块模板障碍，并构造正规性前的测度论障碍。</p>
+        </div>
+        <div>
+          <div class="card-meta">Lean 4.36.0 &middot; 64 Modules &middot; 37 Audited Endpoints</div>
+          <div class="actions">
+            <a class="btn btn-primary" href="papers/02-pi-ridout-theorem/"><span class="en">Read Online</span><span class="zh">在线双语阅读</span></a>
+            <a class="btn" href="papers/02-pi-ridout-theorem/main.pdf">PDF</a>
+            <a class="btn" href="https://github.com/YinkaiYu/math/tree/main/papers/02-pi-ridout-theorem/lean/Main.lean">Lean</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-num">Paper 03 &middot; Combinatorics on Words</div>
+          <h2 class="en">The Complexity Threshold Three for Separated Words</h2>
+          <h2 class="zh">分离字的复杂度阈值三</h2>
+          <p class="en">Establishes the sharp lower linear complexity threshold liminf <em>p<sub>w</sub></em>(<em>k</em>)/<em>k</em> &ge; 3 for all aperiodic separated words via strongly connected Rauzy-graph contraction, constructs a sharp binary signed-separated witness, and proves an all-degree Rudin–Shapiro rank obstruction.</p>
+          <p class="zh">通过强连通 Rauzy 图缩并建立任意有限字母表上非周期分离字的精确复杂度阈值 3，在二元字母表上构造达到等号的符号分离字，并证明全次数 Rudin–Shapiro 满列秩障碍。</p>
+        </div>
+        <div>
+          <div class="card-meta">Lean 4.36.0 &middot; 10 Modules &middot; 49 Audited Endpoints</div>
+          <div class="actions">
+            <a class="btn btn-primary" href="papers/03-complexity-repetition-dichotomy/"><span class="en">Read Online</span><span class="zh">在线双语阅读</span></a>
+            <a class="btn" href="papers/03-complexity-repetition-dichotomy/main.pdf">PDF</a>
+            <a class="btn" href="https://github.com/YinkaiYu/math/tree/main/papers/03-complexity-repetition-dichotomy/lean/Main.lean">Lean</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-num">Paper 04 &middot; Analytic Number Theory</div>
+          <h2 class="en">Uniform Polynomial Weyl Sums and Multi-Base Equidistribution</h2>
+          <h2 class="zh">一致多项式 Weyl 和与多进制均匀分布</h2>
+          <p class="en">Combines uniform-in-degree Vinogradov congruencing with simultaneous high-Taylor separation to achieve polynomial Weyl cancellation up to <em>d</em> = <em>o</em>(&radic;log <em>B</em>), yielding <em>O</em>(<em>N</em><sup>&minus;1/2</sup>) varying-base discrepancy, Gaussian CLT moments, and simultaneous fine/coarse word laws.</p>
+          <p class="zh">结合次数一致的 Vinogradov 同余法与高阶 Taylor 同时丢番图分离，将多项式 Weyl 和抵消推进至 <em>d</em> = <em>o</em>(&radic;log <em>B</em>)，导出变进制 <em>O</em>(<em>N</em><sup>&minus;1/2</sup>) 偏差、复高斯中心极限定理矩与双分辨率子词律。</p>
+        </div>
+        <div>
+          <div class="card-meta">Lean 4.36.0 &middot; 4 Modules &middot; 69 Audited Endpoints</div>
+          <div class="actions">
+            <a class="btn btn-primary" href="papers/04-uniform-vinogradov-multibase/"><span class="en">Read Online</span><span class="zh">在线双语阅读</span></a>
+            <a class="btn" href="papers/04-uniform-vinogradov-multibase/main.pdf">PDF</a>
+            <a class="btn" href="https://github.com/YinkaiYu/math/tree/main/papers/04-uniform-vinogradov-multibase/lean/Main.lean">Lean</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-num">Paper 05 &middot; BBP Dynamics &amp; Potential Games</div>
+          <h2 class="en">BBP Prime Equidistribution and Barriers to Normality</h2>
+          <h2 class="zh">BBP 素数均匀分布与正规性障碍</h2>
+          <p class="en">Derives complete multi-scale mod-<em>p</em> CRT reciprocity for Euler–Beta heads of &pi;, cross-base prime-band equidistribution, finite hexadecimal BBP zero-relation residue laws, and a Hausdorff-dimension-one simultaneous all-base barrier.</p>
+          <p class="zh">建立 &pi; 的 Euler–Beta 级数完整多尺度模 <em>p</em> 互反律、跨进制素数带均匀分布、十六进制有限 BBP 零关系余数律，以及同时兼容双侧 Ridout 与确定性缺词的豪斯多夫维数 1 全进制障碍。</p>
+        </div>
+        <div>
+          <div class="card-meta">Lean 4.36.0 &middot; 7 Modules &middot; 74 Audited Endpoints</div>
+          <div class="actions">
+            <a class="btn btn-primary" href="papers/05-bbp-interpolation-normality-barriers/"><span class="en">Read Online</span><span class="zh">在线双语阅读</span></a>
+            <a class="btn" href="papers/05-bbp-interpolation-normality-barriers/main.pdf">PDF</a>
+            <a class="btn" href="https://github.com/YinkaiYu/math/tree/main/papers/05-bbp-interpolation-normality-barriers/lean/Main.lean">Lean</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-num">Paper 06 &middot; Ergodic Optimization &amp; Harmonic Analysis</div>
+          <h2 class="en">Ergodic Optimization and Radian Gauss Sums on Missing-Digit Cantor Sets</h2>
+          <h2 class="zh">缺位康托集上的遍历最优化与弧度高斯和</h2>
+          <p class="en">Determines the exact strict coboundary bandwidth <em>b</em> &minus; 1 for missing-digit Cantor sets, proves unique period-four minimization of radian Gauss sums on &Cscr;<sub>3</sub>(1) for <em>q</em> &isin; [0.718, 0.724], and classifies (3, 1) as the unique positive base-digit pair.</p>
+          <p class="zh">确定缺位康托集的精确严格余边界带宽 <em>b</em> &minus; 1，通过认证 Bernstein 多项式证明 <em>q</em> &isin; [0.718, 0.724] 上弧度高斯和在四周期轨道上的唯一极小性，并证明 (3, 1) 是唯一允许正极小值的进制-数字对。</p>
+        </div>
+        <div>
+          <div class="card-meta">Lean 4.36.0 &middot; 5 Modules &middot; 72 Audited Endpoints</div>
+          <div class="actions">
+            <a class="btn btn-primary" href="papers/06-ergodic-optimization-cantor-gauss/"><span class="en">Read Online</span><span class="zh">在线双语阅读</span></a>
+            <a class="btn" href="papers/06-ergodic-optimization-cantor-gauss/main.pdf">PDF</a>
+            <a class="btn" href="https://github.com/YinkaiYu/math/tree/main/papers/06-ergodic-optimization-cantor-gauss/lean/Main.lean">Lean</a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 Yin-Kai Yu &middot; Apache-2.0 License</span>
+    <span>
+      <a href="https://github.com/YinkaiYu/math">Source &amp; Lean Proofs</a> &middot;
+      <a href="mailto:yuyinkai@iphy.ac.cn">yuyinkai@iphy.ac.cn</a>
+    </span>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const body = document.body;
+      const langBtn = document.getElementById("lang-toggle");
+      const themeBtn = document.getElementById("theme-toggle");
+
+      function setLang(lang) {
+        body.setAttribute("data-lang", lang);
+        root.setAttribute("lang", lang === "zh" ? "zh-CN" : "en");
+        langBtn.textContent = lang === "zh" ? "EN" : "中文";
+        try { localStorage.setItem("math_portal_lang", lang); } catch (_) {}
+      }
+      function setTheme(theme) {
+        root.setAttribute("data-theme", theme);
+        themeBtn.textContent = theme === "dark" ? "Light" : "Dark";
+        try { localStorage.setItem("math_portal_theme", theme); } catch (_) {}
+      }
+
+      let savedLang = null, savedTheme = null;
+      try {
+        savedLang = localStorage.getItem("math_portal_lang");
+        savedTheme = localStorage.getItem("math_portal_theme");
+      } catch (_) {}
+      if (savedLang === "zh" || savedLang === "en") setLang(savedLang);
+      else if ((navigator.language || "").toLowerCase().startsWith("zh")) setLang("zh");
+      if (savedTheme === "dark" || savedTheme === "light") setTheme(savedTheme);
+
+      langBtn.addEventListener("click", () => setLang(body.getAttribute("data-lang") === "zh" ? "en" : "zh"));
+      themeBtn.addEventListener("click", () => setTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark"));
+    })();
+  </script>
+</body>
+</html>

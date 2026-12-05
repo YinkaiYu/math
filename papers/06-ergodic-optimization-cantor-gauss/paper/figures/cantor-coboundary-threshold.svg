@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 270" width="100%" role="img" aria-labelledby="fig1-title fig1-desc">
+  <title id="fig1-title">Shifted grid Gamma_1 and strict versus edge weak coboundary bandwidths</title>
+  <desc id="fig1-desc">Left panel: in base 4 with forbidden digit 1, the shifted T_4-invariant grid {2/9, 5/9, 8/9} brackets the cylinder I_1 = (1/4, 1/2) at gaps 1/36 and 1/18. Right panel: strict coboundary bandwidth H = b - 1 (all digits), edge-digit weak superlogarithmic bandwidth H = b - 2, the Ahlfors-regular log_b(2) obstruction for H ≤ b - 3 (all digits), and the base 4 interior-digit bandwidth 2 radian-Gaussian lift at k = 3.</desc>
+  <rect x="0" y="0" width="860" height="270" rx="8" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B365D"/>
+    </marker>
+    <marker id="arr-burg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A1F3D"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: [0,1) for b=4, a=1 -->
+  <text x="208" y="24" text-anchor="middle" font-size="13" font-weight="700" font-family='Georgia, serif' fill="#1B365D">(a) Grid Γ<tspan dy="3" font-size="9">1</tspan><tspan dy="-3"> bracketing I</tspan><tspan dy="3" font-size="9">1</tspan><tspan dy="-3"> (b = 4, a = 1)</tspan></text>
+  <rect x="122" y="72" width="86" height="78" fill="#FDF2F4"/>
+  <line x1="122" y1="66" x2="122" y2="156" stroke="#7A1F3D" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <line x1="208" y1="66" x2="208" y2="156" stroke="#7A1F3D" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <line x1="36" y1="150" x2="380" y2="150" stroke="#1B365D" stroke-width="2.2"/>
+
+  <!-- Axis ticks 0, 1/4, 1/2, 3/4, 1 -->
+  <line x1="36" y1="143" x2="36" y2="157" stroke="#1B365D" stroke-width="1.6"/>
+  <text x="36" y="173" text-anchor="middle" font-size="11.5" font-family='Georgia, serif' fill="#1B365D">0</text>
+  <line x1="122" y1="143" x2="122" y2="157" stroke="#1B365D" stroke-width="1.6"/>
+  <text x="122" y="173" text-anchor="middle" font-size="11.5" font-family='Georgia, serif' fill="#1B365D">1/4</text>
+  <line x1="208" y1="143" x2="208" y2="157" stroke="#1B365D" stroke-width="1.6"/>
+  <text x="208" y="173" text-anchor="middle" font-size="11.5" font-family='Georgia, serif' fill="#1B365D">1/2</text>
+  <line x1="294" y1="143" x2="294" y2="157" stroke="#1B365D" stroke-width="1.6"/>
+  <text x="294" y="173" text-anchor="middle" font-size="11.5" font-family='Georgia, serif' fill="#1B365D">3/4</text>
+  <line x1="380" y1="143" x2="380" y2="157" stroke="#1B365D" stroke-width="1.6"/>
+  <text x="380" y="173" text-anchor="middle" font-size="11.5" font-family='Georgia, serif' fill="#1B365D">1</text>
+
+  <text x="165" y="102" text-anchor="middle" font-size="11.5" font-weight="700" font-family='Georgia, serif' fill="#7A1F3D">Forbidden I<tspan dy="3" font-size="8.5">1</tspan></text>
+  <text x="165" y="122" text-anchor="middle" font-size="11" font-family='Georgia, serif' fill="#7A1F3D">(1/4, 1/2)</text>
+
+  <!-- Shifted grid points 2/9 (x=112.4), 5/9 (x=227.1), 8/9 (x=341.8) -->
+  <line x1="112.4" y1="54" x2="112.4" y2="150" stroke="#0F766E" stroke-width="1.8"/>
+  <circle cx="112.4" cy="150" r="4" fill="#0F766E"/>
+  <text x="112.4" y="47" text-anchor="middle" font-size="11.5" font-weight="700" font-family='Georgia, serif' fill="#0F766E">2/9</text>
+
+  <line x1="227.1" y1="54" x2="227.1" y2="150" stroke="#0F766E" stroke-width="1.8"/>
+  <circle cx="227.1" cy="150" r="4" fill="#0F766E"/>
+  <text x="227.1" y="47" text-anchor="middle" font-size="11.5" font-weight="700" font-family='Georgia, serif' fill="#0F766E">5/9</text>
+
+  <line x1="341.8" y1="54" x2="341.8" y2="150" stroke="#0F766E" stroke-width="1.8"/>
+  <circle cx="341.8" cy="150" r="4" fill="#0F766E"/>
+  <text x="341.8" y="47" text-anchor="middle" font-size="11.5" font-weight="700" font-family='Georgia, serif' fill="#0F766E">8/9</text>
+
+  <!-- Gaps -->
+  <line x1="112.4" y1="196" x2="122" y2="196" stroke="#0F766E" stroke-width="1.2"/>
+  <text x="95" y="213" text-anchor="middle" font-size="11" font-family='Georgia, serif' fill="#0F766E">gap 1/36</text>
+  <line x1="208" y1="196" x2="227.1" y2="196" stroke="#0F766E" stroke-width="1.2"/>
+  <text x="234" y="213" text-anchor="middle" font-size="11" font-family='Georgia, serif' fill="#0F766E">gap 1/18</text>
+  <text x="208" y="244" text-anchor="middle" font-size="11" font-family='Georgia, serif' fill="#1B365D">T<tspan dy="2.5" font-size="8">4</tspan><tspan dy="-2.5">(Γ</tspan><tspan dy="2.5" font-size="8">1</tspan><tspan dy="-2.5">) = Γ</tspan><tspan dy="2.5" font-size="8">1</tspan><tspan dy="-2.5">,  Γ</tspan><tspan dy="2.5" font-size="8">1</tspan><tspan dy="-2.5"> ∩ I</tspan><tspan dy="2.5" font-size="8">1</tspan><tspan dy="-2.5"> = ∅,  annihilates h ≤ 2</tspan></text>
+
+  <!-- Divider -->
+  <line x1="422" y1="16" x2="422" y2="254" stroke="#C9D6E8" stroke-width="1.4"/>
+
+  <!-- Right panel: Strict vs edge weak bandwidth -->
+  <text x="642" y="24" text-anchor="middle" font-size="13" font-weight="700" font-family='Georgia, serif' fill="#1B365D">(b) Strict vs. edge weak bandwidth</text>
+
+  <!-- Shaded regions (b in [3,16] -> x in [486, 804], H in [0,16] -> y in [222, 46]) -->
+  <polygon points="486,222 804,222 804,79" fill="#FDF2F4"/>
+  <polygon points="486,211 804,68 804,57 486,200" fill="#DCE7F5"/>
+  <polygon points="486,200 804,57 804,44 486,44" fill="#D5EFEA"/>
+
+  <!-- Axes -->
+  <line x1="458" y1="222" x2="834" y2="222" stroke="#1B365D" stroke-width="1.6" marker-end="url(#arr-navy)"/>
+  <line x1="458" y1="222" x2="458" y2="38" stroke="#1B365D" stroke-width="1.6" marker-end="url(#arr-navy)"/>
+  <text x="466" y="45" font-size="11" font-style="italic" font-family='Georgia, serif' fill="#1B365D">degree H</text>
+  <text x="645" y="258" text-anchor="middle" font-size="11.5" font-style="italic" font-family='Georgia, serif' fill="#1B365D">base b</text>
+
+  <!-- Boundary lines -->
+  <line x1="486" y1="200" x2="804" y2="57" stroke="#0F766E" stroke-width="2.2"/>
+  <line x1="486" y1="211" x2="804" y2="68" stroke="#1B365D" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <line x1="486" y1="222" x2="804" y2="79" stroke="#7A1F3D" stroke-width="1.5" stroke-dasharray="2 3"/>
+
+  <!-- Ticks: b=3 (486), 4 (510.5), 5 (535), 10 (657), 16 (804) -->
+  <line x1="486" y1="218" x2="486" y2="226" stroke="#1B365D" stroke-width="1.3"/>
+  <text x="486" y="240" text-anchor="middle" font-size="11" font-family='Georgia, serif' fill="#1B365D">3</text>
+  <line x1="510.5" y1="218" x2="510.5" y2="226" stroke="#1B365D" stroke-width="1.3"/>
+  <text x="510.5" y="240" text-anchor="middle" font-size="11" font-family='Georgia, serif' fill="#1B365D">4</text>
+  <line x1="535" y1="218" x2="535" y2="226" stroke="#1B365D" stroke-width="1.3"/>
+  <text x="535" y="240" text-anchor="middle" font-size="11" font-family='Georgia, serif' fill="#1B365D">5</text>
+  <line x1="657" y1="218" x2="657" y2="226" stroke="#1B365D" stroke-width="1.3"/>
+  <text x="657" y="240" text-anchor="middle" font-size="11" font-family='Georgia, serif' fill="#1B365D">10</text>
+  <line x1="804" y1="218" x2="804" y2="226" stroke="#1B365D" stroke-width="1.3"/>
+  <text x="804" y="240" text-anchor="middle" font-size="11" font-family='Georgia, serif' fill="#1B365D">16</text>
+
+  <!-- Base 4 lift marker at (b=4, H=2): x=510.5, y=200 -->
+  <circle cx="510.5" cy="200" r="3.8" fill="#7A1F3D"/>
+  <line x1="600" y1="200" x2="518" y2="200" stroke="#7A1F3D" stroke-width="1.3" marker-end="url(#arr-burg)"/>
+  <text x="606" y="204" font-size="11" font-family='Georgia, serif' fill="#7A1F3D">b = 4, H = 2 lift (k = 3)</text>
+
+  <!-- Region labels -->
+  <text x="596" y="69" text-anchor="middle" font-size="11.5" font-weight="700" font-family='Georgia, serif' fill="#0F766E">Strict H = b − 1 (κ<tspan dy="3" font-size="8.5">b</tspan><tspan dy="-3"> &gt; 0)</tspan></text>
+  <text x="466" y="106" font-size="11" font-family='Georgia, serif' fill="#1B365D">Edge weak H = b − 2</text>
+  <line x1="582" y1="112" x2="616" y2="152" stroke="#1B365D" stroke-width="1.2" marker-end="url(#arr-navy)"/>
+  <text x="742" y="148" text-anchor="middle" font-size="11.5" font-weight="700" font-family='Georgia, serif' fill="#7A1F3D">Blocked H ≤ b − 3</text>
+  <text x="742" y="166" text-anchor="middle" font-size="10.5" font-family='Georgia, serif' fill="#7A1F3D">(dim log<tspan dy="2.5" font-size="8">b</tspan><tspan dy="-2.5"> 2 measure)</tspan></text>
+</svg>

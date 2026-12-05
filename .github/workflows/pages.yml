@@ -1,0 +1,67 @@
+name: Deploy Bilingual Portal & Readers to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "papers/*/paper/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Stage GitHub Pages site
+        run: |
+          mkdir -p _site
+          touch _site/.nojekyll
+          cp index.html _site/index.html
+          for slug in \
+            01-pi-base-b-irrationality-exponent \
+            02-pi-ridout-theorem \
+            03-complexity-repetition-dichotomy \
+            04-uniform-vinogradov-multibase \
+            05-bbp-interpolation-normality-barriers \
+            06-ergodic-optimization-cantor-gauss; do
+            mkdir -p "_site/papers/$slug/figures" "_site/papers/$slug/paper/figures"
+            cp "papers/$slug/paper/main.html" "_site/papers/$slug/index.html"
+            cp "papers/$slug/paper/main.html" "_site/papers/$slug/paper/main.html"
+            cp "papers/$slug/paper/main.pdf" "_site/papers/$slug/main.pdf"
+            cp "papers/$slug/paper/main.pdf" "_site/papers/$slug/paper/main.pdf"
+            cp "papers/$slug/paper/refs.bib" "_site/papers/$slug/refs.bib"
+            cp "papers/$slug/paper/refs.bib" "_site/papers/$slug/paper/refs.bib"
+            cp "papers/$slug/paper/figures/"*.svg "_site/papers/$slug/figures/"
+            cp "papers/$slug/paper/figures/"*.svg "_site/papers/$slug/paper/figures/"
+          done
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Wait for artifact propagation
+        run: sleep 3
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

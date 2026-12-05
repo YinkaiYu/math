@@ -1,0 +1,6 @@
+# BBP Prime Equidistribution and Barriers to Normality (Paper 3)
+Research release by Yin-Kai Yu, December 2026.
+
+The manuscript (`paper/main.tex`), synchronized exports (`paper/main.md`, `paper/main.html`, `paper/figures/`), and companion Lean 4.36.0 formalization (`lean/`) establish complete mod-$p$ Euler--Beta CRT reciprocity (flat plateaus and active binomial prime-crossing transitions with exact active-zone $p$-integrality scope), CRT unit-lift factorization across arbitrary (including multiplicatively independent) base tuples, exact BBP shift conjugacy, mod-$8$ four-character splitting and the degree-$7$ $2$-integral BBP zero-relation $Z_n = 4 H_n^{\mathrm{even}}$, moving-cutoff and all-band Euler--Beta zero-heads matching every prime $p \le 6 K_b(n) + 1$, and the simultaneous all-base Hausdorff-dimension-$1$ Diophantine barrier via self-contained $(c, \beta)$-potential games.
+
+All Lean proofs build against pinned Mathlib4 (`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`) using only Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`), without relying on external axioms or `sorry`.

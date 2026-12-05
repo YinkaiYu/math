@@ -1,0 +1,6 @@
+# Ergodic Optimization and Radian Gauss Sums on Missing-Digit Cantor Sets (Paper 4)
+Research release by Yin-Kai Yu, December 2026.
+
+The manuscript (`paper/main.tex`), synchronized exports (`paper/main.md`, `paper/main.html`, `paper/figures/`), and companion Lean 4.36.0 formalization (`lean/`) establish the exact strict coboundary bandwidth $b-1$ for single-digit omission in every base $b \ge 3$, exact weak-bandwidth bounds and universal $1/(b-1)$ Wiener-norm ceilings, the sharp normalized two-saddle threshold $1/6$ (centered raw $2/5$, uncentered $\Theta_\phi$ threshold $7/5$), the optimal Gaussian Cantor threshold $B(q_*) = 0.248477007683619\ldots$ attained on the period-four orbit $\overline{0022}$ across $q \in [0.718, 0.724]$ (covering $\lambda \in [0.03273, 0.03356]$ and $\lambda = 1/30$), the four-norm base-3 classification, all-base $(3,1)$ uniqueness for the $h=1$ Gaussian, and the $\Gamma_\theta$-renormalization and smooth-chirp obstructions.
+
+All Lean proofs build against pinned Mathlib4 (`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`) using only Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`), without relying on external axioms or `sorry`.

@@ -2031,11 +2031,38 @@ def build_outputs() -> tuple[str, str, str, str]:
       font-size: 0.82rem;
       border: 1px solid var(--border);
     }}
+    html, body {{ overflow-x: clip; }}
+    .layout > *, .paper-main {{ min-width: 0; max-width: 100%; }}
+    .katex-display {{ overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; padding: 0.2rem 0; max-width: 100%; }}
+    .eq-block, .eq-row, .table-wrap, .figure-box {{ max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }}
+    .figure-box svg, figure svg, .paper-main svg {{ max-width: 100%; height: auto; }}
+    .refs-list li, .paper-main code {{ overflow-wrap: anywhere; word-break: break-word; }}
+    @media (hover: none), (pointer: coarse) {{
+      .preview-popover {{ display: none !important; }}
+    }}
     @media (max-width: 960px) {{
-      .layout {{ grid-template-columns: 1fr; padding-top: 1.25rem; gap: 1rem; }}
+      .layout {{ grid-template-columns: 1fr; padding-top: 1.15rem; gap: 0.9rem; }}
       .toc-toggle {{ display: inline-flex; }}
-      .toc-sidebar {{ position: static; max-height: none; border-bottom: 1px solid var(--border); padding-bottom: 1rem; margin-bottom: 0.5rem; display: none; }}
+      .toc-sidebar {{ position: static; max-height: 60vh; overflow-y: auto; border-bottom: 1px solid var(--border); padding-bottom: 0.9rem; margin-bottom: 0.5rem; display: none; }}
       .toc-sidebar.open {{ display: block; }}
+    }}
+    @media (max-width: 680px) {{
+      body {{ font-size: 15.5px; line-height: 1.68; }}
+      .topbar-inner {{ flex-direction: column; align-items: stretch; gap: 0.45rem; padding: 0.55rem 0.9rem; }}
+      .brand {{ font-size: 0.9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }}
+      .actions {{ display: flex; flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; gap: 0.35rem; padding-bottom: 0.1rem; }}
+      .actions::-webkit-scrollbar {{ display: none; }}
+      .actions .btn {{ flex: 0 0 auto; white-space: nowrap; padding: 0.32rem 0.62rem; font-size: 0.78rem; }}
+      .layout {{ padding: 0.9rem 1rem 3rem; }}
+      .paper-header h1 {{ font-size: 1.48rem; line-height: 1.28; }}
+      .sec-heading, h2 {{ font-size: 1.22rem; scroll-margin-top: 6.2rem; }}
+      h3, .thm-box, .env-box, .eq-block, .eq-row, [id] {{ scroll-margin-top: 6.2rem; }}
+      .abstract-box, .thm-box, .env-box, .proof-box, .highlight-box {{ padding: 0.85rem 0.95rem; border-radius: 8px; }}
+      .paper-main table {{ display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; font-size: 0.84rem; }}
+      .paper-main th, .paper-main td {{ padding: 0.42rem 0.55rem; }}
+      .eq-row {{ gap: 0.5rem; }}
+      .eq-num {{ font-size: 0.82rem; }}
+      dialog {{ width: 95%; padding: 1rem; }}
     }}
   </style>
 </head>
@@ -2167,6 +2194,9 @@ def build_outputs() -> tuple[str, str, str, str]:
       const tocSidebar = document.getElementById("tocSidebar");
       document.getElementById("tocToggle").addEventListener("click", function () {{
         tocSidebar.classList.toggle("open");
+      }});
+      tocSidebar.querySelectorAll("a").forEach(function (a) {{
+        a.addEventListener("click", function () {{ tocSidebar.classList.remove("open"); }});
       }});
 
       const langBtn = document.getElementById("langBtn");

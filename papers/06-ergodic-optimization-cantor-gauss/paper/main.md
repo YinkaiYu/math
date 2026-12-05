@@ -1,4 +1,4 @@
-# Ergodic Optimization and Radian Gauss Sums on Missing-Digit Cantor Sets
+# Ergodic optimization and radian Gauss sums on missing-digit Cantor sets
 
 **Yin-Kai Yu**  
 *Institute of Physics, Chinese Academy of Sciences* · [yuyinkai@iphy.ac.cn](mailto:yuyinkai@iphy.ac.cn) · December 2026

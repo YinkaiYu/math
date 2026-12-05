@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Ergodic Optimization and Radian Gauss Sums on Missing-Digit Cantor Sets</h1>
+<h1>Ergodic optimization and radian Gauss sums on missing-digit Cantor sets</h1>
 
 <p><strong>Yin-Kai Yu</strong> &middot; Institute of Physics, Chinese Academy of Sciences</p>
 

@@ -1,6 +1,6 @@
 # Repository guidelines
 
-This workspace contains the manuscript, synchronized Markdown/HTML editions, and Lean 4.36.0 formalization for *Ergodic Optimization and Radian Gauss Sums on Missing-Digit Cantor Sets*.
+This workspace contains the manuscript, synchronized Markdown/HTML editions, and Lean 4.36.0 formalization for *Ergodic optimization and radian Gauss sums on missing-digit Cantor sets*.
 
 ## Mathematical and editorial standards
 

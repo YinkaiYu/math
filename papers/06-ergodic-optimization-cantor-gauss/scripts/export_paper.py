@@ -1551,7 +1551,7 @@ def extract_abstract(tex: str) -> list[str]:
 def build_bibtex_entry() -> str:
     return """@article{yu2026ergodic-cantor-gauss,
   author       = {Yu, Yin-Kai},
-  title        = {Ergodic Optimization and Radian Gauss Sums on Missing-Digit Cantor Sets},
+  title        = {Ergodic optimization and radian Gauss sums on missing-digit Cantor sets},
   institution  = {Institute of Physics, Chinese Academy of Sciences},
   email        = {yuyinkai@iphy.ac.cn},
   year         = {2026},
@@ -1625,7 +1625,7 @@ def build_outputs() -> tuple[str, str, str, str]:
     svg2_content = generate_two_saddle_gaussian_svg()
 
     md_parts = [
-        "# Ergodic Optimization and Radian Gauss Sums on Missing-Digit Cantor Sets\n",
+        "# Ergodic optimization and radian Gauss sums on missing-digit Cantor sets\n",
         "**Yin-Kai Yu**  ",
         "*Institute of Physics, Chinese Academy of Sciences* · [yuyinkai@iphy.ac.cn](mailto:yuyinkai@iphy.ac.cn) · December 2026\n",
         f"[PDF Edition](main.pdf) · [Online HTML Reader]({PAGES_URL}) · [LaTeX Source](main.tex) · [BibTeX](refs.bib) · [Lean 4 Formalization](../lean/Main.lean)\n",
@@ -1698,7 +1698,7 @@ def build_outputs() -> tuple[str, str, str, str]:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ergodic Optimization and Radian Gauss Sums on Missing-Digit Cantor Sets — Yin-Kai Yu</title>
+  <title>Ergodic optimization and radian Gauss sums on missing-digit Cantor sets — Yin-Kai Yu</title>
   <meta name="author" content="Yin-Kai Yu">
   <meta name="description" content="Exact strict and edge weak coboundary bandwidths, certified fixed-q Gaussian and two-saddle optima on C_3(1), Wiener/L^2/L^1 kernel classification, all-base uniqueness of (3,1), base-4 bandwidth-2 lift, and theta-renormalization obstructions.">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
@@ -2043,7 +2043,7 @@ def build_outputs() -> tuple[str, str, str, str]:
   <div class="progress-bar" id="progressBar"></div>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="#top"><span class="lang-en">Ergodic Optimization &amp; Radian Gauss Sums</span><span class="lang-zh">缺字 Cantor 集上的遍历优化与弧度高斯和</span></a>
+      <a class="brand" href="#top"><span class="lang-en">Ergodic optimization &amp; radian Gauss sums</span><span class="lang-zh">缺字 Cantor 集上的遍历优化与弧度高斯和</span></a>
       <div class="actions">
         <button class="btn toc-toggle" id="tocToggle" type="button"><span class="lang-en">Contents</span><span class="lang-zh">目录</span></button>
         <a class="btn btn-primary" href="main.pdf"><span class="lang-en">Download PDF</span><span class="lang-zh">下载 PDF</span></a>
@@ -2071,7 +2071,7 @@ def build_outputs() -> tuple[str, str, str, str]:
     <main class="paper-main">
       <div class="lang-en">
         <header class="paper-header">
-          <h1>Ergodic Optimization and Radian Gauss Sums on Missing-Digit Cantor Sets</h1>
+          <h1>Ergodic optimization and radian Gauss sums on missing-digit Cantor sets</h1>
           <div class="author-name">Yin-Kai Yu</div>
           <div class="author-affil">Institute of Physics, Chinese Academy of Sciences</div>
           <div class="author-meta"><a href="mailto:yuyinkai@iphy.ac.cn"><code>yuyinkai@iphy.ac.cn</code></a> &middot; December 2026</div>
@@ -2176,7 +2176,7 @@ def build_outputs() -> tuple[str, str, str, str]:
         langBtn.textContent = lang === "zh" ? "EN" : "中文";
         document.title = lang === "zh"
           ? "缺字 Cantor 集上的遍历优化与弧度高斯和 — Yin-Kai Yu"
-          : "Ergodic Optimization and Radian Gauss Sums on Missing-Digit Cantor Sets — Yin-Kai Yu";
+          : "Ergodic optimization and radian Gauss sums on missing-digit Cantor sets — Yin-Kai Yu";
       }};
       const urlLang = new URLSearchParams(window.location.search).get("lang");
       const initLang = (urlLang === "zh" || urlLang === "en") ? urlLang : (localStorage.getItem("paper-lang") || "en");

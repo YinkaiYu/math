@@ -44,6 +44,15 @@ Every formalization uses only Lean's three standard axioms (`propext`, `Classica
 
 ---
 
+## Follow-Up Work
+
+Papers in this repository have been cited and extended in subsequent formally verified preprints:
+
+- **Shawn Krisman**, [The base-*b* irrationality exponent of the logarithm of a rational number is one](https://hexagonmath.org/2612.00426v1) (`hexagon:2612.00426v1`, December 2026) — combines Paper 01's common-base divisibility method with moving-centre interpolation to prove $\mu_b(\log r) = 1$ and $S$-smooth denominator bounds for nonzero rational linear combinations of logarithms of positive rationals, formalized in Lean 4.
+- **Shawn Krisman**, [Ridout's theorem for logarithms of rational numbers: the denominator form](https://hexagonmath.org/2612.00577v1) (`hexagon:2612.00577v1`, December 2026) — cites Papers 01, 02, and 03: combines Paper 02's valuation-profile argument with a twisted row decomposition to prove the denominator half of Ridout's theorem for $u \log s + v$ (formalized in Lean 4), derives the fifteen-block digit obstruction, and applies Paper 03 to deduce $\liminf p_b(k)/k \ge 3$ in every integer base $b \ge 2$.
+
+---
+
 ## Repository Layout
 
 Each subdirectory under `papers/` is a self-contained publication package:

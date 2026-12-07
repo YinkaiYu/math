@@ -1229,7 +1229,7 @@ and its reciprocal $R_{\mathrm{rec}}(\eta) := \sum_{k=0}^{18} R_{18-k} \eta^k$. 
 37. Hermann Weyl. Über die Gleichverteilung von Zahlen mod. Eins. *Math. Ann.*, 77(3):313–352, 1916. [doi:10.1007/BF01475864](https://doi.org/10.1007/BF01475864)
 
 <a id="ref-yu2026-baseb"></a>
-38. Yin-Kai Yu. The base-*b* irrationality exponent of $\pi$ is one. Preprint, version 1.2.1, December 2026. [doi:10.5281/zenodo.24798489](https://doi.org/10.5281/zenodo.24798489)
+38. Yin-Kai Yu. The base-*b* irrationality exponent of $\pi$ is one. arXiv:2612.06532 [math.NT], version 1.2.1, December 2026. [doi:10.5281/zenodo.24798489](https://doi.org/10.5281/zenodo.24798489)
 
 <a id="ref-yu2026-ridout"></a>
 39. Yin-Kai Yu. Ridout's theorem for $\pi$. Preprint, version 1.1.0, December 2026. Online reader at [https://www.yykspace.com/pi-ridout-theorem/](https://www.yykspace.com/pi-ridout-theorem/). [Link](https://github.com/YinkaiYu/pi-ridout-theorem)

@@ -920,7 +920,7 @@ By the first Borel–Cantelli lemma, $\lambda$-almost every $x \in [0, 1]$ satis
 29. Jeffrey O. Shallit. Simple continued fractions for some irrational numbers. *J. Number Theory*, 11(2):209–217, 1979. [doi:10.1016/0022-314X(79)90040-4](https://doi.org/10.1016/0022-314X(79)90040-4)
 
 <a id="ref-yu2026"></a>
-30. Yin-Kai Yu. The base-*b* irrationality exponent of $\pi$ is one. Preprint, version 1.2.1, December 2026. [doi:10.5281/zenodo.24798489](https://doi.org/10.5281/zenodo.24798489)
+30. Yin-Kai Yu. The base-*b* irrationality exponent of $\pi$ is one. arXiv:2612.06532 [math.NT], version 1.2.1. [doi:10.5281/zenodo.24798489](https://doi.org/10.5281/zenodo.24798489)
 
 <a id="ref-zeilberger-zudilin2020"></a>
 31. Doron Zeilberger and Wadim Zudilin. The irrationality measure of $\pi$ is at most $7.103205334137…$. *Mosc. J. Comb. Number Theory*, 9(4):407–419, 2020. [doi:10.2140/moscow.2020.9.407](https://doi.org/10.2140/moscow.2020.9.407)

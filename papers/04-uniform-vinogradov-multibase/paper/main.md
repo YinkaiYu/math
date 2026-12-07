@@ -1271,7 +1271,7 @@ Three classical external inputs and paper-level deductions complete the concrete
 45. Trevor D. Wooley. Nested efficient congruencing and relatives of Vinogradov's mean value theorem. *Proc. Lond. Math. Soc. (3)*, 118(4):942–1016, 2019. [doi:10.1112/plms.12204](https://doi.org/10.1112/plms.12204)
 
 <a id="ref-yu2026-baseb"></a>
-46. Yin-Kai Yu. The base-*b* irrationality exponent of $\pi$ is one. Preprint, version 1.2.1, December 2026. [doi:10.5281/zenodo.24798489](https://doi.org/10.5281/zenodo.24798489)
+46. Yin-Kai Yu. The base-*b* irrationality exponent of $\pi$ is one. arXiv:2612.06532 [math.NT], version 1.2.1, December 2026. [doi:10.5281/zenodo.24798489](https://doi.org/10.5281/zenodo.24798489)
 
 <a id="ref-yu2026-ridout"></a>
 47. Yin-Kai Yu. Ridout's theorem for $\pi$. Preprint, version 1.1.0, December 2026. [Link](https://www.yykspace.com/pi-ridout-theorem/)

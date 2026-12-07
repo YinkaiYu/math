@@ -1225,7 +1225,7 @@ For (2), let $P(X) = a_d \prod_{i=1}^d (X - \alpha_i) \in \mathbb{Z}[X]$ be prim
 50. Hermann Weyl. Über die Gleichverteilung von Zahlen mod. Eins. *Math. Ann.*, 77(3):313–352, 1916. [doi:10.1007/BF01475864](https://doi.org/10.1007/BF01475864)
 
 <a id="ref-yu2026-baseb"></a>
-51. Yin-Kai Yu. The base-*b* irrationality exponent of $\pi$ is one. Preprint, version 1.2.1, December 2026. [https://doi.org/10.5281/zenodo.24798489](https://doi.org/10.5281/zenodo.24798489).
+51. Yin-Kai Yu. The base-*b* irrationality exponent of $\pi$ is one. arXiv:2612.06532 [math.NT], version 1.2.1, December 2026. [https://arxiv.org/abs/2612.06532](https://arxiv.org/abs/2612.06532). [doi:10.5281/zenodo.24798489](https://doi.org/10.5281/zenodo.24798489)
 
 <a id="ref-yu2026-ridout"></a>
 52. Yin-Kai Yu. Ridout's theorem for $\pi$. Preprint, version 1.1.0, December 2026. [https://www.yykspace.com/pi-ridout-theorem/](https://www.yykspace.com/pi-ridout-theorem/).

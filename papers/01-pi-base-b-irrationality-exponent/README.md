@@ -6,6 +6,7 @@
 Institute of Physics, Chinese Academy of Sciences · [`yuyinkai@iphy.ac.cn`](mailto:yuyinkai@iphy.ac.cn)
 
 [![Online Reader](https://img.shields.io/badge/Reader-HTML-blue)](https://www.yykspace.com/pi-base-b-irrationality-exponent/)
+[![arXiv:2612.06532](https://img.shields.io/badge/arXiv-2612.06532-b31b1b)](https://arxiv.org/abs/2612.06532)
 [![Zenodo DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24798489-blue)](https://doi.org/10.5281/zenodo.24798489)
 [![Hexagon 2612.00356v3](https://img.shields.io/badge/Hexagon-2612.00356v3-blue)](https://hexagonmath.org/2612.00356v3)
 [![Diderot preprint](https://img.shields.io/badge/Diderot-OA%3A397a54d2-blue)](https://projectdiderot.com/papers/397a54d2-9f76-4422-a766-76c1f52d7435)
@@ -21,6 +22,7 @@ Institute of Physics, Chinese Academy of Sciences · [`yuyinkai@iphy.ac.cn`](mai
 | Edition | Description | Link |
 | --- | --- | --- |
 | **Online HTML Reader** | Bilingual (EN / 中文) KaTeX reader with sticky table of contents, light/dark theme toggle, and one-click BibTeX copy (deployed via GitHub Pages) | [`www.yykspace.com/...`](https://www.yykspace.com/pi-base-b-irrationality-exponent/) |
+| **arXiv** | Preprint (`math.NT`) | [arXiv:2612.06532](https://arxiv.org/abs/2612.06532) |
 | **Zenodo archive** | Manuscript and Lean source for version 1.2.1 | [Version DOI](https://doi.org/10.5281/zenodo.24798489) |
 | **Hexagon** | Preprint, version 3 | [hexagon:2612.00356v3](https://hexagonmath.org/2612.00356v3) |
 | **Diderot** | Preprint and AI contribution statement | [OA:397a54d2](https://projectdiderot.com/papers/397a54d2-9f76-4422-a766-76c1f52d7435) |
@@ -123,12 +125,15 @@ bash scripts/check.sh --jobs 2
 
 ```bibtex
 @unpublished{yu2026pib,
-  author = {Yu, Yin-Kai},
-  title  = {The base-$b$ irrationality exponent of $\pi$ is one},
-  year   = {2026},
-  note   = {Preprint and Lean 4 formalization, Institute of Physics, Chinese Academy of Sciences},
-  doi    = {10.5281/zenodo.24798489},
-  url    = {https://doi.org/10.5281/zenodo.24798489}
+  author        = {Yu, Yin-Kai},
+  title         = {The base-$b$ irrationality exponent of $\pi$ is one},
+  year          = {2026},
+  eprint        = {2612.06532},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.NT},
+  note          = {Preprint and Lean 4 formalization, Institute of Physics, Chinese Academy of Sciences},
+  doi           = {10.5281/zenodo.24798489},
+  url           = {https://arxiv.org/abs/2612.06532}
 }
 ```
 

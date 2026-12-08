@@ -1225,10 +1225,10 @@ For (2), let $P(X) = a_d \prod_{i=1}^d (X - \alpha_i) \in \mathbb{Z}[X]$ be prim
 50. Hermann Weyl. Über die Gleichverteilung von Zahlen mod. Eins. *Math. Ann.*, 77(3):313–352, 1916. [doi:10.1007/BF01475864](https://doi.org/10.1007/BF01475864)
 
 <a id="ref-yu2026-baseb"></a>
-51. Yin-Kai Yu. The base-*b* irrationality exponent of $\pi$ is one. arXiv:2612.06532 [math.NT], version 1.2.1, December 2026. [https://arxiv.org/abs/2612.06532](https://arxiv.org/abs/2612.06532). [doi:10.5281/zenodo.24798489](https://doi.org/10.5281/zenodo.24798489)
+51. Yin-Kai Yu. The base-*b* irrationality exponent of $\pi$ is one. arXiv:2612.06532 [math.NT], December 2026. [Link](https://arxiv.org/abs/2612.06532)
 
 <a id="ref-yu2026-ridout"></a>
-52. Yin-Kai Yu. Ridout's theorem for $\pi$. arXiv:2612.11441 [math.NT], version 1.1.0, December 2026. [https://arxiv.org/abs/2612.11441](https://arxiv.org/abs/2612.11441).
+52. Yin-Kai Yu. Ridout's theorem for $\pi$. arXiv:2612.11441 [math.NT], December 2026. [Link](https://arxiv.org/abs/2612.11441)
 
 <a id="ref-zeilberger-zudilin2020"></a>
 53. Doron Zeilberger and Wadim Zudilin. The irrationality measure of $\pi$ is at most $7.103205334137\dots$. *Mosc. J. Comb. Number Theory*, 9(4):407–419, 2020. arXiv:1912.06345. [doi:10.2140/moscow.2020.9.407](https://doi.org/10.2140/moscow.2020.9.407)

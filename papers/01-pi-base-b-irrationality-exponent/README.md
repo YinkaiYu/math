@@ -124,15 +124,13 @@ bash scripts/check.sh --jobs 2
 ## Cite
 
 ```bibtex
-@unpublished{yu2026pib,
+@misc{yu2026pib,
   author        = {Yu, Yin-Kai},
   title         = {The base-$b$ irrationality exponent of $\pi$ is one},
   year          = {2026},
   eprint        = {2612.06532},
   archivePrefix = {arXiv},
   primaryClass  = {math.NT},
-  note          = {Preprint and Lean 4 formalization, Institute of Physics, Chinese Academy of Sciences},
-  doi           = {10.5281/zenodo.24798489},
   url           = {https://arxiv.org/abs/2612.06532}
 }
 ```

@@ -1,12 +1,8 @@
 cff-version: 1.2.0
 title: "Ridout's theorem for pi"
-message: "If you cite this work, please use the metadata below."
+message: "If you cite this work, please cite the arXiv preprint below."
 type: software
 version: 1.1.0
-identifiers:
-  - type: other
-    value: "arXiv:2612.11441"
-    description: "arXiv preprint (math.NT)"
 date-released: "2026-12-04"
 authors:
   - family-names: Yu
@@ -15,7 +11,27 @@ authors:
     affiliation: "Institute of Physics, Chinese Academy of Sciences"
 license: Apache-2.0
 repository-code: "https://github.com/YinkaiYu/pi-ridout-theorem"
-url: "https://www.yykspace.com/pi-ridout-theorem/"
+url: "https://arxiv.org/abs/2612.11441"
+identifiers:
+  - type: other
+    value: "arXiv:2612.11441"
+    description: "arXiv preprint (math.NT)"
+preferred-citation:
+  type: article
+  title: "Ridout's theorem for pi"
+  authors:
+    - family-names: Yu
+      given-names: Yin-Kai
+      email: yuyinkai@iphy.ac.cn
+      affiliation: "Institute of Physics, Chinese Academy of Sciences"
+  year: 2026
+  month: 12
+  journal: "arXiv preprint arXiv:2612.11441"
+  url: "https://arxiv.org/abs/2612.11441"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.11441"
+      description: "arXiv preprint (math.NT)"
 keywords:
   - Diophantine approximation
   - Ridout theorem

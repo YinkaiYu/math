@@ -1186,15 +1186,14 @@ def extract_abstract(tex: str) -> list[str]:
 
 
 def build_bibtex_entry() -> str:
-    return """@article{yu2026pi-ridout,
-  author       = {Yu, Yin-Kai},
-  title        = {Ridout's theorem for $\\pi$},
-  institution  = {Institute of Physics, Chinese Academy of Sciences},
-  email        = {yuyinkai@iphy.ac.cn},
-  year         = {2026},
-  month        = {December},
-  note         = {Preprint and Lean 4 formalization},
-  url          = {https://github.com/YinkaiYu/pi-ridout-theorem}
+    return """@misc{yu2026pi-ridout,
+  author        = {Yu, Yin-Kai},
+  title         = {Ridout's theorem for $\\pi$},
+  year          = {2026},
+  eprint        = {2612.11441},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.NT},
+  url           = {https://arxiv.org/abs/2612.11441}
 }"""
 
 

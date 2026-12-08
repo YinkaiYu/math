@@ -1271,10 +1271,10 @@ Three classical external inputs and paper-level deductions complete the concrete
 45. Trevor D. Wooley. Nested efficient congruencing and relatives of Vinogradov's mean value theorem. *Proc. Lond. Math. Soc. (3)*, 118(4):942–1016, 2019. [doi:10.1112/plms.12204](https://doi.org/10.1112/plms.12204)
 
 <a id="ref-yu2026-baseb"></a>
-46. Yin-Kai Yu. The base-*b* irrationality exponent of $\pi$ is one. arXiv:2612.06532 [math.NT], version 1.2.1, December 2026. [doi:10.5281/zenodo.24798489](https://doi.org/10.5281/zenodo.24798489)
+46. Yin-Kai Yu. The base-*b* irrationality exponent of $\pi$ is one. arXiv:2612.06532 [math.NT], December 2026. [Link](https://arxiv.org/abs/2612.06532)
 
 <a id="ref-yu2026-ridout"></a>
-47. Yin-Kai Yu. Ridout's theorem for $\pi$. arXiv:2612.11441 [math.NT], version 1.1.0, December 2026. [Link](https://arxiv.org/abs/2612.11441)
+47. Yin-Kai Yu. Ridout's theorem for $\pi$. arXiv:2612.11441 [math.NT], December 2026. [Link](https://arxiv.org/abs/2612.11441)
 
 <a id="ref-zeilberger-zudilin2020"></a>
 48. Doron Zeilberger and Wadim Zudilin. The irrationality measure of $\pi$ is at most $7.103205334137\dots$. *Mosc. J. Comb. Number Theory*, 9(4):407–419, 2020. arXiv:1912.06345. [doi:10.2140/moscow.2020.9.407](https://doi.org/10.2140/moscow.2020.9.407)

@@ -130,11 +130,9 @@ latexmk -pdf -bibtex -interaction=nonstopmode -halt-on-error main.tex
   author        = {Yu, Yin-Kai},
   title         = {Ridout's theorem for $\pi$},
   year          = {2026},
-  month         = {December},
   eprint        = {2612.11441},
   archivePrefix = {arXiv},
   primaryClass  = {math.NT},
-  note          = {Preprint and Lean 4 formalization, Institute of Physics, Chinese Academy of Sciences},
   url           = {https://arxiv.org/abs/2612.11441}
 }
 ```

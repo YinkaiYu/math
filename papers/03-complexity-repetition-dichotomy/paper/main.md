@@ -610,4 +610,4 @@ For every odd shift $j = 2i + 1$, set $r_1 = (r_0 + 2^{m-1}) \bmod 2^m$. If $r_0
 33. Yin-Kai Yu. The base-*b* irrationality exponent of $\pi$ is one. arXiv:2612.06532 [math.NT], version 1.2.1, December 2026. [doi:10.5281/zenodo.24798489](https://doi.org/10.5281/zenodo.24798489)
 
 <a id="ref-yu2026-ridout"></a>
-34. Yin-Kai Yu. Ridout's theorem for $\pi$. Preprint, version 1.1.0, December 2026. Online reader at [https://www.yykspace.com/pi-ridout-theorem/](https://www.yykspace.com/pi-ridout-theorem/). [Link](https://github.com/YinkaiYu/pi-ridout-theorem)
+34. Yin-Kai Yu. Ridout's theorem for $\pi$. arXiv:2612.11441 [math.NT], version 1.1.0, December 2026. Online reader at [https://www.yykspace.com/pi-ridout-theorem/](https://www.yykspace.com/pi-ridout-theorem/). [Link](https://arxiv.org/abs/2612.11441)

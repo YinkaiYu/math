@@ -1274,7 +1274,7 @@ Three classical external inputs and paper-level deductions complete the concrete
 46. Yin-Kai Yu. The base-*b* irrationality exponent of $\pi$ is one. arXiv:2612.06532 [math.NT], version 1.2.1, December 2026. [doi:10.5281/zenodo.24798489](https://doi.org/10.5281/zenodo.24798489)
 
 <a id="ref-yu2026-ridout"></a>
-47. Yin-Kai Yu. Ridout's theorem for $\pi$. Preprint, version 1.1.0, December 2026. [Link](https://www.yykspace.com/pi-ridout-theorem/)
+47. Yin-Kai Yu. Ridout's theorem for $\pi$. arXiv:2612.11441 [math.NT], version 1.1.0, December 2026. [Link](https://arxiv.org/abs/2612.11441)
 
 <a id="ref-zeilberger-zudilin2020"></a>
 48. Doron Zeilberger and Wadim Zudilin. The irrationality measure of $\pi$ is at most $7.103205334137\dots$. *Mosc. J. Comb. Number Theory*, 9(4):407–419, 2020. arXiv:1912.06345. [doi:10.2140/moscow.2020.9.407](https://doi.org/10.2140/moscow.2020.9.407)

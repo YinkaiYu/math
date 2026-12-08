@@ -3,6 +3,10 @@ title: "Ridout's theorem for pi"
 message: "If you cite this work, please use the metadata below."
 type: software
 version: 1.1.0
+identifiers:
+  - type: other
+    value: "arXiv:2612.11441"
+    description: "arXiv preprint (math.NT)"
 date-released: "2026-12-04"
 authors:
   - family-names: Yu

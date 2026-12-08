@@ -6,6 +6,7 @@
 
 <p>
   <a href="https://www.yykspace.com/pi-ridout-theorem/"><img src="https://img.shields.io/badge/Online%20Reader-EN%20%2F%20%E4%B8%AD%E6%96%87-1b365d?style=flat-square" alt="Online Bilingual Reader"></a>
+  <a href="https://arxiv.org/abs/2612.11441"><img src="https://img.shields.io/badge/arXiv-2612.11441-b31b1b?style=flat-square" alt="arXiv:2612.11441"></a>
   <a href="paper/main.pdf"><img src="https://img.shields.io/badge/Manuscript-PDF%20(24%20pp.)-7a1f3d?style=flat-square" alt="PDF Manuscript"></a>
   <a href="docs/zhihu-explainer.md"><img src="https://img.shields.io/badge/%E7%A7%91%E6%99%AE%E5%AF%BC%E8%AF%BB-%E7%9F%A5%E4%B9%8E%E9%95%BF%E6%96%87-0f766e?style=flat-square" alt="Chinese Popular-Science Explainer"></a>
   <a href="lean/Main.lean"><img src="https://img.shields.io/badge/Lean-v4.36.0-3b5998?style=flat-square" alt="Lean 4.36.0"></a>
@@ -16,6 +17,7 @@
 
 <p>
   <a href="https://www.yykspace.com/pi-ridout-theorem/">Interactive Web Edition</a> &middot;
+  <a href="https://arxiv.org/abs/2612.11441">arXiv:2612.11441</a> &middot;
   <a href="https://www.alphaxiv.org/abs/2612.ridout-theorem-for-pi">alphaXiv AI Track</a> &middot; <a href="https://hexagonmath.org/2612.00506v1">Hexagon 2612.00506v1</a> &middot;
   <a href="paper/main.pdf">Download PDF</a> &middot;
   <a href="paper/main.md">Markdown Edition</a> &middot;
@@ -124,15 +126,16 @@ latexmk -pdf -bibtex -interaction=nonstopmode -halt-on-error main.tex
 ## Citation
 
 ```bibtex
-@article{yu2026pi-ridout,
-  author       = {Yu, Yin-Kai},
-  title        = {Ridout's theorem for $\pi$},
-  institution  = {Institute of Physics, Chinese Academy of Sciences},
-  email        = {yuyinkai@iphy.ac.cn},
-  year         = {2026},
-  month        = {December},
-  note         = {Preprint and Lean 4 formalization},
-  url          = {https://github.com/YinkaiYu/pi-ridout-theorem}
+@misc{yu2026pi-ridout,
+  author        = {Yu, Yin-Kai},
+  title         = {Ridout's theorem for $\pi$},
+  year          = {2026},
+  month         = {December},
+  eprint        = {2612.11441},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.NT},
+  note          = {Preprint and Lean 4 formalization, Institute of Physics, Chinese Academy of Sciences},
+  url           = {https://arxiv.org/abs/2612.11441}
 }
 ```
 

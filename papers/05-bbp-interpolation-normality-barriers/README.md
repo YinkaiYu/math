@@ -6,6 +6,7 @@
 
 <p>
   <a href="paper/main.html"><img src="https://img.shields.io/badge/Web%20Reader-HTML-1b365d?style=flat-square" alt="Web Reader"></a>
+  <a href="#follow-up-work--impact"><img src="https://img.shields.io/badge/Cited%20by-1%20independent%20preprint-0f766e?style=flat-square" alt="Cited by 1 independent preprint"></a>
   <a href="paper/main.pdf"><img src="https://img.shields.io/badge/Manuscript-PDF%20(37%20pp.)-7a1f3d?style=flat-square" alt="PDF Manuscript"></a>
   <a href="lean/Main.lean"><img src="https://img.shields.io/badge/Lean-v4.36.0-3b5998?style=flat-square" alt="Lean 4.36.0"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-555555?style=flat-square" alt="License: Apache-2.0"></a>
@@ -48,6 +49,10 @@ All 74 audited declarations in [lean/Main.lean](lean/Main.lean) depend exclusive
     <img src="paper/figures/all-base-potential-barrier.svg" alt="Dyadic potential-game pruning and simultaneous all-base barrier" width="760">
   </a>
 </p>
+
+## Follow-Up Work & Impact
+
+- **Linh V. H. Le**, [Normal Numbers and Strict Entropy Deficits Across Arbitrary Base Partitions](https://hexagonmath.org/2612.03649v2) (`hexagon:2612.03649v2`, 2026-12-20 · [DOI](https://doi.org/10.5281/zenodo.25107335) · [Lean 4 repo](https://github.com/linh-math-proofs/becher-bugeaud-2612-09007-pabfbf296)) — cites Theorem 1.4 of this paper alongside [Ridout's theorem for $\pi$](https://arxiv.org/abs/2612.11441) (Theorem 1.6) in Section 1 for full-dimension all-base Diophantine normality barriers with strict entropy deficit across every integer base $b \ge 2$ (Lean 4).
 
 ## Repository Structure
 

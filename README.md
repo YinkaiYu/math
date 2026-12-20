@@ -10,7 +10,7 @@
   <a href="https://www.yykspace.com/math/"><img src="https://img.shields.io/badge/Web%20Portal-HTML-1b365d?style=flat-square" alt="Web Portal"></a>
   <a href="https://arxiv.org/abs/2612.06532"><img src="https://img.shields.io/badge/arXiv-2612.06532-b31b1b?style=flat-square" alt="arXiv:2612.06532"></a>
   <a href="https://arxiv.org/abs/2612.11441"><img src="https://img.shields.io/badge/arXiv-2612.11441-b31b1b?style=flat-square" alt="arXiv:2612.11441"></a>
-  <a href="#follow-up-work--impact"><img src="https://img.shields.io/badge/Cited%20by-12%20independent%20preprints-0f766e?style=flat-square" alt="Cited by 12 independent preprints"></a>
+  <a href="#follow-up-work--impact"><img src="https://img.shields.io/badge/Cited%20by-13%20independent%20preprints-0f766e?style=flat-square" alt="Cited by 13 independent preprints"></a>
   <a href="https://github.com/YinkaiYu/math/actions/workflows/paper.yml"><img src="https://github.com/YinkaiYu/math/actions/workflows/paper.yml/badge.svg" alt="Papers CI"></a>
   <a href="https://github.com/YinkaiYu/math/actions/workflows/pages.yml"><img src="https://github.com/YinkaiYu/math/actions/workflows/pages.yml/badge.svg" alt="GitHub Pages"></a>
   <img src="https://img.shields.io/badge/Lean-v4.36.0-3b5998?style=flat-square" alt="Lean 4.36.0">
@@ -50,7 +50,7 @@ Every formalization uses only Lean's three standard axioms (`propext`, `Classica
 
 ## Follow-Up Work & Impact
 
-Within three weeks of release, papers in this repository have been cited, formally built upon, and extended by **12 independent preprints across 6 authors/groups** on Hexagon, alphaXiv, Zenodo, and GitHub (with secondary citations already emerging across *p*-adic logarithms, curve periods, and uniform digit-change bounds), and tracked by AI-for-math digests such as [Today in AI](https://github.com/jaredec/todayinai/issues/90).
+Within three weeks of release, papers in this repository have been cited, formally built upon, and extended by **13 independent preprints across 7 authors/groups** on Hexagon, alphaXiv, Zenodo, and GitHub (with secondary citations already emerging across *p*-adic logarithms, curve periods, uniform digit-change bounds, and all-base normality barriers), and tracked by AI-for-math digests such as [Today in AI](https://github.com/jaredec/todayinai/issues/90).
 
 | Date | Author | Work & Platform | Papers Cited | Relationship / Extension |
 | --- | --- | --- | :---: | --- |
@@ -66,6 +66,7 @@ Within three weeks of release, papers in this repository have been cited, formal
 | 2026-12-15 | **Mick Darling** | [From Curve Periods to Two-Sided Finite-Prime Digit Bounds](https://hexagonmath.org/2612.02173v1) (`hexagon:2612.02173v1`) | 02 | Extends curve-period subspace theorems to two-sided finite-prime repeated-block bounds. |
 | 2026-12-16 | **Mick Darling** | [A Uniform Lower Bound for Digit Changes of $\pi$ in Every Integer Base](https://hexagonmath.org/2612.03143v1) (`hexagon:2612.03143v1` · [DOI](https://doi.org/10.5281/zenodo.25309331)) | 01, 02 | Opens its abstract with Paper 01's superlogarithmic digit-change theorem and sharpens it to a uniform lower bound $(\log N)^{5/4}/(\log \log N)^{3/4}$ across all bases $b \ge 2$ (Lean 4). |
 | 2026-12-17 | **Mick Darling** | [Linear Forms with Curve-Period Coefficients and Separation of Digit Blocks](https://hexagonmath.org/2612.03455v1) (`hexagon:2612.03455v1` · [DOI](https://doi.org/10.5281/zenodo.25309683)) | 01, 02 | Establishes finite-prime linear-form lower bounds for curve periods and digit-block separation, citing Papers 01 and 02. |
+| 2026-12-20 | **Linh V. H. Le** | [Normal Numbers and Strict Entropy Deficits Across Arbitrary Base Partitions](https://hexagonmath.org/2612.03649v2) (`hexagon:2612.03649v2` · [DOI](https://doi.org/10.5281/zenodo.25107335) · [Lean 4 repo](https://github.com/linh-math-proofs/becher-bugeaud-2612-09007-pabfbf296)) | 02, 05 | Cites Paper 02 (Theorem 1.6) and Paper 05 (Theorem 1.4) in Section 1 for all-base Diophantine normality barriers with strict entropy deficit across every integer base $b \ge 2$ (Lean 4). |
 
 ---
 

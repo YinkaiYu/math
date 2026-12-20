@@ -7,6 +7,8 @@ Institute of Physics, Chinese Academy of Sciences · [`yuyinkai@iphy.ac.cn`](mai
 
 [![Online Reader](https://img.shields.io/badge/Reader-HTML-blue)](https://www.yykspace.com/pi-base-b-irrationality-exponent/)
 [![arXiv:2612.06532](https://img.shields.io/badge/arXiv-2612.06532-b31b1b)](https://arxiv.org/abs/2612.06532)
+[![Cited by 9 independent preprints](https://img.shields.io/badge/Cited%20by-9%20independent%20preprints-0f766e)](#follow-up-work--impact)
+[![OpenAlex](https://img.shields.io/badge/OpenAlex-W7242522325-d97706)](https://openalex.org/W7242522325)
 [![Zenodo DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24798489-blue)](https://doi.org/10.5281/zenodo.24798489)
 [![Hexagon 2612.00356v3](https://img.shields.io/badge/Hexagon-2612.00356v3-blue)](https://hexagonmath.org/2612.00356v3)
 [![Diderot preprint](https://img.shields.io/badge/Diderot-OA%3A397a54d2-blue)](https://projectdiderot.com/papers/397a54d2-9f76-4422-a766-76c1f52d7435)
@@ -54,6 +56,19 @@ Three further consequences follow from this base-*b* theorem:
 Even with $\mu(\pi) = 2$ known from the upstream separated-weight interpolation theorem on the logarithmic curve, general denominators stop at exponent $\nu > 2$ because the admissible wedge $A^2 < \theta < A < 1$ satisfies $A < \sqrt{\theta} < (1+\theta)/2$. When every approximation denominator is a power $q_i = b^{n_i}$ of a single base $b$, multilinearity forces every nonvanishing determinant expansion term to avoid repeated labels, which extracts a high power of $b$ dividing $\det \widetilde{\mathcal{M}}_H$ in $\mathbb{Z}[\mathrm{i}]$. That common-base divisibility shifts the boundary to $\nu(A - \theta) > 1 - A$, slicing across the interior of the $\sqrt{\theta}$ wedge for every $\nu > 1$.
 
 ---
+
+## Follow-Up Work & Impact
+
+Beyond our own continuation [Ridout's theorem for $\pi$](https://arxiv.org/abs/2612.11441) (and four companion Lean 4 papers collected in [YinkaiYu/math](https://github.com/YinkaiYu/math)), this paper has been cited, formally built upon, and extended by **9 independent preprints** across Hexagon, alphaXiv, Zenodo, and GitHub within three weeks of release:
+
+- **Shawn Krisman**, [The base-*b* irrationality exponent of the logarithm of a rational number is one](https://hexagonmath.org/2612.00426v1) (`hexagon:2612.00426v1`, 2026-12-04 · [Lean 4 repo](https://github.com/telaviv/log-base-b-irrationality-exponent)) — combines the common-base divisibility method of this paper with moving-centre interpolation to prove $\mu_b(\log r) = 1$ and *S*-smooth denominator bounds for rational linear combinations of logarithms (Lean 4).
+- **Shawn Krisman**, [Ridout's theorem for logarithms of rational numbers: the denominator form](https://hexagonmath.org/2612.00577v1) (`hexagon:2612.00577v1`, 2026-12-06 · [Lean 4 repo](https://github.com/telaviv/log-ridout-theorem)) — extends the framework to denominator-form Ridout bounds for $u \log s + v$ and deduces $\liminf p_b(k)/k \ge 3$ via [YinkaiYu/math](https://github.com/YinkaiYu/math).
+- **Shawn Krisman**, [The ℓ-adic irrationality exponent of ℓ-adic logarithms of rational numbers is two](https://hexagonmath.org/2612.00611v1) (`hexagon:2612.00611v1`, 2026-12-07) — establishes the sharp ℓ-adic irrationality exponent $2$ for $\log_\ell r$.
+- **Robert Kadlec**, [Improved Irrationality Measures for $\log 5 \pm \pi/2$...](https://hexagonmath.org/2612.01231v1) (`hexagon:2612.01231v1`, 2026-12-11) & [Audited Null Experiments, Multi-Base Finite-Prefix Discrepancy, and Prime-Spectral Reconstruction of $\pi$](https://hexagonmath.org/2612.01233v1) (`hexagon:2612.01233v1`, 2026-12-11) — cites `arXiv:2612.06532` and Zenodo `10.5281/zenodo.24798489`, with the second paper explicitly motivated in its opening sentence by $\mu_b(\pi) = 1$ and Ridout's theorem for $\pi$.
+- **Christopher Anderson**, [A Sharp Lower Bound for the Gap from Maximal Discrepancy of Radix Orbits, with Applications to $\pi$ and $\log 2$](https://www.alphaxiv.org/abs/2612.radix-discrepancy-gap) (`alphaXiv`, 2026-12-12 · [GitHub registry](https://github.com/eldernos/MathematicsResearch)) — builds closed Lean 4 compositions directly on this paper to deduce $N(1 - D_N(\pi; b))/(\log N)^2 \to \infty$ in every base; five registered results (`GF-441`, `GF-524`, `GF-528`, `GF-530`, `GF-552`) pin this repository directly.
+- **Mick Darling**, [Two-sided finite-prime approximation to real CM elliptic periods](https://hexagonmath.org/2612.01456v2) (`hexagon:2612.01456v2`, 2026-12-12) — adapts the determinant divisibility framework to real CM elliptic periods.
+- **Mick Darling**, [A Uniform Lower Bound for Digit Changes of $\pi$ in Every Integer Base](https://hexagonmath.org/2612.03143v1) (`hexagon:2612.03143v1`, 2026-12-16 · [DOI](https://doi.org/10.5281/zenodo.25309331)) — opens its abstract with Corollary 1.4 of this paper and sharpens the digit-change rate uniformly across all bases $b \ge 2$ to $(\log N)^{5/4}/(\log \log N)^{3/4}$ (Lean 4).
+- **Mick Darling**, [Linear Forms with Curve-Period Coefficients and Separation of Digit Blocks](https://hexagonmath.org/2612.03455v1) (`hexagon:2612.03455v1`, 2026-12-17 · [DOI](https://doi.org/10.5281/zenodo.25309683)) — cites `arXiv:2612.06532` alongside finite-prime linear-form bounds for curve periods.
 
 ## Paper-to-Lean Verification Map
 

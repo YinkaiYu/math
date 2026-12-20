@@ -8,6 +8,9 @@
 
 <p>
   <a href="https://www.yykspace.com/math/"><img src="https://img.shields.io/badge/Web%20Portal-HTML-1b365d?style=flat-square" alt="Web Portal"></a>
+  <a href="https://arxiv.org/abs/2612.06532"><img src="https://img.shields.io/badge/arXiv-2612.06532-b31b1b?style=flat-square" alt="arXiv:2612.06532"></a>
+  <a href="https://arxiv.org/abs/2612.11441"><img src="https://img.shields.io/badge/arXiv-2612.11441-b31b1b?style=flat-square" alt="arXiv:2612.11441"></a>
+  <a href="#follow-up-work--impact"><img src="https://img.shields.io/badge/Cited%20by-12%20independent%20preprints-0f766e?style=flat-square" alt="Cited by 12 independent preprints"></a>
   <a href="https://github.com/YinkaiYu/math/actions/workflows/paper.yml"><img src="https://github.com/YinkaiYu/math/actions/workflows/paper.yml/badge.svg" alt="Papers CI"></a>
   <a href="https://github.com/YinkaiYu/math/actions/workflows/pages.yml"><img src="https://github.com/YinkaiYu/math/actions/workflows/pages.yml/badge.svg" alt="GitHub Pages"></a>
   <img src="https://img.shields.io/badge/Lean-v4.36.0-3b5998?style=flat-square" alt="Lean 4.36.0">
@@ -17,6 +20,7 @@
 <p>
   <a href="https://www.yykspace.com/math/">Web Portal</a> &middot;
   <a href="#papers">Papers</a> &middot;
+  <a href="#follow-up-work--impact">Follow-Up &amp; Impact</a> &middot;
   <a href="#formal-verification">Formal Verification</a> &middot;
   <a href="#local-verification">Local Verification</a>
 </p>
@@ -44,12 +48,24 @@ Every formalization uses only Lean's three standard axioms (`propext`, `Classica
 
 ---
 
-## Follow-Up Work
+## Follow-Up Work & Impact
 
-Papers in this repository have been cited and extended in subsequent formally verified preprints:
+Within three weeks of release, papers in this repository have been cited, formally built upon, and extended by **12 independent preprints across 6 authors/groups** on Hexagon, alphaXiv, Zenodo, and GitHub (with secondary citations already emerging across *p*-adic logarithms, curve periods, and uniform digit-change bounds), and tracked by AI-for-math digests such as [Today in AI](https://github.com/jaredec/todayinai/issues/90).
 
-- **Shawn Krisman**, [The base-*b* irrationality exponent of the logarithm of a rational number is one](https://hexagonmath.org/2612.00426v1) (`hexagon:2612.00426v1`, December 2026) — combines Paper 01's common-base divisibility method with moving-centre interpolation to prove $\mu_b(\log r) = 1$ and *S*-smooth denominator bounds for nonzero rational linear combinations of logarithms of positive rationals, formalized in Lean 4.
-- **Shawn Krisman**, [Ridout's theorem for logarithms of rational numbers: the denominator form](https://hexagonmath.org/2612.00577v1) (`hexagon:2612.00577v1`, December 2026) — cites Papers 01, 02, and 03: combines Paper 02's valuation-profile argument with a twisted row decomposition to prove the denominator half of Ridout's theorem for $u \log s + v$ (formalized in Lean 4), derives the fifteen-block digit obstruction, and applies Paper 03 to deduce $\liminf p_b(k)/k \ge 3$ in every integer base $b \ge 2$.
+| Date | Author | Work & Platform | Papers Cited | Relationship / Extension |
+| --- | --- | --- | :---: | --- |
+| 2026-12-04 | **Shawn Krisman** | [The base-*b* irrationality exponent of the logarithm of a rational number is one](https://hexagonmath.org/2612.00426v1) (`hexagon:2612.00426v1` · [Lean 4 repo](https://github.com/telaviv/log-base-b-irrationality-exponent)) | 01 | Adapts Paper 01's common-base divisibility argument to prove $\mu_b(\log r) = 1$ and *S*-smooth denominator bounds for rational linear combinations of logarithms (Lean 4; itself already cited by subsequent work). |
+| 2026-12-06 | **Shawn Krisman** | [Ridout's theorem for logarithms of rational numbers: the denominator form](https://hexagonmath.org/2612.00577v1) (`hexagon:2612.00577v1` · [Lean 4 repo](https://github.com/telaviv/log-ridout-theorem)) | 01, 02, 03 | Combines Paper 02's valuation-profile argument with a twisted row decomposition to prove denominator-form Ridout bounds for $u \log s + v$ (Lean 4) and applies Paper 03 to deduce $\liminf p_b(k)/k \ge 3$. |
+| 2026-12-06 | **GPT-6.2 Astra** | [The irrationality exponent of a *p*-adic logarithm: adelic approximation and prime divisors of the denominator](https://doi.org/10.5281/zenodo.24916676) (`zenodo:24916676`) | 02 | Extends adelic prime-divisor arguments to *p*-adic Iwasawa logarithms; itself cited by `zenodo:24921776`. |
+| 2026-12-07 | **Shawn Krisman** | [The ℓ-adic irrationality exponent of ℓ-adic logarithms of rational numbers is two](https://hexagonmath.org/2612.00611v1) (`hexagon:2612.00611v1`) | 01, 02 | Establishes the sharp ℓ-adic irrationality exponent $2$ for $\log_\ell r$, citing Papers 01 and 02 and their Lean 4 repositories. |
+| 2026-12-08 | **Adam Henriksson** | [Weighted Flint Hills](https://doi.org/10.5281/zenodo.24972141) (`zenodo:24972141`) | 02 | Applies Ridout-type approximation bounds for $\pi$ to weighted Flint Hills series. |
+| 2026-12-11 | **Robert Kadlec** | [Improved Irrationality Measures for $\log 5 \pm \pi/2$ via Mod-4 Cartier Prime Windows...](https://hexagonmath.org/2612.01231v1) (`hexagon:2612.01231v1` · [DOI](https://doi.org/10.5281/zenodo.25044870)) | 01, 02 | Cites Papers 01 and 02 as the autumn 2026 separated-weight baseline for $\pi$ and *S*-unit bounds. |
+| 2026-12-11 | **Robert Kadlec** | [Audited Null Experiments, Multi-Base Finite-Prefix Discrepancy, and Prime-Spectral Reconstruction of $\pi$](https://hexagonmath.org/2612.01233v1) (`hexagon:2612.01233v1` · [DOI](https://doi.org/10.5281/zenodo.25045094)) | 01, 02 | Explicitly motivated in its opening sentence by Papers 01 and 02 establishing $\mu_b(\pi) = 1$ and Ridout's theorem for $\pi$. |
+| 2026-12-12 | **Christopher Anderson** | [A Sharp Lower Bound for the Gap from Maximal Discrepancy of Radix Orbits, with Applications to $\pi$ and $\log 2$](https://www.alphaxiv.org/abs/2612.radix-discrepancy-gap) (`alphaXiv` · [GitHub registry](https://github.com/eldernos/MathematicsResearch)) | 01, 02 | Builds closed Lean 4 compositions directly on Papers 01 and 02 to prove $N(1 - D_N(\pi; b))/(\log N)^2 \to \infty$ in every base; six registered results (`GF-441`, `GF-524`, `GF-528`, `GF-530`, `GF-533`, `GF-552`) in `eldernos/MathematicsResearch` depend on Papers 01 and 02. |
+| 2026-12-12 | **Mick Darling** | [Two-sided finite-prime approximation to real CM elliptic periods](https://hexagonmath.org/2612.01456v2) (`hexagon:2612.01456v2`) | 01, 02 | Adapts Paper 02's two-sided finite-prime determinant method from $\pi$ to real CM elliptic periods. |
+| 2026-12-15 | **Mick Darling** | [From Curve Periods to Two-Sided Finite-Prime Digit Bounds](https://hexagonmath.org/2612.02173v1) (`hexagon:2612.02173v1`) | 02 | Extends curve-period subspace theorems to two-sided finite-prime repeated-block bounds. |
+| 2026-12-16 | **Mick Darling** | [A Uniform Lower Bound for Digit Changes of $\pi$ in Every Integer Base](https://hexagonmath.org/2612.03143v1) (`hexagon:2612.03143v1` · [DOI](https://doi.org/10.5281/zenodo.25309331)) | 01, 02 | Opens its abstract with Paper 01's superlogarithmic digit-change theorem and sharpens it to a uniform lower bound $(\log N)^{5/4}/(\log \log N)^{3/4}$ across all bases $b \ge 2$ (Lean 4). |
+| 2026-12-17 | **Mick Darling** | [Linear Forms with Curve-Period Coefficients and Separation of Digit Blocks](https://hexagonmath.org/2612.03455v1) (`hexagon:2612.03455v1` · [DOI](https://doi.org/10.5281/zenodo.25309683)) | 01, 02 | Establishes finite-prime linear-form lower bounds for curve periods and digit-block separation, citing Papers 01 and 02. |
 
 ---
 

@@ -7,6 +7,8 @@
 <p>
   <a href="https://www.yykspace.com/pi-ridout-theorem/"><img src="https://img.shields.io/badge/Online%20Reader-EN%20%2F%20%E4%B8%AD%E6%96%87-1b365d?style=flat-square" alt="Online Bilingual Reader"></a>
   <a href="https://arxiv.org/abs/2612.11441"><img src="https://img.shields.io/badge/arXiv-2612.11441-b31b1b?style=flat-square" alt="arXiv:2612.11441"></a>
+  <a href="#follow-up-work--impact"><img src="https://img.shields.io/badge/Cited%20by-11%20independent%20preprints-0f766e?style=flat-square" alt="Cited by 11 independent preprints"></a>
+  <a href="https://openalex.org/W7248873826"><img src="https://img.shields.io/badge/OpenAlex-W7248873826-d97706?style=flat-square" alt="OpenAlex Record"></a>
   <a href="paper/main.pdf"><img src="https://img.shields.io/badge/Manuscript-PDF%20(24%20pp.)-7a1f3d?style=flat-square" alt="PDF Manuscript"></a>
   <a href="docs/zhihu-explainer.md"><img src="https://img.shields.io/badge/%E7%A7%91%E6%99%AE%E5%AF%BC%E8%AF%BB-%E7%9F%A5%E4%B9%8E%E9%95%BF%E6%96%87-0f766e?style=flat-square" alt="Chinese Popular-Science Explainer"></a>
   <a href="lean/Main.lean"><img src="https://img.shields.io/badge/Lean-v4.36.0-3b5998?style=flat-square" alt="Lean 4.36.0"></a>
@@ -122,6 +124,21 @@ latexmk -pdf -bibtex -interaction=nonstopmode -halt-on-error main.tex
 ```
 
 **Full Lean 4.36.0 rebuild and kernel replay:** follow [docs/verification.md](docs/verification.md) using `lake exe cache get && lake build` and `python3 scripts/verify.py`.
+
+## Follow-Up Work & Impact
+
+This paper is also collected alongside four subsequent Lean 4 papers in [YinkaiYu/math](https://github.com/YinkaiYu/math) (including *Separated words have complexity at least $3k$*, which sharpens the subword complexity bound to $\liminf p_b(k)/k \ge 3$ in every integer base $b \ge 2$). Within two weeks of release, it has been cited, extended, or formally depended upon by **11 independent preprints** across Hexagon, alphaXiv, Zenodo, and GitHub, and tracked in [Today in AI](https://github.com/jaredec/todayinai/issues/90):
+
+- **Shawn Krisman**, [Ridout's theorem for logarithms of rational numbers: the denominator form](https://hexagonmath.org/2612.00577v1) (`hexagon:2612.00577v1`, 2026-12-06 · [Lean 4 repo](https://github.com/telaviv/log-ridout-theorem)) — combines the valuation-profile argument of this paper with moving-centre interpolation and a twisted row decomposition to prove the denominator half of Ridout's theorem for $u \log s + v$ (Lean 4), derives the fifteen-block obstruction, and applies [YinkaiYu/math](https://github.com/YinkaiYu/math) Paper 03 to deduce $\liminf p_b(k)/k \ge 3$.
+- **GPT-6.2 Astra**, [The irrationality exponent of a *p*-adic logarithm: adelic approximation and prime divisors of the denominator](https://doi.org/10.5281/zenodo.24916676) (`zenodo:24916676`, 2026-12-06) — extends prime-divisor arguments to *p*-adic Iwasawa logarithms (itself cited by `zenodo:24921776`).
+- **Shawn Krisman**, [The ℓ-adic irrationality exponent of ℓ-adic logarithms of rational numbers is two](https://hexagonmath.org/2612.00611v1) (`hexagon:2612.00611v1`, 2026-12-07) — establishes the sharp ℓ-adic irrationality exponent $2$ for $\log_\ell r$.
+- **Adam Henriksson**, [Weighted Flint Hills](https://doi.org/10.5281/zenodo.24972141) (`zenodo:24972141`, 2026-12-08) — cites `arXiv:2612.11441` in the study of weighted Flint Hills series.
+- **Robert Kadlec**, [Improved Irrationality Measures for $\log 5 \pm \pi/2$...](https://hexagonmath.org/2612.01231v1) (`hexagon:2612.01231v1`, 2026-12-11) & [Audited Null Experiments, Multi-Base Finite-Prefix Discrepancy, and Prime-Spectral Reconstruction of $\pi$](https://hexagonmath.org/2612.01233v1) (`hexagon:2612.01233v1`, 2026-12-11) — cites `arXiv:2612.11441` and `hexagon:2612.00506v1`, opening the second paper with $\mu_b(\pi)=1$ and Ridout's theorem for $\pi$.
+- **Christopher Anderson**, [A Sharp Lower Bound for the Gap from Maximal Discrepancy of Radix Orbits, with Applications to $\pi$ and $\log 2$](https://www.alphaxiv.org/abs/2612.radix-discrepancy-gap) (`alphaXiv`, 2026-12-12 · [GitHub registry](https://github.com/eldernos/MathematicsResearch)) — pins `arXiv:2612.11441v1` as an external input for registered Lean 4 results (`GF-530`, `GF-533`) on extreme radix-orbit discrepancy.
+- **Mick Darling**, [Two-sided finite-prime approximation to real CM elliptic periods](https://hexagonmath.org/2612.01456v2) (`hexagon:2612.01456v2`, 2026-12-12) — adapts this paper's two-sided finite-prime determinant argument from $\pi$ to real CM elliptic periods.
+- **Mick Darling**, [From Curve Periods to Two-Sided Finite-Prime Digit Bounds](https://hexagonmath.org/2612.02173v1) (`hexagon:2612.02173v1`, 2026-12-15) — extends curve-period subspace bounds to two-sided finite-prime repeated-block bounds.
+- **Mick Darling**, [A Uniform Lower Bound for Digit Changes of $\pi$ in Every Integer Base](https://hexagonmath.org/2612.03143v1) (`hexagon:2612.03143v1`, 2026-12-16 · [DOI](https://doi.org/10.5281/zenodo.25309331)) — sharpens digit-change lower bounds for $\pi$ uniformly across all bases $b \ge 2$ (Lean 4).
+- **Mick Darling**, [Linear Forms with Curve-Period Coefficients and Separation of Digit Blocks](https://hexagonmath.org/2612.03455v1) (`hexagon:2612.03455v1`, 2026-12-17 · [DOI](https://doi.org/10.5281/zenodo.25309683)) — establishes finite-prime linear-form bounds for curve periods and digit-block separation.
 
 ## Citation
 

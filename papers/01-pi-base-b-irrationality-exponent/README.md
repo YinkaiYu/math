@@ -7,7 +7,7 @@ Institute of Physics, Chinese Academy of Sciences · [`yuyinkai@iphy.ac.cn`](mai
 
 [![Online Reader](https://img.shields.io/badge/Reader-HTML-blue)](https://www.yykspace.com/pi-base-b-irrationality-exponent/)
 [![arXiv:2612.06532](https://img.shields.io/badge/arXiv-2612.06532-b31b1b)](https://arxiv.org/abs/2612.06532)
-[![Cited by 9 independent preprints](https://img.shields.io/badge/Cited%20by-9%20independent%20preprints-0f766e)](#follow-up-work--impact)
+[![Cited by 10 independent preprints](https://img.shields.io/badge/Cited%20by-10%20independent%20preprints-0f766e)](#follow-up-work--impact)
 [![OpenAlex](https://img.shields.io/badge/OpenAlex-W7242522325-d97706)](https://openalex.org/W7242522325)
 [![Zenodo DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24798489-blue)](https://doi.org/10.5281/zenodo.24798489)
 [![Hexagon 2612.00356v3](https://img.shields.io/badge/Hexagon-2612.00356v3-blue)](https://hexagonmath.org/2612.00356v3)
@@ -59,7 +59,7 @@ Even with $\mu(\pi) = 2$ known from the upstream separated-weight interpolation 
 
 ## Follow-Up Work & Impact
 
-Beyond our own continuation [Ridout's theorem for $\pi$](https://arxiv.org/abs/2612.11441) (and four companion Lean 4 papers collected in [YinkaiYu/math](https://github.com/YinkaiYu/math)), this paper has been cited, formally built upon, and extended by **9 independent preprints** across Hexagon, alphaXiv, Zenodo, and GitHub within three weeks of release:
+Beyond our own continuation [Ridout's theorem for $\pi$](https://arxiv.org/abs/2612.11441) (and four companion Lean 4 papers collected in [YinkaiYu/math](https://github.com/YinkaiYu/math)), this paper has been cited, formally built upon, and extended by **10 independent preprints** across Hexagon, alphaXiv, Zenodo, and GitHub within three weeks of release:
 
 - **Shawn Krisman**, [The base-*b* irrationality exponent of the logarithm of a rational number is one](https://hexagonmath.org/2612.00426v1) (`hexagon:2612.00426v1`, 2026-12-04 · [Lean 4 repo](https://github.com/telaviv/log-base-b-irrationality-exponent)) — combines the common-base divisibility method of this paper with moving-centre interpolation to prove $\mu_b(\log r) = 1$ and *S*-smooth denominator bounds for rational linear combinations of logarithms (Lean 4).
 - **Shawn Krisman**, [Ridout's theorem for logarithms of rational numbers: the denominator form](https://hexagonmath.org/2612.00577v1) (`hexagon:2612.00577v1`, 2026-12-06 · [Lean 4 repo](https://github.com/telaviv/log-ridout-theorem)) — extends the framework to denominator-form Ridout bounds for $u \log s + v$ and deduces $\liminf p_b(k)/k \ge 3$ via [YinkaiYu/math](https://github.com/YinkaiYu/math).
@@ -69,6 +69,7 @@ Beyond our own continuation [Ridout's theorem for $\pi$](https://arxiv.org/abs/2
 - **Mick Darling**, [Two-sided finite-prime approximation to real CM elliptic periods](https://hexagonmath.org/2612.01456v2) (`hexagon:2612.01456v2`, 2026-12-12) — adapts the determinant divisibility framework to real CM elliptic periods.
 - **Mick Darling**, [A Uniform Lower Bound for Digit Changes of $\pi$ in Every Integer Base](https://hexagonmath.org/2612.03143v1) (`hexagon:2612.03143v1`, 2026-12-16 · [DOI](https://doi.org/10.5281/zenodo.25309331)) — opens its abstract with Corollary 1.4 of this paper and sharpens the digit-change rate uniformly across all bases $b \ge 2$ to $(\log N)^{5/4}/(\log \log N)^{3/4}$ (Lean 4).
 - **Mick Darling**, [Linear Forms with Curve-Period Coefficients and Separation of Digit Blocks](https://hexagonmath.org/2612.03455v1) (`hexagon:2612.03455v1`, 2026-12-17 · [DOI](https://doi.org/10.5281/zenodo.25309683)) — cites `arXiv:2612.06532` alongside finite-prime linear-form bounds for curve periods.
+- **Dave Goel**, [The Block Complexity of Algebraic Numbers Is Effectively Superlinear](https://doi.org/10.5281/zenodo.25066953) (`zenodo:25066953` v4, 2026-12-20 · [Hexagon](https://hexagonmath.org/2612.01123)) — cites `arXiv:2612.06532` alongside `arXiv:2612.11441` and [YinkaiYu/math](https://github.com/YinkaiYu/math) Paper 03 in the context of base-*b* digit runs and block complexity (Lean 4).
 
 ## Paper-to-Lean Verification Map
 

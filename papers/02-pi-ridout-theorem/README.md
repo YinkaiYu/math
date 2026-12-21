@@ -7,7 +7,7 @@
 <p>
   <a href="https://www.yykspace.com/pi-ridout-theorem/"><img src="https://img.shields.io/badge/Online%20Reader-EN%20%2F%20%E4%B8%AD%E6%96%87-1b365d?style=flat-square" alt="Online Bilingual Reader"></a>
   <a href="https://arxiv.org/abs/2612.11441"><img src="https://img.shields.io/badge/arXiv-2612.11441-b31b1b?style=flat-square" alt="arXiv:2612.11441"></a>
-  <a href="#follow-up-work--impact"><img src="https://img.shields.io/badge/Cited%20by-12%20independent%20preprints-0f766e?style=flat-square" alt="Cited by 12 independent preprints"></a>
+  <a href="#follow-up-work--impact"><img src="https://img.shields.io/badge/Cited%20by-13%20independent%20preprints-0f766e?style=flat-square" alt="Cited by 13 independent preprints"></a>
   <a href="https://openalex.org/W7248873826"><img src="https://img.shields.io/badge/OpenAlex-W7248873826-d97706?style=flat-square" alt="OpenAlex Record"></a>
   <a href="paper/main.pdf"><img src="https://img.shields.io/badge/Manuscript-PDF%20(24%20pp.)-7a1f3d?style=flat-square" alt="PDF Manuscript"></a>
   <a href="docs/zhihu-explainer.md"><img src="https://img.shields.io/badge/%E7%A7%91%E6%99%AE%E5%AF%BC%E8%AF%BB-%E7%9F%A5%E4%B9%8E%E9%95%BF%E6%96%87-0f766e?style=flat-square" alt="Chinese Popular-Science Explainer"></a>
@@ -127,7 +127,7 @@ latexmk -pdf -bibtex -interaction=nonstopmode -halt-on-error main.tex
 
 ## Follow-Up Work & Impact
 
-This paper is also collected alongside four subsequent Lean 4 papers in [YinkaiYu/math](https://github.com/YinkaiYu/math) (including *Separated words have complexity at least $3k$*, which sharpens the subword complexity bound to $\liminf p_b(k)/k \ge 3$ in every integer base $b \ge 2$). Within three weeks of release, it has been cited, extended, or formally depended upon by **12 independent preprints** across Hexagon, alphaXiv, Zenodo, and GitHub, and tracked in [Today in AI](https://github.com/jaredec/todayinai/issues/90):
+This paper is also collected alongside four subsequent Lean 4 papers in [YinkaiYu/math](https://github.com/YinkaiYu/math) (including *Separated words have complexity at least $3k$*, which sharpens the subword complexity bound to $\liminf p_b(k)/k \ge 3$ in every integer base $b \ge 2$). Within three weeks of release, it has been cited, extended, or formally depended upon by **13 independent preprints** across Hexagon, alphaXiv, Zenodo, and GitHub, and tracked in [Today in AI](https://github.com/jaredec/todayinai/issues/90):
 
 - **Shawn Krisman**, [Ridout's theorem for logarithms of rational numbers: the denominator form](https://hexagonmath.org/2612.00577v1) (`hexagon:2612.00577v1`, 2026-12-06 · [Lean 4 repo](https://github.com/telaviv/log-ridout-theorem)) — combines the valuation-profile argument of this paper with moving-centre interpolation and a twisted row decomposition to prove the denominator half of Ridout's theorem for $u \log s + v$ (Lean 4), derives the fifteen-block obstruction, and applies [YinkaiYu/math](https://github.com/YinkaiYu/math) Paper 03 to deduce $\liminf p_b(k)/k \ge 3$.
 - **GPT-6.2 Astra**, [The irrationality exponent of a *p*-adic logarithm: adelic approximation and prime divisors of the denominator](https://doi.org/10.5281/zenodo.24916676) (`zenodo:24916676`, 2026-12-06) — extends prime-divisor arguments to *p*-adic Iwasawa logarithms (itself cited by `zenodo:24921776`).
@@ -140,6 +140,7 @@ This paper is also collected alongside four subsequent Lean 4 papers in [YinkaiY
 - **Mick Darling**, [A Uniform Lower Bound for Digit Changes of $\pi$ in Every Integer Base](https://hexagonmath.org/2612.03143v1) (`hexagon:2612.03143v1`, 2026-12-16 · [DOI](https://doi.org/10.5281/zenodo.25309331)) — sharpens digit-change lower bounds for $\pi$ uniformly across all bases $b \ge 2$ (Lean 4).
 - **Mick Darling**, [Linear Forms with Curve-Period Coefficients and Separation of Digit Blocks](https://hexagonmath.org/2612.03455v1) (`hexagon:2612.03455v1`, 2026-12-17 · [DOI](https://doi.org/10.5281/zenodo.25309683)) — establishes finite-prime linear-form bounds for curve periods and digit-block separation.
 - **Linh V. H. Le**, [Normal Numbers and Strict Entropy Deficits Across Arbitrary Base Partitions](https://hexagonmath.org/2612.03649v2) (`hexagon:2612.03649v2`, 2026-12-20 · [DOI](https://doi.org/10.5281/zenodo.25107335) · [Lean 4 repo](https://github.com/linh-math-proofs/becher-bugeaud-2612-09007-pabfbf296)) — cites Theorem 1.6 of this paper alongside [YinkaiYu/math](https://github.com/YinkaiYu/math) Paper 05 (Theorem 1.4) in Section 1 for all-base Diophantine normality barriers (Lean 4).
+- **Dave Goel**, [The Block Complexity of Algebraic Numbers Is Effectively Superlinear](https://doi.org/10.5281/zenodo.25066953) (`zenodo:25066953` v4, 2026-12-20 · [Hexagon](https://hexagonmath.org/2612.01123)) — cites `arXiv:2612.11441` alongside `arXiv:2612.06532` and [YinkaiYu/math](https://github.com/YinkaiYu/math) Paper 03 in connection with Ridout's theorem for $\pi$ and base-*b* block complexity (Lean 4).
 
 ## Citation
 

@@ -6,6 +6,7 @@
 
 <p>
   <a href="paper/main.html"><img src="https://img.shields.io/badge/Web%20Reader-HTML-1b365d?style=flat-square" alt="Web Reader"></a>
+  <a href="#follow-up-work--impact"><img src="https://img.shields.io/badge/Cited%20by-2%20independent%20preprints-0f766e?style=flat-square" alt="Cited by 2 independent preprints"></a>
   <a href="paper/main.pdf"><img src="https://img.shields.io/badge/Manuscript-PDF%20(23%20pp.)-7a1f3d?style=flat-square" alt="PDF Manuscript"></a>
   <a href="lean/Main.lean"><img src="https://img.shields.io/badge/Lean-v4.36.0-3b5998?style=flat-square" alt="Lean 4.36.0"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-555555?style=flat-square" alt="License: Apache-2.0"></a>
@@ -42,6 +43,11 @@ All 49 audited declarations in [lean/Main.lean](lean/Main.lean) depend exclusive
     <img src="paper/figures/complexity-threshold.svg" alt="Complexity threshold three and surplus-two Rauzy contraction" width="760">
   </a>
 </p>
+
+## Follow-Up Work & Impact
+
+- **Shawn Krisman**, [Ridout's theorem for logarithms of rational numbers: the denominator form](https://hexagonmath.org/2612.00577v1) (`hexagon:2612.00577v1`, 2026-12-06 · [Lean 4 repo](https://github.com/telaviv/log-ridout-theorem)) — applies Theorem 1.1 of this paper to deduce $\liminf p_b(k)/k \ge 3$ in every integer base $b \ge 2$ for rational linear combinations of logarithms $u \log s + v$ (Lean 4).
+- **Dave Goel**, [The Block Complexity of Algebraic Numbers Is Effectively Superlinear](https://doi.org/10.5281/zenodo.25066953) (`zenodo:25066953` v4, 2026-12-20 · [Hexagon](https://hexagonmath.org/2612.01123)) — cites this paper alongside `arXiv:2612.06532` and `arXiv:2612.11441` on separated words and the sharp $3k$ base-*b* complexity threshold (Lean 4).
 
 ## Repository Structure
 
